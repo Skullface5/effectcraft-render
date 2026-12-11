@@ -1,0 +1,77 @@
+name: render
+
+on:
+  workflow_dispatch:
+    inputs:
+      comp:
+        description: Composition name
+        default: "RomePart1"
+      ecproj:
+        description: Project file (in project/)
+        default: "rome.ecproj"
+      stage_dir:
+        description: Absolute dir baked into the .ecproj (images must resolve here)
+        default: "/home/Alucard/Projects/vintage-dossier/02-videos/fall-of-rome/ec-build"
+      out:
+        description: Output basename
+        default: "part1"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install runtime deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libvulkan1 mesa-vulkan-drivers
+          nproc
+
+      - name: Get EffectCraft CLI 0.25.1
+        run: |
+          curl -sSL -o ec.tar.gz https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.tar.gz
+          tar xzf ec.tar.gz
+          test -x effectcraft-0.25.1-linux-x86_64/bin/effectcraft-cli || { ls -R effectcraft-0.25.1-linux-x86_64; exit 1; }
+          echo "EC=$PWD/effectcraft-0.25.1-linux-x86_64/bin/effectcraft-cli" >> "$GITHUB_ENV"
+          "$PWD/effectcraft-0.25.1-linux-x86_64/bin/effectcraft-cli" info | head -1
+
+      - name: Stage project at its baked absolute path
+        run: |
+          D="${{ inputs.stage_dir }}"
+          sudo mkdir -p "$D"
+          sudo chown -R "$(id -u):$(id -g)" "$D"
+          cp -a project/. "$D"/
+          ls -la "$D"
+
+      - name: Render (headless, software)
+        working-directory: ${{ inputs.stage_dir }}
+        run: |
+          set -o pipefail
+          "$EC" --project "${{ inputs.ecproj }}" render \
+            --comp "${{ inputs.comp }}" --out silent.mp4 \
+            --format h264 --quality best --audio off --progress 2>&1 | tee render.log
+          echo "silent:"; ffprobe -v error -show_entries format=duration,size -of default=nw=1 silent.mp4
+
+      - name: Mux audio + build review copy
+        working-directory: ${{ inputs.stage_dir }}
+        run: |
+          OUT="${{ inputs.out }}"
+          ffmpeg -y -v error -i silent.mp4 -i mix.m4a -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest "$OUT.mp4"
+          ffmpeg -y -v error -i "$OUT.mp4" -vf "scale=-2:720" -c:v libx264 -crf 28 -preset veryfast -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "$OUT-review.mp4"
+          echo "=== final ==="; ffprobe -v error -show_entries format=duration,size -of default=nw=1 "$OUT.mp4"
+          ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate -of default=nw=1 "$OUT.mp4"
+          ls -la "$OUT.mp4" "$OUT-review.mp4"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rome-part1
+          path: |
+            ${{ inputs.stage_dir }}/${{ inputs.out }}.mp4
+            ${{ inputs.stage_dir }}/${{ inputs.out }}-review.mp4
+            ${{ inputs.stage_dir }}/render.log
+          retention-days: 14
