@@ -40,6 +40,13 @@ jobs:
           echo "EC=$PWD/effectcraft-0.25.1-linux-x86_64/bin/effectcraft-cli" >> "$GITHUB_ENV"
           "$PWD/effectcraft-0.25.1-linux-x86_64/bin/effectcraft-cli" info | head -1
 
+      - name: Install project fonts
+        run: |
+          mkdir -p ~/.local/share/fonts
+          cp project/fonts/*.ttf ~/.local/share/fonts/ 2>/dev/null || true
+          fc-cache -f >/dev/null 2>&1
+          fc-list : family | grep -iE 'anton|barlow' | sort -u
+
       - name: Stage project at its baked absolute path
         run: |
           D="${{ inputs.stage_dir }}"
