@@ -1,0 +1,101 @@
+name: render-chunked
+on:
+  workflow_dispatch:
+    inputs:
+      comp:      { description: Composition, default: "RomeFull" }
+      ecproj:    { description: Project file, default: "rome_full.ecproj" }
+      stage_dir: { description: Baked absolute dir, default: "/home/Alucard/Projects/vintage-dossier/02-videos/fall-of-rome/ec-build" }
+      out:       { description: Output basename, default: "full" }
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install runtime deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libvulkan1 mesa-vulkan-drivers
+      - name: Get EffectCraft CLI 0.25.1
+        run: |
+          curl -sSL -o ec.tar.gz https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.tar.gz
+          tar xzf ec.tar.gz
+          echo "EC=$PWD/effectcraft-0.25.1-linux-x86_64/bin/effectcraft-cli" >> "$GITHUB_ENV"
+      - name: Install project fonts
+        run: |
+          mkdir -p ~/.local/share/fonts
+          cp project/fonts/*.ttf ~/.local/share/fonts/ 2>/dev/null || true
+          fc-cache -f >/dev/null 2>&1
+      - name: Stage project at its baked absolute path
+        run: |
+          D="${{ inputs.stage_dir }}"
+          sudo mkdir -p "$D"
+          sudo chown -R "$(id -u):$(id -g)" "$D"
+          cp -a project/. "$D"/
+      - name: Render chunk ${{ matrix.chunk }}
+        working-directory: ${{ inputs.stage_dir }}
+        run: |
+          set -o pipefail
+          TOTAL=341.6
+          N=8
+          I=${{ matrix.chunk }}
+          S=$(python3 -c "print($I*$TOTAL/$N)")
+          E=$(python3 -c "print(($I+1)*$TOTAL/$N)")
+          echo "chunk $I : $S -> $E s"
+          "$EC" --project "${{ inputs.ecproj }}" render \
+            --comp "${{ inputs.comp }}" --out "chunk_$I.mp4" \
+            --format h264 --quality best --audio off \
+            --start "$S" --end "$E" --progress 2>&1 | tail -3
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 "chunk_$I.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: ${{ inputs.stage_dir }}/chunk_${{ matrix.chunk }}.mp4
+          retention-days: 3
+
+  stitch:
+    needs: render
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+      - name: Concat + mux + encodes
+        run: |
+          cd chunks
+          python3 - <<'PY'
+          import glob, os
+          fs=sorted(glob.glob("chunk_*.mp4"), key=lambda f: int(f.split("_")[1].split(".")[0]))
+          print("chunks:", fs)
+          open("list.txt","w").write("".join("file '%s'\n" % os.path.abspath(f) for f in fs))
+          PY
+          ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy silent.mp4
+          OUT="${{ inputs.out }}"
+          ffmpeg -y -v error -i silent.mp4 -i ../project/mix.m4a -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest "$OUT.mp4"
+          ffmpeg -y -v error -i "$OUT.mp4" -vf "scale=-2:1080" -c:v libx264 -crf 26 -preset medium -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$OUT-web.mp4"
+          ffmpeg -y -v error -i "$OUT.mp4" -vf "scale=-2:720" -c:v libx264 -crf 28 -preset veryfast -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "$OUT-review.mp4"
+          echo "=== probe ==="
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 "$OUT.mp4"
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=nw=1 "$OUT.mp4"
+          ls -la "$OUT".mp4 "$OUT"-web.mp4 "$OUT"-review.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ inputs.out }}-master", path: "chunks/${{ inputs.out }}.mp4", retention-days: 14 }
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ inputs.out }}-web", path: "chunks/${{ inputs.out }}-web.mp4", retention-days: 14 }
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ inputs.out }}-review", path: "chunks/${{ inputs.out }}-review.mp4", retention-days: 14 }
