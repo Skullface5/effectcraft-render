@@ -69,9 +69,14 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: rome-part1
+          name: ${{ inputs.out }}-master
+          path: ${{ inputs.stage_dir }}/${{ inputs.out }}.mp4
+          retention-days: 14
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.out }}-review
           path: |
-            ${{ inputs.stage_dir }}/${{ inputs.out }}.mp4
             ${{ inputs.stage_dir }}/${{ inputs.out }}-review.mp4
             ${{ inputs.stage_dir }}/render.log
           retention-days: 14
