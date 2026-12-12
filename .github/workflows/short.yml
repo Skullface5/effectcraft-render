@@ -1,0 +1,60 @@
+name: short
+on:
+  workflow_dispatch:
+    inputs:
+      seg_start: { description: Segment start (s), default: "0" }
+      seg_dur:   { description: Segment duration (s), default: "63.2" }
+      out:       { description: Output basename, default: "rome-short-1" }
+      art:       { description: Source artifact name (film), default: "full-web" }
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  short:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Install project fonts
+        run: |
+          mkdir -p ~/.local/share/fonts
+          cp project/fonts/*.ttf ~/.local/share/fonts/ 2>/dev/null || true
+          fc-cache -f >/dev/null 2>&1
+          fc-list | grep -iE 'anton|barlow' | head -3
+      - name: Fetch film source artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          R="$GITHUB_REPOSITORY"
+          ID=$(gh api "repos/$R/actions/artifacts" --paginate -q ".artifacts[]|select(.name==\"${{ inputs.art }}\" and .expired==false)|.id" | head -1)
+          test -n "$ID" || { echo "artifact ${{ inputs.art }} not found"; exit 1; }
+          echo "artifact id=$ID"
+          curl -sSL -H "Authorization: token $GH_TOKEN" -H "Accept: application/vnd.github+json" -o src.zip "https://api.github.com/repos/$R/actions/artifacts/$ID/zip"
+          python3 -c "import zipfile;zipfile.ZipFile('src.zip').extractall('src')"
+          ls -la src
+          SRC=$(ls src/*.mp4 | head -1); echo "SRC=$SRC" >> "$GITHUB_ENV"
+      - name: Build vertical short
+        run: |
+          set -e
+          ffmpeg -nostdin -hide_banner -y \
+            -ss ${{ inputs.seg_start }} -t ${{ inputs.seg_dur }} -i "$SRC" \
+            -filter_complex "[0:v]split=2[bg][fg];[bg]scale=-2:180,gblur=sigma=10,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[bgb];[fg]scale=1080:608,setsar=1[fgs];[bgb][fgs]overlay=0:596,ass=shorts/part1.ass[v]" \
+            -map "[v]" -map 0:a -r 30 -c:v libx264 -crf 21 -preset veryfast -pix_fmt yuv420p \
+            -c:a aac -b:a 192k -movflags +faststart "${{ inputs.out }}.mp4"
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=width,height,r_frame_rate -of default=nw=1 "${{ inputs.out }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.out }}
+          path: |
+            ${{ inputs.out }}.mp4
+            shorts/${{ inputs.out }}-thumb.jpg
+            shorts/${{ inputs.out }}-title.txt
+            shorts/${{ inputs.out }}-desc.txt
+          retention-days: 14
