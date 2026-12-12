@@ -1,0 +1,39 @@
+name: short-native
+on:
+  workflow_dispatch:
+    inputs:
+      out: { description: Output basename, default: "rome-short-1" }
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Install project fonts
+        run: |
+          mkdir -p ~/.local/share/fonts
+          cp project/fonts/*.ttf ~/.local/share/fonts/ 2>/dev/null || true
+          fc-cache -f >/dev/null 2>&1
+      - name: Build vertical short
+        run: python3 short/build.py
+      - name: Probe
+        run: |
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=codec_type,width,height,r_frame_rate -of default=nw=1 out.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.out }}
+          path: |
+            out.mp4
+            short/short-thumb.jpg
+            short/short-title.txt
+            short/short-desc.txt
+          retention-days: 14
