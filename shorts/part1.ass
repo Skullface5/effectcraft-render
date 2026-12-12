@@ -8,39 +8,8 @@ YCbCr Matrix: TV.601
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: cap,Barlow SemiBold,60,&H0033B4E8,&H00E4EFF4,&H00000000,&H7A000000,-1,0,0,0,100,100,3,0,1,4,3,2,70,70,240,1
-Style: brand,Barlow SemiBold,30,&H0070C4DC,&H0070C4DC,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,0,2,8,0,0,70,1
+Style: brand,Barlow SemiBold,34,&H0070C4DC,&H0070C4DC,&H00000000,&H00000000,-1,0,0,0,100,100,8,0,1,0,2,8,0,0,84,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-
-Dialogue: 0,0:00:00.05,0:01:03.10,brand,,0,0,0,,MISO’S CLIPS
-Dialogue: 0,0:00:00.07,0:00:01.72,cap,,0,0,0,,{\k26}FOUR {\k45}HUNDRED {\k19}AND {\k45}SEVENTY {\k19}SIX {\k13}AD
-Dialogue: 0,0:00:01.74,0:00:03.80,cap,,0,0,0,,{\k26}THE {\k35}LAST {\k43}ROMAN {\k61}EMPEROR {\k17}IN {\k26}THE
-Dialogue: 0,0:00:03.82,0:00:06.15,cap,,0,0,0,,{\k35}WEST {\k9}A {\k61}TEENAGE {\k26}BOY {\k43}NAMED {\k61}ROMULUS
-Dialogue: 0,0:00:06.17,0:00:08.84,cap,,0,0,0,,{\k87}AUGUSTULUS {\k17}IS {\k61}DRAGGED {\k26}OFF {\k26}THE {\k52}THRONE
-Dialogue: 0,0:00:08.86,0:00:11.53,cap,,0,0,0,,{\k17}BY {\k9}A {\k78}BARBARIAN {\k61}GENERAL {\k43}NAMED {\k61}ODOACER
-Dialogue: 0,0:00:11.55,0:00:13.45,cap,,0,0,0,,{\k25}AND {\k33}JUST {\k33}LIKE {\k33}THAT {\k25}THE {\k42}ROMAN
-Dialogue: 0,0:00:13.47,0:00:15.62,cap,,0,0,0,,{\k50}EMPIRE {\k17}IS {\k67}DECLARED {\k33}OVER {\k33}THAT {\k17}IS
-Dialogue: 0,0:00:15.64,0:00:18.28,cap,,0,0,0,,{\k25}THE {\k33}DATE {\k41}EVERY {\k83}SCHOOLBOOK {\k58}CIRCLES {\k25}THE
-Dialogue: 0,0:00:18.30,0:00:19.78,cap,,0,0,0,,{\k33}FALL {\k17}OF {\k33}ROME {\k25}THE {\k25}END {\k17}OF
-Dialogue: 0,0:00:19.80,0:00:21.95,cap,,0,0,0,,{\k25}THE {\k59}ANCIENT {\k42}WORLD {\k25}AND {\k25}THE {\k42}CLEAN
-Dialogue: 0,0:00:21.97,0:00:24.63,cap,,0,0,0,,{\k34}LINE {\k58}BETWEEN {\k75}ANTIQUITY {\k25}AND {\k25}THE {\k50}MIDDLE
-Dialogue: 0,0:00:24.65,0:00:25.91,cap,,0,0,0,,{\k33}AGES {\k16}IT {\k16}IS {\k24}ONE {\k16}OF {\k24}THE
-Dialogue: 0,0:00:25.93,0:00:27.64,cap,,0,0,0,,{\k31}MOST {\k47}FAMOUS {\k39}DATES {\k16}IN {\k24}ALL {\k16}OF
-Dialogue: 0,0:00:27.66,0:00:30.41,cap,,0,0,0,,{\k55}HISTORY {\k53}THERE {\k21}IS {\k42}ONLY {\k32}ONE {\k74}PROBLEM
-Dialogue: 0,0:00:30.43,0:00:32.41,cap,,0,0,0,,{\k42}WITH {\k32}THE {\k53}STORY {\k32}AND {\k21}IT {\k21}IS
-Dialogue: 0,0:00:32.43,0:00:33.78,cap,,0,0,0,,{\k11}A {\k32}BIG {\k32}ONE {\k28}THAT {\k14}IS {\k21}NOT
-Dialogue: 0,0:00:33.80,0:00:36.47,cap,,0,0,0,,{\k28}WHAT {\k56}HAPPENED {\k26}AND {\k53}ALMOST {\k53}NOBODY {\k53}LIVING
-Dialogue: 0,0:00:36.49,0:00:38.58,cap,,0,0,0,,{\k53}INSIDE {\k26}THE {\k53}EMPIRE {\k18}AT {\k26}THE {\k35}TIME
-Dialogue: 0,0:00:38.60,0:00:41.48,cap,,0,0,0,,{\k35}EVEN {\k62}NOTICED {\k35}THAT {\k70}ANYTHING {\k26}HAD {\k62}CHANGED
-Dialogue: 0,0:00:41.50,0:00:43.19,cap,,0,0,0,,{\k13}BY {\k26}FOUR {\k46}SEVENTY {\k20}SIX {\k20}THE {\k46}WESTERN
-Dialogue: 0,0:00:43.21,0:00:45.35,cap,,0,0,0,,{\k33}ROMAN {\k39}EMPIRE {\k20}HAD {\k46}ALREADY {\k46}STOPPED {\k33}BEING
-Dialogue: 0,0:00:45.37,0:00:47.19,cap,,0,0,0,,{\k13}AN {\k39}EMPIRE {\k13}IN {\k20}ANY {\k66}MEANINGFUL {\k33}SENSE
-Dialogue: 0,0:00:47.21,0:00:49.55,cap,,0,0,0,,{\k79}EMPERORS {\k39}CAME {\k30}AND {\k39}WENT {\k30}PUT {\k20}ON
-Dialogue: 0,0:00:49.57,0:00:52.01,cap,,0,0,0,,{\k30}THE {\k59}THRONE {\k29}AND {\k59}PULLED {\k39}BACK {\k30}OFF
-Dialogue: 0,0:00:52.03,0:00:54.86,cap,,0,0,0,,{\k20}IT {\k20}BY {\k49}THEIR {\k30}OWN {\k79}GENERALS {\k89}SOMETIMES
-Dialogue: 0,0:00:54.88,0:00:57.06,cap,,0,0,0,,{\k69}SEVERAL {\k20}IN {\k10}A {\k59}SINGLE {\k39}YEAR {\k23}THE
-Dialogue: 0,0:00:57.08,0:00:59.84,cap,,0,0,0,,{\k30}ARMY {\k75}SUPPOSEDLY {\k68}DEFENDING {\k30}ROME {\k23}WAS {\k53}STAFFED
-Dialogue: 0,0:00:59.86,0:01:02.56,cap,,0,0,0,,{\k53}LARGELY {\k15}BY {\k60}GERMANIC {\k60}SOLDIERS {\k60}FIGHTING {\k23}FOR
-Dialogue: 0,0:01:02.58,0:01:03.18,cap,,0,0,0,,{\k38}ROMAN {\k23}PAY
+Dialogue: 0,0:00:00.05,0:01:03.10,brand,,0,0,0,,MISO\u2019S CLIPS
