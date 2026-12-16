@@ -37,6 +37,14 @@ jobs:
       - name: Engineered graphics (cards / diagrams / maps)
         run: python3 gp/make_graphics.py
 
+      - name: Assemble VO from chunks (if present and not already built)
+        run: |
+          if [ ! -f gp/vo.mp3 ] && ls gp/vochunk/p* >/dev/null 2>&1; then
+            cat gp/vochunk/p* > gp/vo.mp3
+            ls -la gp/vo.mp3
+            ffprobe -v error -show_entries format=duration -of default=nw=1 gp/vo.mp3
+          fi
+
       - name: Assemble
         run: |
           if [ "${{ inputs.mode }}" = "slice" ]; then
