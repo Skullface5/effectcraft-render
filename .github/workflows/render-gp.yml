@@ -51,11 +51,17 @@ jobs:
             [ -f "$f" ] && ffprobe -v error -show_entries format=duration,size -show_entries stream=width,height,r_frame_rate -of default=nw=1 "$f"
           done
 
-      - name: Upload review (240p) + web
+      - name: Upload review (240p)
         uses: actions/upload-artifact@v4
         with:
-          name: gp-${{ inputs.mode }}-${{ github.run_id }}
-          path: |
-            gp/out/master-review.mp4
-            gp/out/master-web.mp4
+          name: gp-${{ inputs.mode }}-${{ github.run_id }}-review
+          path: gp/out/master-review.mp4
+          if-no-files-found: error
+
+      - name: Upload web 1080p (full only)
+        if: inputs.mode == 'full'
+        uses: actions/upload-artifact@v4
+        with:
+          name: gp-${{ inputs.mode }}-${{ github.run_id }}-web
+          path: gp/out/master-web.mp4
           if-no-files-found: error
