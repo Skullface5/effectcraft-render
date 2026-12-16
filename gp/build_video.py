@@ -21,10 +21,13 @@ IMG = os.path.join(ROOT, "gp", "img")
 OUT = os.path.join(ROOT, "gp", "out")
 FPS = 30
 
-def sh(cmd):
+def sh(cmd, soft=False):
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
-        print("CMD FAILED:", " ".join(cmd)[:300]); print(r.stderr[-1500:]); sys.exit(1)
+        print("CMD FAILED:", " ".join(cmd)[:300]); print(r.stderr[-800:])
+        if soft: return False
+        sys.exit(1)
+    return True
 
 def pan_expr(mv, dur):
     t = f"min(t/{dur:.3f}\\,1)"
@@ -61,9 +64,11 @@ def main():
         seg = os.path.join(OUT, f"seg_{n:03d}.mp4")
         vf = (f"scale={SW}:{SH}:force_original_aspect_ratio=increase,crop={SW}:{SH},"
               f"crop=1920:1080:x='{x}':y='{y}',setsar=1,fps={FPS},format=yuv420p")
-        sh([FFMPEG,"-nostdin","-hide_banner","-loglevel","error","-y","-loop","1","-t",f"{dur:.3f}",
+        ok = sh([FFMPEG,"-nostdin","-hide_banner","-loglevel","error","-y","-loop","1","-t",f"{dur:.3f}",
             "-i", src, "-vf", vf, "-frames:v", str(int(round(dur*FPS))),
-            "-c:v","libx264","-preset","veryfast","-crf","18","-an", seg])
+            "-c:v","libx264","-preset","veryfast","-crf","18","-an", seg], soft=True)
+        if not ok:
+            print(f"skip seg #{n} (unreadable {src})"); continue
         segs.append(seg)
         if i % 25 == 0: print(f"  seg {i+1}/{len(shots)} #{n} dur={dur:.1f} mv={s['mv']}")
 
@@ -84,6 +89,8 @@ def main():
            "Style: cap,Barlow SemiBold,44,&H00F4EFE4,&H00F4EFE4,&H00000000,&H78000000,-1,0,0,0,100,100,6,0,1,3,2,2,80,80,74,1","",
            "[Events]","Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for s in shots:
+        if s["kind"] in ("card","diagram","map"):   # the plate already carries this text
+            continue
         txt = s["cap"].replace("\n"," ")
         ass.append(f"Dialogue: 0,{tc(s['t0'])},{tc(s['t1'])},cap,,0,0,0,,{txt}")
     assf = os.path.join(OUT, "caps.ass"); open(assf,"w").write("\n".join(ass))
