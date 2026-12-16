@@ -39,8 +39,8 @@ jobs:
 
       - name: Assemble VO from chunks (if present and not already built)
         run: |
-          if [ ! -f gp/vo.mp3 ] && ls gp/vochunk/p* >/dev/null 2>&1; then
-            cat gp/vochunk/p* > gp/vo.mp3
+          if [ ! -f gp/vo.mp3 ] && ls gp/vochunk/p[0-9][0-9] >/dev/null 2>&1; then
+            cat gp/vochunk/p[0-9][0-9] > gp/vo.mp3
             ls -la gp/vo.mp3
             ffprobe -v error -show_entries format=duration -of default=nw=1 gp/vo.mp3
           fi
