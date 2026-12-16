@@ -1,195 +1,195 @@
-OK    #  1 1766x2268  [Commons   ] File:St. Nicholas (serial) (1873) (14593304488).jpg
-OK    #  2 1920x1440  [Commons   ] File:'CLASSIC NATURAL PHOTO' taken by the Bedouin.Sunday(26-
-OK    #  3 1920x1280  [Commons   ] File:HARMONIOUS STONE.jpg
-OK    #  4 1920x1440  [Commons   ] File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY 
-OK    #  5 1920x1656  [Commons   ] File:Dayr al-Barsha. Tombe van Djehutihotep Grafkamer Reliëf
-OK    #  6 1920x1080  [Commons   ] File:Cimetière israélite (Belfort).jpg
+OK    #  1 1920x1280  [Commons   ] File:The Great Pyramid of Giza from southeast corner.JPG
+OK    #  2 1920x1319  [Commons   ] File:Egypt. Pyramids. The Sphinx and pyramid, from low viewp
+OK    #  3 1920x75    [Commons   ] File:The Great Isaiah Scroll MS A (1QIsa) - Google Art Proje
+OK    #  4 1920x1277  [Commons   ] File:Pyramid of Khafre (50283854781).jpg
+MISS  #  5 NOT HOW — WHO                         << Djehutihotep
+MISS  #  6 THE STORY YOU WERE TOLD               << Israelites building pyramids painting
 OK    #  7 1920x820   [Commons   ] File:Egyptian camel transport3.jpg
-OK    #  8 1920x1280  [Commons   ] File:Egyptian goose 2025 09 12.jpg
-OK    #  9 1920x1440  [Commons   ] File:Бетонные пирамиды на берегу Сухой Мечётки.JPG
+MISS  #  8 THE WHIPS                             << Egyptian taskmaster engraving
+MISS  #  9 THE ALIENS                            << pyramid UFO illustration
 OK    # 10 1920x1510  [Commons   ] File:Cairo, Islamic Cairo, 19th century pictures, 1870, phot
-OK    # 12 1920x1277  [Commons   ] File:Pyramid of Khafre (50283854781).jpg
-OK    # 13 1920x1280  [Commons   ] File:26682- mortuary relief with pithos sledge.jpg
-MISS  # 14 THE FULL STORY                        << Giza cattle bones
-OK    # 15 1920x1280  [Commons   ] File:NILE IN NUBA.jpg
-MISS  # 16 THE QUESTION NOBODY ASKS              << Giza plateau panorama
-OK    # 17 1920x1413  [Commons   ] File:Egyptian views; The pyramids of Gizeh. Second pyramid f
+OK    # 12 1920x1440  [Commons   ] File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY 
+MISS  # 13 THE FULL STORY                        << Egyptian workers relief
+OK    # 14 1920x1280  [Commons   ] File:Water reflection of a boy feeding hay to a cow in a pad
+MISS  # 15 THE FULL STORY                        << Nile river
+OK    # 16 1920x1280  [Commons   ] File:Mohamed Abdelzaher.jpg
+OK    # 17 1920x1440  [Commons   ] File:The Great Pyramid & The Pyramid of Khafre with the Grea
 OK    # 18 1920x1920  [Commons   ] File:Towards Pyramid of Khafre.jpg
-OK    # 19 1920x1440  [Commons   ] File:The Great Pyramid & The Pyramid of Khafre with the Grea
-OK    # 22 1920x1414  [Commons   ] File:Egyptian views; The pyramids of Gizeh. Full face view o
-OK    # 25 1920x1280  [Commons   ] File:Mohamed Abdelzaher.jpg
+OK    # 19 1920x1440  [Commons   ] File:The Great Sphinx of Giza with the Great Pyramid in the 
+OK    # 22 1920x1440  [Commons   ] File:The Great Sphinx of Giza with the Great Pyramid in the 
+OK    # 25 1920x331   [Commons   ] File:Giza pyramid complex - 360.jpg
 OK    # 26 1920x1275  [Commons   ] File:Pyramid of Cheops (14793427384).jpg
-OK    # 27 1920x1580  [Commons   ] File:Altes Reich. Dynastie XII. a - h Inschriften von Beniha
-OK    # 28 1920x1280  [Commons   ] File:Cantera del obelisco inacabado, Asuán, Egipto, 2022-04-
-OK    # 35 1920x2639  [Commons   ] File:سويش بوغازى واطرافلريند خريطه سى （Süveyş boğazı ve etra
-OK    # 36 1920x1602  [Commons   ] File:Guide leaflet (1901) (14788325473).jpg
-OK    # 37 1920x1410  [Commons   ] File:Egyptian goose (05633).jpg
+MISS  # 27 CASING — TURA LIMESTONE               << Tura limestone
+MISS  # 28 GRANITE — ASWAN, 1,000 KM             << unfinished obelisk Aswan
+OK    # 35 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (10).jpg
+MISS  # 36 A SUPPLY CHAIN NEEDS A HEADCOUNT      << Egyptian craftsmen relief
+OK    # 37 1920x1280  [Commons   ] File:Egyptian goose 2025 09 12.jpg
 OK    # 39 1284x1800  [Commons   ] File:Ilyas Basim Khuri Bazzi Rahib - Jesus and the Canaanite
-OK    # 40 1920x1280  [Commons   ] File:Egyptian Koshari.jpg
-OK    # 41 1920x1276  [Commons   ] File:All Gizah Pyramids.jpg
-OK    # 44 1920x1280  [Commons   ] File:Relief fragment from the tomb of Chaemhat (A) 02.jpg
-OK    # 45 1920x331   [Commons   ] File:Giza pyramid complex - 360.jpg
-OK    # 46 1920x1280  [Commons   ] File:Ancient Egypt Limestone Bakery Model, 6th Dynasty, 2350
-OK    # 47 1920x1495  [Commons   ] File:Egyptian Olives.jpg
+OK    # 40 1920x1410  [Commons   ] File:Egyptian goose (05633).jpg
+OK    # 41 1920x1280  [Commons   ] File:Egyptian President Abdel Fattah al-Sisi with representa
+OK    # 44 1920x1280  [Commons   ] File:Egyptian Koshari.jpg
+OK    # 45 1920x1440  [Commons   ] File:Grocery shop in Giza, Egypt.jpg
+OK    # 46 1920x1440  [Commons   ] File:Oriental Bakery - IMG 6454.jpg
+OK    # 47 1920x1276  [Commons   ] File:All Gizah Pyramids.jpg
 OK    # 48 1920x2227  [Commons   ] File:Egypt, New Kingdom, Dynasty 18 (1540-1296), reign of Am
-OK    # 49 1920x1280  [Commons   ] File:Hieratic ostracon with an inventory, limestone - Museo 
-OK    # 50 1920x1920  [Commons   ] File:Libyan desert glass, Great Sand Sea, Egypt.jpg
-OK    # 51 1920x692   [Commons   ] File:Giza pyramids and Khufu boat pit 2.jpg
-OK    # 52 1920x1440  [Commons   ] File:Grand Egyptian Museum - Khufu ship.jpg
+OK    # 49 1920x1495  [Commons   ] File:Egyptian Olives.jpg
+OK    # 50 1920x1331  [Commons   ] File:Egyptian food Koshary.jpg
+OK    # 51 1920x547   [Commons   ] File:Sphinx and the Great Pyramid of Giza panorama.jpg
+MISS  # 52 KHUFU                                 << Khufu ivory statuette
 OK    # 54 1920x1280  [Commons   ] File:Fragmentary relief from the mortuary temple of pharaoh 
-OK    # 56 1920x1021  [Commons   ] File:Chichen Itza 3.jpg
-OK    # 57 1920x1426  [Commons   ] File:Saqqara, Pyramid of Djoser and nearby tombs, Pictures, 
-MISS  # 58 DJOSER'S STEP PYRAMID                 << Saqqara complex
-OK    # 59 1920x1280  [Commons   ] File:26650- View south to the Red and Bent Pyramids from Saq
-OK    # 60 1920x1480  [Commons   ] File:Piece of waste limestone. Accounts, in black ink, by wo
-OK    # 61 1920x1437  [Commons   ] File:Bent abou.jpg
-OK    # 62 1920x1280  [Commons   ] File:Bent Pyramid and Red Pyramid from Saqqarah.JPG
-OK    # 63 1920x1280  [Commons   ] File:Base of Great Pyramid of Giza.JPG
-OK    # 66 1920x1263  [Commons   ] File:Pyramid of Khafre (32358840395).jpg
-OK    # 67 1920x2411  [Commons   ] File:Top-down plan of the rump of the Great Sphinx of Giza.t
-OK    # 68 1920x1282  [Commons   ] File:Great Sphinx of Giza (1).jpg
-OK    # 69 1920x1280  [Commons   ] File:Khafre Pyramid & The Sphinx of Egypt.jpg
-OK    # 70 1920x1280  [Commons   ] File:Pyramid of Menkaure in Giza May 2015.JPG
-OK    # 71 1920x1440  [Commons   ] File:Grocery shop in Giza, Egypt.jpg
+OK    # 56 1920x1519  [Commons   ] File:Saqqara, Pyramid of Djoser and nearby tombs, Pictures, 
+MISS  # 57 DJOSER'S STEP PYRAMID                 << Djoser colonnade
+MISS  # 58 DJOSER'S STEP PYRAMID                 << Saqqara
+OK    # 59 1920x2427  [Commons   ] File:Miscellanea, Dahshur, The Bent Pyramid, 1870, photo 1 o
+MISS  # 60 SNEFERU'S THREE ATTEMPTS              << Meidum pyramid
+OK    # 61 1920x1280  [Commons   ] File:Bent Pyramid and Red Pyramid from Saqqarah.JPG
+MISS  # 62 SNEFERU'S THREE ATTEMPTS              << Red Pyramid
+OK    # 63 1920x1440  [Commons   ] File:Pyramid of Cheops 02.JPG
+MISS  # 66 KHAFRE'S PYRAMID                      << Pyramid of Khafre
+OK    # 67 1920x1314  [Commons   ] File:Great Wave off Kanagawa2.jpg
+OK    # 68 1920x1280  [Commons   ] File:029 Great tit standing on flowering Wisteria in Glâne D
+MISS  # 69 THE GREAT SPHINX                      << Sphinx Khafre
+MISS  # 70 MENKAURE · THEN QUIET                 << Pyramid of Menkaure
+OK    # 71 1920x1280  [Commons   ] File:Great Sphinx of Giza (أبو الهول).jpg
 OK    # 72 1920x1268  [Commons   ] File:Les Anderson 2016-11-26 (Unsplash).jpg
-OK    # 73 1920x547   [Commons   ] File:Sphinx and the Great Pyramid of Giza panorama.jpg
-OK    # 74 1920x1280  [Commons   ] File:Nile crocodile (Crocodylus niloticus) and Egyptian gees
-OK    # 75 1920x1440  [Commons   ] File:The Nile, in Cairo.jpg
-OK    # 80 1920x1276  [Commons   ] File:Razor with handle, copper - Museo Egizio (Turin) S 8370
-OK    # 81 1920x919   [Commons   ] File:Tana Mission Routes between Lake Tana and Roseires. Sun
-OK    # 82 1920x914   [Commons   ] File:Felizardo, Amaury Sadock, Manuel Zarate, Kaxinawá nativ
+OK    # 73 1920x1280  [Commons   ] File:US paratroopers and partner nations jump of Giza Pyrami
+MISS  # 74 AND THE SITE WAS ON WATER             << Nile river Egypt
+MISS  # 75 AND THE SITE WAS ON WATER             << Nile Giza
+OK    # 80 1920x1280  [Commons   ] File:Egypt, Alexandria.jpg
+OK    # 81 1600x1200  [Commons   ] File:Egyptian papyrus, Rostov-on-Don, Russia.jpg
+OK    # 82 1920x1278  [Commons   ] File:Israelite Baptist Church Benton Harbor.jpg
 OK    # 83 1920x1453  [Commons   ] File:A long line of men are marching with their hands thrust
-MISS  # 85 THE WORKERS' SETTLEMENT               << Heit el-Ghurab
-OK    # 86 1920x1280  [Commons   ] File:Great Sphinx of Giza (أبو الهول).jpg
-OK    # 87 1920x1280  [Commons   ] File:US paratroopers and partner nations jump of Giza Pyrami
-OK    # 88 1920x1282  [Commons   ] File:Giza Pyramids during "Forever is Now" exhibition.jpg
-OK    # 89 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (10).jpg
-OK    # 91 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (11).jpg
-MISS  # 92 THEY WERE EATING BEEF                 << Giza cattle bones
-OK    # 94 1920x1440  [Commons   ] File:Giza Traffic.JPG
-OK    # 96 1920x1331  [Commons   ] File:Egyptian food Koshary.jpg
-OK    # 97 1920x1278  [Commons   ] File:Bread mould, clay - Museo Egizio, Turin S 16971 p01.jpg
-OK    # 98 1920x1280  [Commons   ] File:Bread22.JPG
-OK    #100 1920x1280  [Commons   ] File:Healing process.jpg
+OK    # 85 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (11).jpg
+OK    # 86 1920x1282  [Commons   ] File:Giza Pyramids during "Forever is Now" exhibition.jpg
+OK    # 87 1920x1440  [Commons   ] File:Giza Traffic.JPG
+OK    # 88 1920x1313  [Commons   ] File:Aerial view of swimming pool complex in Giza, Egypt (19
+OK    # 89 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (4).jpg
+OK    # 91 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (5).jpg
+OK    # 92 1920x1280  [Commons   ] File:Cattle in a village in Dinajpur district.jpg
+OK    # 94 1920x1280  [Commons   ] File:ISS-32 Pyramids at Giza, Egypt.jpg
+OK    # 96 1920x1280  [Commons   ] File:Bread22.JPG
+OK    # 97 1920x1280  [Commons   ] File:Bread man.JPG
+OK    # 98 1920x1280  [Commons   ] File:Bread mohanad.JPG
+OK    #100 1920x1278  [Commons   ] File:Human left femur, Tell Fara, Palestine, 100 BCE-200 CE 
 OK    #103 1920x1446  [Commons   ] File:Schiaparelli's excavations - Giza, Eastern necropolis, 
-OK    #105 1920x1501  [Commons   ] File:Lepsius-Expedition-Cheops-Pyramide (full).jpg
+OK    #105 1920x1440  [Commons   ] File:Grand Egyptian Museum - Khufu ship.jpg
 OK    #106 1920x867   [Commons   ] File:Friends indian.jpg
-OK    #107 1920x1280  [Commons   ] File:Kassel asv2022-02 img10 Orangerie.jpg
-OK    #108 1920x1313  [Commons   ] File:Aerial view of swimming pool complex in Giza, Egypt (19
-OK    #109 1920x1273  [Commons   ] File:Gizeh Cheops Chephren Mykerinos BW 1.jpg
-OK    #110 1920x1397  [Commons   ] File:(Covers to) سويش بوغازى واطرافلريند خريطه سى （Süveyş bo
-OK    #111 1920x2571  [Commons   ] File:Стела начальника гончаров Пепи.jpg
-OK    #112 1920x2546  [Commons   ] File:Beer jar, baked clay - Museo Egizio, Turin S 1906 p01.j
-OK    #113 1920x1280  [Commons   ] File:Jar, baked clay - Museo Egizio, Turin S 8811 p03.jpg
-OK    #115 1920x1280  [Commons   ] File:Egypt, Alexandria.jpg
-OK    #116 1920x1280  [Commons   ] File:Mastaba - cult chapel of Merib 04.jpg
-OK    #118 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (4).jpg
-OK    #119 1920x740   [Commons   ] File:Piramidi di Giza Giza pyramids (53613601937).jpg
-MISS  #123 2013 — WADI AL-JARF                   << Wadi al-Jarf
-MISS  #124 2013 — WADI AL-JARF                   << Wadi al-Jarf excavation
-OK    #125 1920x639   [Commons   ] File:Wadi Bani Khalid RB.jpg
-OK    #126 1920x1918  [Commons   ] File:Elizabeth Coatsworth - The Sun's Diary (page 88 crop)B.
-OK    #127 1920x1281  [Commons   ] File:Limestone Quarry 4.jpg
-OK    #128 1920x1617  [Commons   ] File:Medamud. Temple of Montu. Workers transport block on a 
-OK    #129 1920x1504  [Commons   ] File:Papyrus, hiéroglyphes, inscriptions et médailles. Plan,
+MISS  #107 FRIENDS OF KHUFU · DRUNKARDS OF MENK  << relieving chambers ceiling
+OK    #108 1920x1273  [Commons   ] File:Gizeh Cheops Chephren Mykerinos BW 1.jpg
+OK    #109 1920x1440  [Commons   ] File:2016 maiatza giza katea errausketarik ez 11.jpg
+OK    #110 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (6).jpg
+OK    #111 1920x2546  [Commons   ] File:Beer jar, baked clay - Museo Egizio, Turin S 1906 p01.j
+OK    #112 1920x2636  [Commons   ] File:Beer jar, baked clay - Museo Egizio, Turin S 1912 p01.j
+OK    #113 1920x1277  [Commons   ] File:Jar for one of the 'seven sacred oils', closed with lin
+OK    #115 1920x438   [Commons   ] File:Demotic papyrus containing two payment contracts - Muse
+OK    #116 1920x933   [Commons   ] File:Egypt, Giza,, western cemetery, excavations of Montague
+OK    #118 1920x740   [Commons   ] File:Piramidi di Giza Giza pyramids (53613601937).jpg
+OK    #119 1920x725   [Commons   ] File:Giza Pyramids with Camel (46886275394).jpg
+MISS  #123 2013 — WADI AL-JARF                   << Wadi el-Jarf
+MISS  #124 2013 — WADI AL-JARF                   << Wadi el-Jarf
+MISS  #125 MERER — AN OVERSEER                   << Wadi al-Jarf papyri
+MISS  #126 A MIDDLE MANAGER KEPT A LOG           << Merer diary papyrus
+OK    #127 1024x678   [Commons   ] File:Egyptian Boy 1.jpg
+OK    #128 960x722   [Commons   ] File:Sunset in Upper Egypt.jpg
+MISS  #129 IT LISTS THE DAYS · THE LOADS         << Merer papyrus detail
 OK    #130 1920x1222  [Commons   ] File:Eduard Friedrich Ferdinand Beer's comparison of the Tur
-OK    #131 1920x1280  [Commons   ] File:Relief fragments from the funerary temple of pharaoh Ha
-OK    #132 1920x1072  [Commons   ] File:France from sea to sea (1913) (14802162723).jpg
-OK    #133 1920x530   [Commons   ] File:Wadi Bani Khalid, Omán, 2024-08-17, DD 36-42 PAN.jpg
-OK    #134 1920x1385  [Commons   ] File:Papyrus (cheval de course) - btv1b531199958.jpg
-OK    #135 1920x1280  [Commons   ] File:Nile monitor lizard (Varanus niloticus) head.jpg
-OK    #136 1920x1825  [Commons   ] File:Nile River Delta, Egypt (34309720823).jpg
-OK    #138 1920x1344  [Commons   ] File:Aswan, Stone quarry, 1914, photo 1 of 3 - Archivio foto
-OK    #139 1920x1280  [Commons   ] File:Cantera del obelisco inacabado, Asuán, Egipto, 2022-04-
-OK    #140 1920x2560  [Commons   ] File:Unfinished Obelisk in Aswan.jpg
-OK    #141 1920x1376  [Commons   ] File:The Pyramids at Cairo - Twenty-four Views by Henry Salt
-MISS  #142 THE FLOOD WAS THE CALENDAR            << nilometer engraving
+OK    #131 1920x2063  [Commons   ] File:Historical Map of the Coptic Dialects.png
+OK    #132 1920x1385  [Commons   ] File:Papyrus (cheval de course) - btv1b531199958.jpg
+OK    #133 1920x639   [Commons   ] File:Wadi Bani Khalid RB.jpg
+OK    #134 1920x1440  [Commons   ] File:Papyrus (cheval de course) - btv1b531199958 (Cropped) 1
+MISS  #135 THE NILE WAS NOT A BARRIER            << Nile river
+MISS  #136 IT WAS THE MOTORWAY                   << Nile satellite Egypt
+MISS  #138 ASWAN GRANITE — 1,000 KM UPSTREAM     << Aswan granite quarry
+MISS  #139 ASWAN GRANITE — 1,000 KM UPSTREAM     << unfinished obelisk
+OK    #140 1920x1275  [Commons   ] File:Site of the Unfinished Obelisk (14447550546).jpg
+MISS  #141 THE FLOOD WAS THE CALENDAR            << Nile inundation engraving
+MISS  #142 THE FLOOD WAS THE CALENDAR            << nilometer
 OK    #143 1920x1712  [Commons   ] File:White Nile, Sudan ESA23823958.jpeg
-OK    #145 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 01.jpg
-OK    #146 1920x2868  [Commons   ] File:Gizeh Sonnenbarke BW 3.jpg
-OK    #147 1920x1799  [Commons   ] File:43 Meter lang und 6 Meter breit ist das Khufu- Schiff i
-OK    #149 1920x991   [Commons   ] File:Wadi Bani Khalid East RB.jpg
-OK    #150 1920x1440  [Commons   ] File:The Wadi Ejili.jpg
-OK    #151 1920x285   [Commons   ] File:Wadi Hitan (Whale Valley) Panorama.jpg
-OK    #152 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 02.jpg
-OK    #153 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 03.jpg
-OK    #154 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 04.jpg
-OK    #156 1600x1200  [Commons   ] File:Egyptian papyrus, Rostov-on-Don, Russia.jpg
-OK    #157 1920x1282  [Commons   ] File:Detail. Fabrication of papyrus boats. Wall fragment fro
-OK    #159 1920x1281  [Commons   ] File:Razor with handle, copper - Museo Egizio (Turin) S 8371
-OK    #162 1920x1440  [Commons   ] File:Papyrus (cheval de course) - btv1b531199958 (Cropped) 1
-OK    #168 1920x1626  [Commons   ] File:Dayr al-Barsha. Tombe van Djehutihotep Grafkamer Reliëf
-OK    #169 1920x1626  [Commons   ] File:Dayr al-Barsha. Tombe van Djehutihotep Grafkamer Reliëf
-MISS  #181 A ROOM NOBODY HAD SEEN · 2023, ANOTH  << ScanPyramids corridor
-MISS  #182 A ROOM NOBODY HAD SEEN · 2023, ANOTH  << ScanPyramids corridor
+OK    #145 1920x692   [Commons   ] File:Giza pyramids and Khufu boat pit 2.jpg
+OK    #146 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 01.jpg
+OK    #147 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 02.jpg
+OK    #149 1920x530   [Commons   ] File:Wadi Bani Khalid, Omán, 2024-08-17, DD 36-42 PAN.jpg
+OK    #150 1920x991   [Commons   ] File:Wadi Bani Khalid East RB.jpg
+OK    #151 1920x1440  [Commons   ] File:The Wadi Ejili.jpg
+OK    #152 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 03.jpg
+OK    #153 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 04.jpg
+OK    #154 1920x1080  [Commons   ] File:By ovedc - Khufu ship - 05.jpg
+OK    #156 1920x1397  [Commons   ] File:Theban region, Temple Complex of Amon in Karnak, 19th c
+OK    #157 1920x2401  [Commons   ] File:Egyptian Vulture in Jodbeed Gadhwala Conservation Reser
+OK    #159 1536x2048  [Commons   ] File:Egyptian coptic priest pray in the church.jpg
+OK    #162 1920x1539  [Commons   ] File:Papyrus. Hieratischer Papyrus. No. I, Lin. 1-77 (NYPL b
+MISS  #168 DEIR EL-BERSHA WALL PAINTING          << Djehutihotep
+MISS  #169 WATER POURED ON THE SAND              << Djehutihotep
+OK    #181 1920x806   [Commons   ] File:SP KazanskyCathedral 2370.jpg
+OK    #182 1920x1279  [Commons   ] File:Vesilest (Arrenurus sp.).jpg
 OK    #185 1920x1280  [Commons   ] File:Gíza, Egyiptom. A nagy szfinx, jobbra a háttérben a Haf
-MISS  #186 MEASURING THE SKY                     << pyramid night stars
-OK    #187 1920x828   [Commons   ] File:King's Cross Station Euston Road 2012-05-27.jpg
-OK    #188 1920x872   [Commons   ] File:King's Cross Western Concourse - central position - 201
-OK    #189 1920x1278  [Commons   ] File:Gordion "Midas" grave chamber in tumulus 0885.jpg
-OK    #192 1920x1357  [Commons   ] File:Dülmen, Kreuzkapelle, Bänke -- 2021 -- 7365.jpg
-OK    #193 1920x1280  [Commons   ] File:Brügge (B), St.-Salvator-Kathedrale -- 2018 -- 8559.jpg
-OK    #194 1920x1280  [Commons   ] File:Helmet of Will Davison at the 2025 Adelaide Grand Final
-OK    #195 1920x1505  [Commons   ] File:Standard with an image of the god Wepwawet, wood - Muse
-OK    #196 1920x1505  [Commons   ] File:Stendardo con immagine del dio Upuaut 1CHA2708.tif
-OK    #197 1920x1275  [Commons   ] File:Standard with an image of the god Wepwawet, wood - Muse
-OK    #198 1920x1229  [Commons   ] File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) 
-OK    #199 1920x640   [Commons   ] File:Chichen Itza 2.jpg
-OK    #200 1920x1280  [Commons   ] File:Donkey and the Pyramid of Djoser.JPG
-OK    #201 1920x1273  [Commons   ] File:Pyramid Railway Station.JPG
-OK    #202 1920x1333  [Commons   ] File:1992-08-Cairo-Touloun-Mosque-in-Cairo-Tomb-of-Caliph.jp
-OK    #203 1920x1354  [Commons   ] File:John Frederick Lewis The street and mosque al Ghouri in
-OK    #204 1920x1440  [Commons   ] File:The Great Sphinx of Giza with the Great Pyramid in the 
-OK    #205 1920x1280  [Commons   ] File:Cheops Pyramid wind erosion.jpg
-OK    #206 1920x1280  [Commons   ] File:Relief d'intronisation de Nitocritis - Horus (détail).j
-MISS  #207 HE DIED → OSIRIS                      << Osiris relief
-OK    #208 1920x1281  [Commons   ] File:Statue of a man offering a shrine with the image of Osi
-OK    #210 1920x1500  [Commons   ] File:Giza, Pyramids, Pictures, 1870, photo 19 of 27 - Archiv
-OK    #211 1920x1282  [Commons   ] File:Statue of King Khafre (53280945214).jpg
-MISS  #212 A PROCESS — NOT A ROOM                << Khafre causeway view
-OK    #213 1920x1280  [Commons   ] File:Car speeding past Pyramid of Khafre Giza Egypt.JPG
-OK    #214 1920x1280  [Commons   ] File:Great Pyramid of Giza May 2015.JPG
-OK    #217 1920x1280  [Commons   ] File:Tsuru City merchant museum Weighing scales.jpg
-OK    #218 1920x1536  [Commons   ] File:30 Doradus, Tarantula Nebula.jpg
-OK    #219 1920x1289  [Commons   ] File:Ba bird amulet, gold - Museo Egizio, Turin C 6696 p02.j
-OK    #221 1920x1280  [Commons   ] File:ISS-32 Pyramids at Giza, Egypt.jpg
-OK    #222 1920x229   [Commons   ] File:L'Architecture française (Marot) BnF RES-V-371 173v-f37
-OK    #224 1920x1440  [Commons   ] File:Unas-Pyramide (Sakkara) 13.jpg
-OK    #225 1920x1765  [Commons   ] File:Limestone wall block fragment showing the cartouche of 
+OK    #186 1920x1440  [Commons   ] File:Khafre's Pyramid, Giza.jpg
+MISS  #187 70-TONNE BEAMS, 60 M UP               << King's Chamber granite
+OK    #188 1920x1280  [Commons   ] File:Great Pyramid of Giza May 2015.JPG
+OK    #189 1920x1280  [Commons   ] File:Great Pyramid of Giza - 1.jpg
+MISS  #192 FIVE RELIEF CHAMBERS                  << relieving chambers Khufu
+OK    #193 1920x1282  [Commons   ] File:Church, Qalb Lozeh (قلب لوزة), Syria - Doorway from nav
+OK    #194 1920x2521  [Commons   ] File:Davison's Directory Map of Minneapolis, Minn. - DPLA - 
+OK    #195 1920x1505  [Commons   ] File:Stendardo con immagine del dio Upuaut 1CHA2708.tif
+OK    #196 1920x1275  [Commons   ] File:Standard with an image of the god Wepwawet, wood - Muse
+OK    #197 1920x1920  [Commons   ] File:Estela funeraria de Trifón, British Museum.jpg
+MISS  #198 AND THE CASING                        << pyramid casing stones
+MISS  #199 JOINTS A FRACTION OF A MILLIMETRE     << pyramid casing joint
+MISS  #200 JOINTS A FRACTION OF A MILLIMETRE     << pyramid casing fitted
+MISS  #201 JOINTS A FRACTION OF A MILLIMETRE     << pyramid casing smooth
+MISS  #202 STRIPPED FOR THE MOSQUES OF CAIRO     << Cairo mosque stone
+MISS  #203 STRIPPED FOR THE MOSQUES OF CAIRO     << Cairo mosque stone
+OK    #204 1920x1536  [Commons   ] File:1922 Index of Great Trigonometrical Survey of India.jpg
+MISS  #205 NOT A TOMB AS YOU THINK               << pyramid interior
+OK    #206 1920x2603  [Commons   ] File:Dioses egipcios, Amón y Horus - A740864.jpg
+MISS  #207 HE DIED → OSIRIS                      << Osiris
+MISS  #208 HE DIED → OSIRIS                      << Osiris statue
+MISS  #210 A PROCESS — NOT A ROOM                << valley temple Khafre
+MISS  #211 A PROCESS — NOT A ROOM                << valley temple Khafre blocks
+MISS  #212 A PROCESS — NOT A ROOM                << Khafre causeway
+MISS  #213 THE CAUSEWAY — BETWEEN TWO WORLDS     << Khafre causeway
+OK    #214 1920x1280  [Commons   ] File:Great Pyramid of Giza 2010 2.jpg
+MISS  #217 HOLDING ORDER AGAINST CHAOS           << Weighing of the Heart
+MISS  #218 HOLDING ORDER AGAINST CHAOS           << Weighing Heart detail
+MISS  #219 KA — THE LIFE FORCE · BA — THE TRAVE  << ba bird Egyptian
+MISS  #221 THE CHAMBERS ARE A ROUTE              << Grand Gallery Khufu
+MISS  #222 THE CHAMBERS ARE A ROUTE              << Grand Gallery
+OK    #224 1920x1021  [Commons   ] File:Chichen Itza 3.jpg
+OK    #225 1920x640   [Commons   ] File:Chichen Itza 2.jpg
 OK    #226 1920x1275  [Commons   ] File:St Lythans burial chamber (4793).jpg
-OK    #229 1920x1440  [Commons   ] File:The Great Sphinx of Giza with the Great Pyramid in the 
-OK    #230 1920x1295  [Commons   ] File:The land of civilization.jpg
+OK    #229 1920x1292  [Commons   ] File:Giza Great Pyramid of Khufu (9793898043).jpg
+OK    #230 1920x1294  [Commons   ] File:Giza Great Pyramid of Khufu (9793885004).jpg
 OK    #231 1920x1446  [Commons   ] File:Ruined building on Devil's Dyke hillfort (1) 2025-08-16
-OK    #234 1920x1275  [Commons   ] File:High Aswan Dam (built to control the Nile floods, store
-MISS  #235 THE NILE FAILED TO FLOOD              << drought Egypt landscape
+MISS  #234 THE NILE FAILED TO FLOOD              << drought Nile desert
+OK    #235 1920x1280  [Commons   ] File:Signs of drought in the largest dam in Morocco.jpg
 OK    #236 1920x1280  [Commons   ] File:Coconuts - single and cracked open.jpg
-OK    #241 1920x1648  [Commons   ] File:Sneferu Pyramid waste limestone block. Hole in bottom, 
+MISS  #241 THE PYRAMID AGE OVER IN A CENTURY     << collapsed pyramid
 OK    #242 1920x1446  [Commons   ] File:Ruined building on Devil's Dyke hillfort (2) 2025-08-16
-OK    #243 1920x1219  [Commons   ] File:The Great Sphinx, Pyramids of Gizeh-1839) by David Robe
-OK    #244 1024x678   [Commons   ] File:Egyptian Boy 1.jpg
-MISS  #245 GOVERNORS' TOMBS RIVAL THE KING'S     << rock-cut tomb facade
-OK    #247 1600x1200  [Commons   ] File:Illahun mudbrick.jpg
-OK    #249 1920x1280  [Commons   ] File:The camel strides across the golden desert, making its 
-OK    #250 960x722   [Commons   ] File:Sunset in Upper Egypt.jpg
-OK    #251 1920x227   [Commons   ] File:Dead Vlei, Sossusvlei, Namibia, 2018-08-06, DD 018-033 
+OK    #243 1920x2639  [Commons   ] File:Map of the Giza Plateau emphasizing the pyramid precinc
+OK    #244 1536x2048  [Commons   ] File:Egyptian coptic priests praying the holy mass.jpg
+MISS  #245 GOVERNORS' TOMBS RIVAL THE KING'S     << rock-cut tomb
+MISS  #247 SMALLER · CHEAPER · HURRIED           << mudbrick pyramid
+OK    #249 1263x1582  [Commons   ] File:Ahmed Amin.jpg
+OK    #250 1920x1280  [Commons   ] File:Mohamed Abdelzaher - White Desert, Egypt 00.jpg
+OK    #251 1920x613   [Commons   ] File:Sun, Moon and Telescopes above the Desert (ESO).jpg
 OK    #252 1920x834   [Commons   ] File:THE GREAT WALL OF CHINA.jpg
 OK    #253 1920x1000  [Commons   ] File:Uxmal Governor's Palace from Great Pyramid, 1901 stereo
-OK    #256 1920x1280  [Commons   ] File:Herma of Herodotus and Thucydides, Plaster cast, Hostin
-OK    #257 1920x1280  [Commons   ] File:Herma of Herodotus and Thucydides, Plaster cast, Hostin
-OK    #258 1245x838   [Commons   ] File:A Dhow Episode, the capture of a slaver off the East Co
-OK    #259 1920x1453  [Commons   ] File:A long line of men are marching with their hands thrust
-OK    #260 1920x1277  [Commons   ] File:The Giza Pyramids.jpg
-OK    #262 1920x714   [Commons   ] File:Giza pyramids and Khufu boat pit.jpg
-OK    #263 1920x1153  [Commons   ] File:At the centre of the Great Pyramid (47315820161).jpg
-OK    #264 1920x1468  [Commons   ] File:Perring1839bd1 0017.jpg
-OK    #267 1920x1539  [Commons   ] File:Papyrus. Hieratischer Papyrus. No. I, Lin. 1-77 (NYPL b
-OK    #271 1920x725   [Commons   ] File:Giza Pyramids with Camel (46886275394).jpg
-OK    #272 1920x1280  [Commons   ] File:Limestone stele of Djehutihotep and family, Late 12th D
-MISS  #274 A STATE · A RIVER · A GENERATION      << Giza plateau panorama
-OK    #276 1920x1280  [Commons   ] File:Neo-Assyrian Relief of Workers with Ropes for Transport
-OK    #277 1920x2356  [Commons   ] File:G. Ebers (ed.), Papyros Ebers, 1875 Wellcome L0016592.j
+MISS  #256 HERODOTUS — 2,000 YEARS LATER         << Herodotus bust
+MISS  #257 HERODOTUS — 2,000 YEARS LATER         << Herodotus engraving
+OK    #258 1200x1600  [Commons   ] File:Egypt. Coptic Ortohodox (9200944184).jpg
+OK    #259 1090x2048  [Commons   ] File:Hieroglyphic on egyptian sarcophagus.jpg
+OK    #260 1920x1440  [Commons   ] File:Wiki For Human Rights (Armenian Activists Now) (7).jpg
+OK    #262 1920x1474  [Commons   ] File:Schiaparelli's excavations - Giza, Western necropolis, 
+OK    #263 1920x1501  [Commons   ] File:Lepsius-Expedition-Cheops-Pyramide (full).jpg
+MISS  #264 NO IMAGES · NO SPELLS · ALMOST SILEN  << pyramid chamber wall
+OK    #267 1920x1536  [Commons   ] File:Papyrus. Hieratischer Papyrus. No. I, Lin. 154-234. (je
+OK    #271 1833x1208  [Commons   ] File:Giza-pyramids.JPG
+MISS  #272 THE EVIDENCE WE HAVE                  << Djehutihotep
+OK    #274 1024x768   [Commons   ] File:סמינר ארכיאולוגי במצרים - פירמידה גדולה בגיזה.jpg
+MISS  #276 PAID · FED · HEALED · BURIED BESIDE   << Egyptian workers relief
+OK    #277 992x1371  [Commons   ] File:15th century egyptian anatomy of horse.jpg
 OK    #279 1920x1237  [Commons   ] File:Stanley and the white heroes in Africa; being an editio
-OK    #280 1920x1440  [Commons   ] File:Pyramid of Cheops 02.JPG
-OK    #281 1920x1292  [Commons   ] File:Giza Great Pyramid of Khufu (9793898043).jpg
+OK    #280 1920x1284  [Commons   ] File:Giza Great Pyramid of Khufu (9793952173).jpg
+OK    #281 1920x1326  [Commons   ] File:Brehm's Life of animals - a complete natural history fo
 
-TOTAL 193  OK 177  MISS/DLERR 16
+TOTAL 193  OK 131  MISS/DLERR 62
