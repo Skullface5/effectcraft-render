@@ -1,0 +1,1704 @@
+{
+ "archival": [
+  {
+   "n": 1,
+   "kind": "photo",
+   "cap": "2.3 MILLION BLOCKS",
+   "file": "gp/img/001_2-3-million-blocks.jpg"
+  },
+  {
+   "n": 2,
+   "kind": "photo",
+   "cap": "146 METRES TALL",
+   "file": "gp/img/002_146-metres-tall.jpg"
+  },
+  {
+   "n": 3,
+   "kind": "photo",
+   "cap": "4,500 YEARS OLD",
+   "file": "gp/img/003_4-500-years-old.jpg"
+  },
+  {
+   "n": 4,
+   "kind": "photo",
+   "cap": "NO WHEELS · NO IRON · NO ZERO",
+   "file": "gp/img/004_no-wheels-no-iron-no-zero.jpg"
+  },
+  {
+   "n": 5,
+   "kind": "photo",
+   "cap": "NOT HOW — WHO",
+   "file": "gp/img/005_not-how-who.jpg"
+  },
+  {
+   "n": 6,
+   "kind": "art",
+   "cap": "THE STORY YOU WERE TOLD",
+   "file": "gp/img/006_the-story-you-were-told.jpg"
+  },
+  {
+   "n": 7,
+   "kind": "engraving",
+   "cap": "THE SLAVES",
+   "file": "gp/img/007_the-slaves.jpg"
+  },
+  {
+   "n": 8,
+   "kind": "engraving",
+   "cap": "THE WHIPS",
+   "file": "gp/img/008_the-whips.jpg"
+  },
+  {
+   "n": 9,
+   "kind": "art",
+   "cap": "THE ALIENS",
+   "file": "gp/img/009_the-aliens.jpg"
+  },
+  {
+   "n": 10,
+   "kind": "photo",
+   "cap": "\"MYSTERY\"",
+   "file": "gp/img/010_mystery.jpg"
+  },
+  {
+   "n": 12,
+   "kind": "photo",
+   "cap": "THE FULL STORY",
+   "file": "gp/img/012_the-full-story.jpg"
+  },
+  {
+   "n": 13,
+   "kind": "photo",
+   "cap": "THE FULL STORY",
+   "file": "gp/img/013_the-full-story.jpg"
+  },
+  {
+   "n": 14,
+   "kind": "photo",
+   "cap": "THE FULL STORY",
+   "file": "gp/img/014_the-full-story.jpg"
+  },
+  {
+   "n": 15,
+   "kind": "photo",
+   "cap": "THE FULL STORY",
+   "file": "gp/img/015_the-full-story.jpg"
+  },
+  {
+   "n": 16,
+   "kind": "photo",
+   "cap": "THE QUESTION NOBODY ASKS",
+   "file": "gp/img/016_the-question-nobody-asks.jpg"
+  },
+  {
+   "n": 17,
+   "kind": "photo",
+   "cap": "START WITH SCALE",
+   "file": "gp/img/017_start-with-scale.jpg"
+  },
+  {
+   "n": 18,
+   "kind": "photo",
+   "cap": "2.3 MILLION BLOCKS",
+   "file": "gp/img/018_2-3-million-blocks.jpg"
+  },
+  {
+   "n": 19,
+   "kind": "photo",
+   "cap": "2.5 TONNES EACH",
+   "file": "gp/img/019_2-5-tonnes-each.jpg"
+  },
+  {
+   "n": 22,
+   "kind": "photo",
+   "cap": "146 M · TALLEST FOR 4,000 YRS",
+   "file": "gp/img/022_146-m-tallest-for-4-000-yrs.jpg"
+  },
+  {
+   "n": 25,
+   "kind": "photo",
+   "cap": "CORE — LOCAL LIMESTONE",
+   "file": "gp/img/025_core-local-limestone.jpg"
+  },
+  {
+   "n": 26,
+   "kind": "photo",
+   "cap": "CORE — LOCAL LIMESTONE",
+   "file": "gp/img/026_core-local-limestone.jpg"
+  },
+  {
+   "n": 27,
+   "kind": "photo",
+   "cap": "CASING — TURA LIMESTONE",
+   "file": "gp/img/027_casing-tura-limestone.jpg"
+  },
+  {
+   "n": 28,
+   "kind": "photo",
+   "cap": "GRANITE — ASWAN, 1,000 KM",
+   "file": "gp/img/028_granite-aswan-1-000-km.jpg"
+  },
+  {
+   "n": 35,
+   "kind": "photo",
+   "cap": "A SUPPLY CHAIN NEEDS A HEADCOUNT",
+   "file": "gp/img/035_a-supply-chain-needs-a-headcount.jpg"
+  },
+  {
+   "n": 36,
+   "kind": "photo",
+   "cap": "A SUPPLY CHAIN NEEDS A HEADCOUNT",
+   "file": "gp/img/036_a-supply-chain-needs-a-headcount.jpg"
+  },
+  {
+   "n": 37,
+   "kind": "engraving",
+   "cap": "A SUPPLY CHAIN NEEDS A HEADCOUNT",
+   "file": "gp/img/037_a-supply-chain-needs-a-headcount.jpg"
+  },
+  {
+   "n": 39,
+   "kind": "engraving",
+   "cap": "A STATE, NOT A TRIBE",
+   "file": "gp/img/039_a-state-not-a-tribe.jpg"
+  },
+  {
+   "n": 40,
+   "kind": "engraving",
+   "cap": "A STATE, NOT A TRIBE",
+   "file": "gp/img/040_a-state-not-a-tribe.jpg"
+  },
+  {
+   "n": 41,
+   "kind": "engraving",
+   "cap": "A STATE, NOT A TRIBE",
+   "file": "gp/img/041_a-state-not-a-tribe.jpg"
+  },
+  {
+   "n": 44,
+   "kind": "engraving",
+   "cap": "IT DOES NOT SURVIVE ON FEAR",
+   "file": "gp/img/044_it-does-not-survive-on-fear.jpg"
+  },
+  {
+   "n": 45,
+   "kind": "photo",
+   "cap": "FEAR DOES NOT RUN BAKERIES",
+   "file": "gp/img/045_fear-does-not-run-bakeries.jpg"
+  },
+  {
+   "n": 46,
+   "kind": "artifact",
+   "cap": "FEAR DOES NOT RUN BAKERIES",
+   "file": "gp/img/046_fear-does-not-run-bakeries.jpg"
+  },
+  {
+   "n": 47,
+   "kind": "artifact",
+   "cap": "FEAR DOES NOT RUN BAKERIES",
+   "file": "gp/img/047_fear-does-not-run-bakeries.jpg"
+  },
+  {
+   "n": 48,
+   "kind": "engraving",
+   "cap": "SOMETHING ORGANISED ALL OF IT",
+   "file": "gp/img/048_something-organised-all-of-it.jpg"
+  },
+  {
+   "n": 49,
+   "kind": "artifact",
+   "cap": "SOMETHING ORGANISED ALL OF IT",
+   "file": "gp/img/049_something-organised-all-of-it.jpg"
+  },
+  {
+   "n": 50,
+   "kind": "photo",
+   "cap": "PAPERWORK IN THE SAND",
+   "file": "gp/img/050_paperwork-in-the-sand.jpg"
+  },
+  {
+   "n": 51,
+   "kind": "photo",
+   "cap": "GIZA IS A COMPLEX",
+   "file": "gp/img/051_giza-is-a-complex.jpg"
+  },
+  {
+   "n": 52,
+   "kind": "artifact",
+   "cap": "KHUFU",
+   "file": "gp/img/052_khufu.jpg"
+  },
+  {
+   "n": 54,
+   "kind": "engraving",
+   "cap": "c.2560 BC · 4TH DYNASTY",
+   "file": "gp/img/054_c-2560-bc-4th-dynasty.jpg"
+  },
+  {
+   "n": 56,
+   "kind": "photo",
+   "cap": "DJOSER'S STEP PYRAMID",
+   "file": "gp/img/056_djoser-s-step-pyramid.jpg"
+  },
+  {
+   "n": 57,
+   "kind": "photo",
+   "cap": "DJOSER'S STEP PYRAMID",
+   "file": "gp/img/057_djoser-s-step-pyramid.jpg"
+  },
+  {
+   "n": 58,
+   "kind": "photo",
+   "cap": "DJOSER'S STEP PYRAMID",
+   "file": "gp/img/058_djoser-s-step-pyramid.jpg"
+  },
+  {
+   "n": 59,
+   "kind": "photo",
+   "cap": "SNEFERU'S THREE ATTEMPTS",
+   "file": "gp/img/059_sneferu-s-three-attempts.jpg"
+  },
+  {
+   "n": 60,
+   "kind": "photo",
+   "cap": "SNEFERU'S THREE ATTEMPTS",
+   "file": "gp/img/060_sneferu-s-three-attempts.jpg"
+  },
+  {
+   "n": 61,
+   "kind": "photo",
+   "cap": "SNEFERU'S THREE ATTEMPTS",
+   "file": "gp/img/061_sneferu-s-three-attempts.jpg"
+  },
+  {
+   "n": 62,
+   "kind": "photo",
+   "cap": "SNEFERU'S THREE ATTEMPTS",
+   "file": "gp/img/062_sneferu-s-three-attempts.jpg"
+  },
+  {
+   "n": 63,
+   "kind": "photo",
+   "cap": "KHUFU — THE PERFECTED VERSION",
+   "file": "gp/img/063_khufu-the-perfected-version.jpg"
+  },
+  {
+   "n": 66,
+   "kind": "photo",
+   "cap": "KHAFRE'S PYRAMID",
+   "file": "gp/img/066_khafre-s-pyramid.jpg"
+  },
+  {
+   "n": 67,
+   "kind": "photo",
+   "cap": "THE GREAT SPHINX",
+   "file": "gp/img/067_the-great-sphinx.jpg"
+  },
+  {
+   "n": 68,
+   "kind": "photo",
+   "cap": "THE GREAT SPHINX",
+   "file": "gp/img/068_the-great-sphinx.jpg"
+  },
+  {
+   "n": 69,
+   "kind": "photo",
+   "cap": "THE GREAT SPHINX",
+   "file": "gp/img/069_the-great-sphinx.jpg"
+  },
+  {
+   "n": 70,
+   "kind": "photo",
+   "cap": "MENKAURE · THEN QUIET",
+   "file": "gp/img/070_menkaure-then-quiet.jpg"
+  },
+  {
+   "n": 71,
+   "kind": "photo",
+   "cap": "QUARRIED FROM THE GROUND IT STANDS ON",
+   "file": "gp/img/071_quarried-from-the-ground-it-stands-on.jpg"
+  },
+  {
+   "n": 72,
+   "kind": "photo",
+   "cap": "QUARRIED FROM THE GROUND IT STANDS ON",
+   "file": "gp/img/072_quarried-from-the-ground-it-stands-on.jpg"
+  },
+  {
+   "n": 73,
+   "kind": "photo",
+   "cap": "QUARRIED FROM THE GROUND IT STANDS ON",
+   "file": "gp/img/073_quarried-from-the-ground-it-stands-on.jpg"
+  },
+  {
+   "n": 74,
+   "kind": "photo",
+   "cap": "AND THE SITE WAS ON WATER",
+   "file": "gp/img/074_and-the-site-was-on-water.jpg"
+  },
+  {
+   "n": 75,
+   "kind": "photo",
+   "cap": "AND THE SITE WAS ON WATER",
+   "file": "gp/img/075_and-the-site-was-on-water.jpg"
+  },
+  {
+   "n": 80,
+   "kind": "artifact",
+   "cap": "CUT WITH COPPER",
+   "file": "gp/img/080_cut-with-copper.jpg"
+  },
+  {
+   "n": 81,
+   "kind": "engraving",
+   "cap": "SURVEYING · SUPERVISION · STANDARD",
+   "file": "gp/img/081_surveying-supervision-standard.jpg"
+  },
+  {
+   "n": 82,
+   "kind": "engraving",
+   "cap": "THE POPULAR IMAGE — SLAVES",
+   "file": "gp/img/082_the-popular-image-slaves.jpg"
+  },
+  {
+   "n": 83,
+   "kind": "engraving",
+   "cap": "WHIPPED · STARVED · BURIED IN SAND",
+   "file": "gp/img/083_whipped-starved-buried-in-sand.jpg"
+  },
+  {
+   "n": 85,
+   "kind": "photo",
+   "cap": "THE WORKERS' SETTLEMENT",
+   "file": "gp/img/085_the-workers-settlement.jpg"
+  },
+  {
+   "n": 86,
+   "kind": "photo",
+   "cap": "THE WORKERS' SETTLEMENT",
+   "file": "gp/img/086_the-workers-settlement.jpg"
+  },
+  {
+   "n": 87,
+   "kind": "photo",
+   "cap": "THE WORKERS' SETTLEMENT",
+   "file": "gp/img/087_the-workers-settlement.jpg"
+  },
+  {
+   "n": 88,
+   "kind": "photo",
+   "cap": "THE WORKERS' SETTLEMENT",
+   "file": "gp/img/088_the-workers-settlement.jpg"
+  },
+  {
+   "n": 89,
+   "kind": "photo",
+   "cap": "NOT HOVELS",
+   "file": "gp/img/089_not-hovels.jpg"
+  },
+  {
+   "n": 91,
+   "kind": "photo",
+   "cap": "A WORKFORCE KEPT FOR YEARS",
+   "file": "gp/img/091_a-workforce-kept-for-years.jpg"
+  },
+  {
+   "n": 92,
+   "kind": "photo",
+   "cap": "THEY WERE EATING BEEF",
+   "file": "gp/img/092_they-were-eating-beef.jpg"
+  },
+  {
+   "n": 94,
+   "kind": "photo",
+   "cap": "FEEDING 20,000 — EVERY DAY",
+   "file": "gp/img/094_feeding-20-000-every-day.jpg"
+  },
+  {
+   "n": 96,
+   "kind": "artifact",
+   "cap": "BREAD — 100,000s OF MOULDS",
+   "file": "gp/img/096_bread-100-000s-of-moulds.jpg"
+  },
+  {
+   "n": 97,
+   "kind": "artifact",
+   "cap": "BREAD — 100,000s OF MOULDS",
+   "file": "gp/img/097_bread-100-000s-of-moulds.jpg"
+  },
+  {
+   "n": 98,
+   "kind": "artifact",
+   "cap": "BREAD — 100,000s OF MOULDS",
+   "file": "gp/img/098_bread-100-000s-of-moulds.jpg"
+  },
+  {
+   "n": 100,
+   "kind": "photo",
+   "cap": "MEDICINE — HEALED FRACTURES",
+   "file": "gp/img/100_medicine-healed-fractures.jpg"
+  },
+  {
+   "n": 103,
+   "kind": "photo",
+   "cap": "BURIED BESIDE THEIR KING",
+   "file": "gp/img/103_buried-beside-their-king.jpg"
+  },
+  {
+   "n": 105,
+   "kind": "photo",
+   "cap": "FRIENDS OF KHUFU · DRUNKARDS OF MENKAURE",
+   "file": "gp/img/105_friends-of-khufu-drunkards-of-menkaure.jpg"
+  },
+  {
+   "n": 106,
+   "kind": "photo",
+   "cap": "FRIENDS OF KHUFU · DRUNKARDS OF MENKAURE",
+   "file": "gp/img/106_friends-of-khufu-drunkards-of-menkaure.jpg"
+  },
+  {
+   "n": 107,
+   "kind": "photo",
+   "cap": "FRIENDS OF KHUFU · DRUNKARDS OF MENKAURE",
+   "file": "gp/img/107_friends-of-khufu-drunkards-of-menkaure.jpg"
+  },
+  {
+   "n": 108,
+   "kind": "photo",
+   "cap": "TEAMS WITH PRIDE",
+   "file": "gp/img/108_teams-with-pride.jpg"
+  },
+  {
+   "n": 109,
+   "kind": "photo",
+   "cap": "WOMEN · CHILDREN · CRAFTS",
+   "file": "gp/img/109_women-children-crafts.jpg"
+  },
+  {
+   "n": 110,
+   "kind": "photo",
+   "cap": "A COMPANY TOWN — NOT A CAMP",
+   "file": "gp/img/110_a-company-town-not-a-camp.jpg"
+  },
+  {
+   "n": 111,
+   "kind": "artifact",
+   "cap": "BREAD & BEER — STAMPED & RATIONED",
+   "file": "gp/img/111_bread-beer-stamped-rationed.jpg"
+  },
+  {
+   "n": 112,
+   "kind": "artifact",
+   "cap": "BREAD & BEER — STAMPED & RATIONED",
+   "file": "gp/img/112_bread-beer-stamped-rationed.jpg"
+  },
+  {
+   "n": 113,
+   "kind": "artifact",
+   "cap": "BREAD & BEER — STAMPED & RATIONED",
+   "file": "gp/img/113_bread-beer-stamped-rationed.jpg"
+  },
+  {
+   "n": 115,
+   "kind": "artifact",
+   "cap": "A STATE WITH ACCOUNTS",
+   "file": "gp/img/115_a-state-with-accounts.jpg"
+  },
+  {
+   "n": 116,
+   "kind": "photo",
+   "cap": "COMPETITION ON SITE",
+   "file": "gp/img/116_competition-on-site.jpg"
+  },
+  {
+   "n": 118,
+   "kind": "artifact",
+   "cap": "A WORKING MAN'S STELA",
+   "file": "gp/img/118_a-working-man-s-stela.jpg"
+  },
+  {
+   "n": 119,
+   "kind": "artifact",
+   "cap": "A WORKING MAN'S STELA",
+   "file": "gp/img/119_a-working-man-s-stela.jpg"
+  },
+  {
+   "n": 123,
+   "kind": "photo",
+   "cap": "2013 — WADI AL-JARF",
+   "file": "gp/img/123_2013-wadi-al-jarf.jpg"
+  },
+  {
+   "n": 124,
+   "kind": "photo",
+   "cap": "2013 — WADI AL-JARF",
+   "file": "gp/img/124_2013-wadi-al-jarf.jpg"
+  },
+  {
+   "n": 125,
+   "kind": "photo",
+   "cap": "MERER — AN OVERSEER",
+   "file": "gp/img/125_merer-an-overseer.jpg"
+  },
+  {
+   "n": 126,
+   "kind": "photo",
+   "cap": "A MIDDLE MANAGER KEPT A LOG",
+   "file": "gp/img/126_a-middle-manager-kept-a-log.jpg"
+  },
+  {
+   "n": 127,
+   "kind": "photo",
+   "cap": "FERRYING TURA LIMESTONE",
+   "file": "gp/img/127_ferrying-tura-limestone.jpg"
+  },
+  {
+   "n": 128,
+   "kind": "photo",
+   "cap": "FERRYING TURA LIMESTONE",
+   "file": "gp/img/128_ferrying-tura-limestone.jpg"
+  },
+  {
+   "n": 129,
+   "kind": "photo",
+   "cap": "IT LISTS THE DAYS · THE LOADS",
+   "file": "gp/img/129_it-lists-the-days-the-loads.jpg"
+  },
+  {
+   "n": 130,
+   "kind": "photo",
+   "cap": "THE DELIVERIES · THE CREWS",
+   "file": "gp/img/130_the-deliveries-the-crews.jpg"
+  },
+  {
+   "n": 131,
+   "kind": "photo",
+   "cap": "QUARRIES · LOADING · WRONG WIND",
+   "file": "gp/img/131_quarries-loading-wrong-wind.jpg"
+  },
+  {
+   "n": 132,
+   "kind": "photo",
+   "cap": "A DAY THEY WERE NOT PAID",
+   "file": "gp/img/132_a-day-they-were-not-paid.jpg"
+  },
+  {
+   "n": 133,
+   "kind": "photo",
+   "cap": "THE OLDEST WRITING IN EGYPT",
+   "file": "gp/img/133_the-oldest-writing-in-egypt.jpg"
+  },
+  {
+   "n": 134,
+   "kind": "photo",
+   "cap": "THE OLDEST WRITING IN EGYPT",
+   "file": "gp/img/134_the-oldest-writing-in-egypt.jpg"
+  },
+  {
+   "n": 135,
+   "kind": "photo",
+   "cap": "THE NILE WAS NOT A BARRIER",
+   "file": "gp/img/135_the-nile-was-not-a-barrier.jpg"
+  },
+  {
+   "n": 136,
+   "kind": "photo",
+   "cap": "IT WAS THE MOTORWAY",
+   "file": "gp/img/136_it-was-the-motorway.jpg"
+  },
+  {
+   "n": 138,
+   "kind": "photo",
+   "cap": "ASWAN GRANITE — 1,000 KM UPSTREAM",
+   "file": "gp/img/138_aswan-granite-1-000-km-upstream.jpg"
+  },
+  {
+   "n": 139,
+   "kind": "photo",
+   "cap": "ASWAN GRANITE — 1,000 KM UPSTREAM",
+   "file": "gp/img/139_aswan-granite-1-000-km-upstream.jpg"
+  },
+  {
+   "n": 140,
+   "kind": "photo",
+   "cap": "ASWAN GRANITE — 1,000 KM UPSTREAM",
+   "file": "gp/img/140_aswan-granite-1-000-km-upstream.jpg"
+  },
+  {
+   "n": 141,
+   "kind": "engraving",
+   "cap": "THE FLOOD WAS THE CALENDAR",
+   "file": "gp/img/141_the-flood-was-the-calendar.jpg"
+  },
+  {
+   "n": 142,
+   "kind": "engraving",
+   "cap": "THE FLOOD WAS THE CALENDAR",
+   "file": "gp/img/142_the-flood-was-the-calendar.jpg"
+  },
+  {
+   "n": 143,
+   "kind": "photo",
+   "cap": "THE FLOOD WAS THE CALENDAR",
+   "file": "gp/img/143_the-flood-was-the-calendar.jpg"
+  },
+  {
+   "n": 145,
+   "kind": "artifact",
+   "cap": "THE KHUFU SHIP",
+   "file": "gp/img/145_the-khufu-ship.jpg"
+  },
+  {
+   "n": 146,
+   "kind": "photo",
+   "cap": "THE KHUFU SHIP",
+   "file": "gp/img/146_the-khufu-ship.jpg"
+  },
+  {
+   "n": 147,
+   "kind": "photo",
+   "cap": "THE KHUFU SHIP",
+   "file": "gp/img/147_the-khufu-ship.jpg"
+  },
+  {
+   "n": 149,
+   "kind": "photo",
+   "cap": "WADI AL-JARF HARBOUR — ANCHORS",
+   "file": "gp/img/149_wadi-al-jarf-harbour-anchors.jpg"
+  },
+  {
+   "n": 150,
+   "kind": "photo",
+   "cap": "WADI AL-JARF HARBOUR — ANCHORS",
+   "file": "gp/img/150_wadi-al-jarf-harbour-anchors.jpg"
+  },
+  {
+   "n": 151,
+   "kind": "photo",
+   "cap": "WADI AL-JARF HARBOUR — ANCHORS",
+   "file": "gp/img/151_wadi-al-jarf-harbour-anchors.jpg"
+  },
+  {
+   "n": 152,
+   "kind": "artifact",
+   "cap": "1,000 NUMBERED PIECES",
+   "file": "gp/img/152_1-000-numbered-pieces.jpg"
+  },
+  {
+   "n": 153,
+   "kind": "artifact",
+   "cap": "1,000 NUMBERED PIECES",
+   "file": "gp/img/153_1-000-numbered-pieces.jpg"
+  },
+  {
+   "n": 154,
+   "kind": "photo",
+   "cap": "1,000 NUMBERED PIECES",
+   "file": "gp/img/154_1-000-numbered-pieces.jpg"
+  },
+  {
+   "n": 156,
+   "kind": "engraving",
+   "cap": "MERER'S BOAT — ITS CREW, ITS LOADS",
+   "file": "gp/img/156_merer-s-boat-its-crew-its-loads.jpg"
+  },
+  {
+   "n": 157,
+   "kind": "engraving",
+   "cap": "A RIVER FLEET ON A TIMETABLE",
+   "file": "gp/img/157_a-river-fleet-on-a-timetable.jpg"
+  },
+  {
+   "n": 159,
+   "kind": "artifact",
+   "cap": "COPPER SAWS · CHISELS · MALLETS · NO IRON",
+   "file": "gp/img/159_copper-saws-chisels-mallets-no-iron.jpg"
+  },
+  {
+   "n": 162,
+   "kind": "photo",
+   "cap": "WE HAVE THE RECEIPT",
+   "file": "gp/img/162_we-have-the-receipt.jpg"
+  },
+  {
+   "n": 168,
+   "kind": "photo",
+   "cap": "DEIR EL-BERSHA WALL PAINTING",
+   "file": "gp/img/168_deir-el-bersha-wall-painting.jpg"
+  },
+  {
+   "n": 169,
+   "kind": "photo",
+   "cap": "WATER POURED ON THE SAND",
+   "file": "gp/img/169_water-poured-on-the-sand.jpg"
+  },
+  {
+   "n": 181,
+   "kind": "photo",
+   "cap": "A ROOM NOBODY HAD SEEN · 2023, ANOTHER CORRIDOR",
+   "file": "gp/img/181_a-room-nobody-had-seen-2023-another-corr.jpg"
+  },
+  {
+   "n": 182,
+   "kind": "photo",
+   "cap": "A ROOM NOBODY HAD SEEN · 2023, ANOTHER CORRIDOR",
+   "file": "gp/img/182_a-room-nobody-had-seen-2023-another-corr.jpg"
+  },
+  {
+   "n": 185,
+   "kind": "photo",
+   "cap": "MEASURING THE SKY",
+   "file": "gp/img/185_measuring-the-sky.jpg"
+  },
+  {
+   "n": 186,
+   "kind": "photo",
+   "cap": "MEASURING THE SKY",
+   "file": "gp/img/186_measuring-the-sky.jpg"
+  },
+  {
+   "n": 187,
+   "kind": "photo",
+   "cap": "70-TONNE BEAMS, 60 M UP",
+   "file": "gp/img/187_70-tonne-beams-60-m-up.jpg"
+  },
+  {
+   "n": 188,
+   "kind": "photo",
+   "cap": "70-TONNE BEAMS, 60 M UP",
+   "file": "gp/img/188_70-tonne-beams-60-m-up.jpg"
+  },
+  {
+   "n": 189,
+   "kind": "photo",
+   "cap": "70-TONNE BEAMS, 60 M UP",
+   "file": "gp/img/189_70-tonne-beams-60-m-up.jpg"
+  },
+  {
+   "n": 192,
+   "kind": "photo",
+   "cap": "FIVE RELIEF CHAMBERS",
+   "file": "gp/img/192_five-relief-chambers.jpg"
+  },
+  {
+   "n": 193,
+   "kind": "photo",
+   "cap": "FIVE RELIEF CHAMBERS",
+   "file": "gp/img/193_five-relief-chambers.jpg"
+  },
+  {
+   "n": 194,
+   "kind": "photo",
+   "cap": "FIVE RELIEF CHAMBERS",
+   "file": "gp/img/194_five-relief-chambers.jpg"
+  },
+  {
+   "n": 195,
+   "kind": "photo",
+   "cap": "A ROBOT FOUND DOORS IN THE SHAFTS",
+   "file": "gp/img/195_a-robot-found-doors-in-the-shafts.jpg"
+  },
+  {
+   "n": 196,
+   "kind": "photo",
+   "cap": "A ROBOT FOUND DOORS IN THE SHAFTS",
+   "file": "gp/img/196_a-robot-found-doors-in-the-shafts.jpg"
+  },
+  {
+   "n": 197,
+   "kind": "photo",
+   "cap": "A ROBOT FOUND DOORS IN THE SHAFTS",
+   "file": "gp/img/197_a-robot-found-doors-in-the-shafts.jpg"
+  },
+  {
+   "n": 198,
+   "kind": "photo",
+   "cap": "AND THE CASING",
+   "file": "gp/img/198_and-the-casing.jpg"
+  },
+  {
+   "n": 199,
+   "kind": "photo",
+   "cap": "JOINTS A FRACTION OF A MILLIMETRE",
+   "file": "gp/img/199_joints-a-fraction-of-a-millimetre.jpg"
+  },
+  {
+   "n": 200,
+   "kind": "photo",
+   "cap": "JOINTS A FRACTION OF A MILLIMETRE",
+   "file": "gp/img/200_joints-a-fraction-of-a-millimetre.jpg"
+  },
+  {
+   "n": 201,
+   "kind": "photo",
+   "cap": "JOINTS A FRACTION OF A MILLIMETRE",
+   "file": "gp/img/201_joints-a-fraction-of-a-millimetre.jpg"
+  },
+  {
+   "n": 202,
+   "kind": "photo",
+   "cap": "STRIPPED FOR THE MOSQUES OF CAIRO",
+   "file": "gp/img/202_stripped-for-the-mosques-of-cairo.jpg"
+  },
+  {
+   "n": 203,
+   "kind": "photo",
+   "cap": "STRIPPED FOR THE MOSQUES OF CAIRO",
+   "file": "gp/img/203_stripped-for-the-mosques-of-cairo.jpg"
+  },
+  {
+   "n": 204,
+   "kind": "photo",
+   "cap": "YOU'VE SEEN ITS SKELETON",
+   "file": "gp/img/204_you-ve-seen-its-skeleton.jpg"
+  },
+  {
+   "n": 205,
+   "kind": "photo",
+   "cap": "NOT A TOMB AS YOU THINK",
+   "file": "gp/img/205_not-a-tomb-as-you-think.jpg"
+  },
+  {
+   "n": 206,
+   "kind": "artifact",
+   "cap": "THE KING WAS HORUS ON EARTH",
+   "file": "gp/img/206_the-king-was-horus-on-earth.jpg"
+  },
+  {
+   "n": 207,
+   "kind": "artifact",
+   "cap": "HE DIED → OSIRIS",
+   "file": "gp/img/207_he-died-osiris.jpg"
+  },
+  {
+   "n": 208,
+   "kind": "artifact",
+   "cap": "HE DIED → OSIRIS",
+   "file": "gp/img/208_he-died-osiris.jpg"
+  },
+  {
+   "n": 210,
+   "kind": "photo",
+   "cap": "A PROCESS — NOT A ROOM",
+   "file": "gp/img/210_a-process-not-a-room.jpg"
+  },
+  {
+   "n": 211,
+   "kind": "photo",
+   "cap": "A PROCESS — NOT A ROOM",
+   "file": "gp/img/211_a-process-not-a-room.jpg"
+  },
+  {
+   "n": 212,
+   "kind": "photo",
+   "cap": "A PROCESS — NOT A ROOM",
+   "file": "gp/img/212_a-process-not-a-room.jpg"
+  },
+  {
+   "n": 213,
+   "kind": "photo",
+   "cap": "THE CAUSEWAY — BETWEEN TWO WORLDS",
+   "file": "gp/img/213_the-causeway-between-two-worlds.jpg"
+  },
+  {
+   "n": 214,
+   "kind": "photo",
+   "cap": "SEALED CHAMBER · SHAFTS TO THE STARS",
+   "file": "gp/img/214_sealed-chamber-shafts-to-the-stars.jpg"
+  },
+  {
+   "n": 217,
+   "kind": "art",
+   "cap": "HOLDING ORDER AGAINST CHAOS",
+   "file": "gp/img/217_holding-order-against-chaos.jpg"
+  },
+  {
+   "n": 218,
+   "kind": "art",
+   "cap": "HOLDING ORDER AGAINST CHAOS",
+   "file": "gp/img/218_holding-order-against-chaos.jpg"
+  },
+  {
+   "n": 219,
+   "kind": "artifact",
+   "cap": "KA — THE LIFE FORCE · BA — THE TRAVELLER",
+   "file": "gp/img/219_ka-the-life-force-ba-the-traveller.jpg"
+  },
+  {
+   "n": 221,
+   "kind": "photo",
+   "cap": "THE CHAMBERS ARE A ROUTE",
+   "file": "gp/img/221_the-chambers-are-a-route.jpg"
+  },
+  {
+   "n": 222,
+   "kind": "photo",
+   "cap": "THE CHAMBERS ARE A ROUTE",
+   "file": "gp/img/222_the-chambers-are-a-route.jpg"
+  },
+  {
+   "n": 224,
+   "kind": "photo",
+   "cap": "THE PYRAMID TEXTS — OLDEST SPELLS",
+   "file": "gp/img/224_the-pyramid-texts-oldest-spells.jpg"
+  },
+  {
+   "n": 225,
+   "kind": "photo",
+   "cap": "THE PYRAMID TEXTS — OLDEST SPELLS",
+   "file": "gp/img/225_the-pyramid-texts-oldest-spells.jpg"
+  },
+  {
+   "n": 226,
+   "kind": "photo",
+   "cap": "THE PYRAMID TEXTS — OLDEST SPELLS",
+   "file": "gp/img/226_the-pyramid-texts-oldest-spells.jpg"
+  },
+  {
+   "n": 229,
+   "kind": "photo",
+   "cap": "146 M — FOR ONE MAN'S JOURNEY",
+   "file": "gp/img/229_146-m-for-one-man-s-journey.jpg"
+  },
+  {
+   "n": 230,
+   "kind": "photo",
+   "cap": "BUT THEY BELIEVED IT WORKED",
+   "file": "gp/img/230_but-they-believed-it-worked.jpg"
+  },
+  {
+   "n": 231,
+   "kind": "photo",
+   "cap": "AFTER KHUFU — SMALLER",
+   "file": "gp/img/231_after-khufu-smaller.jpg"
+  },
+  {
+   "n": 234,
+   "kind": "photo",
+   "cap": "THE NILE FAILED TO FLOOD",
+   "file": "gp/img/234_the-nile-failed-to-flood.jpg"
+  },
+  {
+   "n": 235,
+   "kind": "photo",
+   "cap": "THE NILE FAILED TO FLOOD",
+   "file": "gp/img/235_the-nile-failed-to-flood.jpg"
+  },
+  {
+   "n": 236,
+   "kind": "photo",
+   "cap": "THE NILE FAILED TO FLOOD",
+   "file": "gp/img/236_the-nile-failed-to-flood.jpg"
+  },
+  {
+   "n": 241,
+   "kind": "photo",
+   "cap": "THE PYRAMID AGE OVER IN A CENTURY",
+   "file": "gp/img/241_the-pyramid-age-over-in-a-century.jpg"
+  },
+  {
+   "n": 242,
+   "kind": "photo",
+   "cap": "THE PYRAMID AGE OVER IN A CENTURY",
+   "file": "gp/img/242_the-pyramid-age-over-in-a-century.jpg"
+  },
+  {
+   "n": 243,
+   "kind": "photo",
+   "cap": "THE PYRAMID AGE OVER IN A CENTURY",
+   "file": "gp/img/243_the-pyramid-age-over-in-a-century.jpg"
+  },
+  {
+   "n": 244,
+   "kind": "photo",
+   "cap": "GOVERNORS' TOMBS RIVAL THE KING'S",
+   "file": "gp/img/244_governors-tombs-rival-the-king-s.jpg"
+  },
+  {
+   "n": 245,
+   "kind": "photo",
+   "cap": "GOVERNORS' TOMBS RIVAL THE KING'S",
+   "file": "gp/img/245_governors-tombs-rival-the-king-s.jpg"
+  },
+  {
+   "n": 247,
+   "kind": "photo",
+   "cap": "SMALLER · CHEAPER · HURRIED",
+   "file": "gp/img/247_smaller-cheaper-hurried.jpg"
+  },
+  {
+   "n": 249,
+   "kind": "photo",
+   "cap": "ONE DAY THERE IS NOBODY LEFT",
+   "file": "gp/img/249_one-day-there-is-nobody-left.jpg"
+  },
+  {
+   "n": 250,
+   "kind": "photo",
+   "cap": "ONE DAY THERE IS NOBODY LEFT",
+   "file": "gp/img/250_one-day-there-is-nobody-left.jpg"
+  },
+  {
+   "n": 251,
+   "kind": "photo",
+   "cap": "ONE DAY THERE IS NOBODY LEFT",
+   "file": "gp/img/251_one-day-there-is-nobody-left.jpg"
+  },
+  {
+   "n": 252,
+   "kind": "photo",
+   "cap": "BUILT ONCE · NEVER AGAIN",
+   "file": "gp/img/252_built-once-never-again.jpg"
+  },
+  {
+   "n": 253,
+   "kind": "photo",
+   "cap": "BUILT ONCE · NEVER AGAIN",
+   "file": "gp/img/253_built-once-never-again.jpg"
+  },
+  {
+   "n": 256,
+   "kind": "art",
+   "cap": "HERODOTUS — 2,000 YEARS LATER",
+   "file": "gp/img/256_herodotus-2-000-years-later.jpg"
+  },
+  {
+   "n": 257,
+   "kind": "engraving",
+   "cap": "HERODOTUS — 2,000 YEARS LATER",
+   "file": "gp/img/257_herodotus-2-000-years-later.jpg"
+  },
+  {
+   "n": 258,
+   "kind": "engraving",
+   "cap": "100,000 MEN · 20 YEARS · WHIPS",
+   "file": "gp/img/258_100-000-men-20-years-whips.jpg"
+  },
+  {
+   "n": 259,
+   "kind": "engraving",
+   "cap": "100,000 MEN · 20 YEARS · WHIPS",
+   "file": "gp/img/259_100-000-men-20-years-whips.jpg"
+  },
+  {
+   "n": 260,
+   "kind": "photo",
+   "cap": "THE GROUND SAYS OTHERWISE",
+   "file": "gp/img/260_the-ground-says-otherwise.jpg"
+  },
+  {
+   "n": 262,
+   "kind": "photo",
+   "cap": "THE SARCOPHAGUS IS EMPTY",
+   "file": "gp/img/262_the-sarcophagus-is-empty.jpg"
+  },
+  {
+   "n": 263,
+   "kind": "photo",
+   "cap": "NO IMAGES · NO SPELLS · ALMOST SILENT",
+   "file": "gp/img/263_no-images-no-spells-almost-silent.jpg"
+  },
+  {
+   "n": 264,
+   "kind": "photo",
+   "cap": "NO IMAGES · NO SPELLS · ALMOST SILENT",
+   "file": "gp/img/264_no-images-no-spells-almost-silent.jpg"
+  },
+  {
+   "n": 267,
+   "kind": "photo",
+   "cap": "ALIENS? THEY WROTE A WORK LOG",
+   "file": "gp/img/267_aliens-they-wrote-a-work-log.jpg"
+  },
+  {
+   "n": 271,
+   "kind": "photo",
+   "cap": "THE EVIDENCE WE HAVE",
+   "file": "gp/img/271_the-evidence-we-have.jpg"
+  },
+  {
+   "n": 272,
+   "kind": "photo",
+   "cap": "THE EVIDENCE WE HAVE",
+   "file": "gp/img/272_the-evidence-we-have.jpg"
+  },
+  {
+   "n": 274,
+   "kind": "photo",
+   "cap": "A STATE · A RIVER · A GENERATION",
+   "file": "gp/img/274_a-state-a-river-a-generation.jpg"
+  },
+  {
+   "n": 276,
+   "kind": "engraving",
+   "cap": "PAID · FED · HEALED · BURIED BESIDE THEIR KING",
+   "file": "gp/img/276_paid-fed-healed-buried-beside-their-king.jpg"
+  },
+  {
+   "n": 277,
+   "kind": "engraving",
+   "cap": "PAID · FED · HEALED · BURIED BESIDE THEIR KING",
+   "file": "gp/img/277_paid-fed-healed-buried-beside-their-king.jpg"
+  },
+  {
+   "n": 279,
+   "kind": "photo",
+   "cap": "A MONUMENT TO ORGANISATION",
+   "file": "gp/img/279_a-monument-to-organisation.jpg"
+  },
+  {
+   "n": 280,
+   "kind": "photo",
+   "cap": "A MONUMENT TO ORGANISATION",
+   "file": "gp/img/280_a-monument-to-organisation.jpg"
+  },
+  {
+   "n": 281,
+   "kind": "photo",
+   "cap": "A MONUMENT TO ORGANISATION",
+   "file": "gp/img/281_a-monument-to-organisation.jpg"
+  }
+ ],
+ "engineered": [
+  {
+   "n": 11,
+   "kind": "card",
+   "cap": "THE FULL STORY",
+   "vis": "TITLE CARD — THE GREAT PYRAMID: THE FULL STORY"
+  },
+  {
+   "n": 20,
+   "kind": "card",
+   "cap": "2,300,000",
+   "vis": "NUMBER CARD: 2,300,000"
+  },
+  {
+   "n": 21,
+   "kind": "card",
+   "cap": "6 MILLION TONNES",
+   "vis": "NUMBER CARD: 6,000,000 T"
+  },
+  {
+   "n": 23,
+   "kind": "card",
+   "cap": "UNTIL THE MIDDLE AGES",
+   "vis": "TIMELINE CARD: 2560 BC → 1300 AD"
+  },
+  {
+   "n": 24,
+   "kind": "map",
+   "cap": "THREE MATERIALS · THREE PLACES",
+   "vis": "MATERIAL MAP: plateau / Tura / Aswan"
+  },
+  {
+   "n": 29,
+   "kind": "map",
+   "cap": "THREE SUPPLY CHAINS · BRONZE AGE",
+   "vis": "SUPPLY-ROUTE MAP (river lines)"
+  },
+  {
+   "n": 30,
+   "kind": "card",
+   "cap": "THE MATHS WHERE THE MYTH DIES",
+   "vis": "CARD: 'DO THE MATHS'"
+  },
+  {
+   "n": 31,
+   "kind": "card",
+   "cap": "2.3M BLOCKS IN 20 YEARS",
+   "vis": "NUMBER CARD: 2.3M / 20 YRS"
+  },
+  {
+   "n": 32,
+   "kind": "card",
+   "cap": "ONE BLOCK EVERY 2 MINUTES",
+   "vis": "NUMBER CARD: 1 BLOCK / 2 MIN"
+  },
+  {
+   "n": 33,
+   "kind": "card",
+   "cap": "DAY · NIGHT · 20 YEARS",
+   "vis": "CARD build: DAY / NIGHT / 20 YEARS / NEVER STOP"
+  },
+  {
+   "n": 34,
+   "kind": "card",
+   "cap": "NOT A MIRACLE — A SUPPLY CHAIN",
+   "vis": "CARD: 'THAT IS NOT A MIRACLE'"
+  },
+  {
+   "n": 38,
+   "kind": "card",
+   "cap": "20,000–30,000 AT PEAK",
+   "vis": "village aerial + NUMBER CARD"
+  },
+  {
+   "n": 42,
+   "kind": "card",
+   "cap": "A TWENTY-FIVE-YEAR PLAN",
+   "vis": "CARD: 'PLAN 25 YEARS AHEAD'"
+  },
+  {
+   "n": 43,
+   "kind": "card",
+   "cap": "OUTPUT vs INVENTION",
+   "vis": "CARD: 'THE PYRAMID IS THE OUTPUT'"
+  },
+  {
+   "n": 53,
+   "kind": "card",
+   "cap": "c.2560 BC · 4TH DYNASTY",
+   "vis": "DATE CARD: c.2560 BC"
+  },
+  {
+   "n": 55,
+   "kind": "card",
+   "cap": "A PYRAMID IS A TECHNOLOGY",
+   "vis": "CARD: 'A PYRAMID IS A TECHNOLOGY'"
+  },
+  {
+   "n": 64,
+   "kind": "card",
+   "cap": "TWENTY-FIVE YEARS",
+   "vis": "NUMBER CARD: 25 YEARS"
+  },
+  {
+   "n": 65,
+   "kind": "diagram",
+   "cap": "TEMPLE · CAUSEWAY · TOWN",
+   "vis": "SITE-PLAN DIAGRAM (all structures)"
+  },
+  {
+   "n": 76,
+   "kind": "diagram",
+   "cap": "THE HARBOUR — FOUND 1990s & 2011",
+   "vis": "HARBOUR-BASIN DIAGRAM"
+  },
+  {
+   "n": 77,
+   "kind": "diagram",
+   "cap": "A PYRAMID ON A WATERFRONT",
+   "vis": "HARBOUR DIAGRAM: quays, boats, ramps"
+  },
+  {
+   "n": 78,
+   "kind": "diagram",
+   "cap": "LEVELLED TO A FEW CENTIMETRES",
+   "vis": "LEVELLING DIAGRAM (water / sighting)"
+  },
+  {
+   "n": 79,
+   "kind": "card",
+   "cap": "230 M — A FEW CM",
+   "vis": "NUMBER CARD: 230 M / FEW CM"
+  },
+  {
+   "n": 84,
+   "kind": "card",
+   "cap": "THE OPPOSITE OF THE TRUTH",
+   "vis": "CARD: 'THE OPPOSITE OF THE TRUTH'"
+  },
+  {
+   "n": 90,
+   "kind": "diagram",
+   "cap": "PLANNED BARRACKS",
+   "vis": "BARRACKS-PLAN DIAGRAM (galleries/dorms)"
+  },
+  {
+   "n": 93,
+   "kind": "card",
+   "cap": "NOT THE DIET OF A STARVING SLAVE",
+   "vis": "CARD: 'BEEF'"
+  },
+  {
+   "n": 95,
+   "kind": "card",
+   "cap": "EVERY DAY FOR TWO DECADES",
+   "vis": "FLOW CARD: BREED·SHIP·BREW·BAKE·DELIVER"
+  },
+  {
+   "n": 99,
+   "kind": "card",
+   "cap": "BREAD, AT FACTORY SCALE",
+   "vis": "CARD: 'FACTORY SCALE'"
+  },
+  {
+   "n": 101,
+   "kind": "card",
+   "cap": "SET · SPLINTED · KEPT ALIVE",
+   "vis": "CARD: 'HEALED'"
+  },
+  {
+   "n": 102,
+   "kind": "card",
+   "cap": "SOMEBODY PAID TO FIX HIM",
+   "vis": "CARD: 'WORTH FIXING'"
+  },
+  {
+   "n": 104,
+   "kind": "card",
+   "cap": "A PRIVILEGE — NOT A SLAVE'S",
+   "vis": "CARD: 'A CLAIM ON HIS AFTERLIFE'"
+  },
+  {
+   "n": 114,
+   "kind": "card",
+   "cap": "BEER WAS CALORIES — AND CLEAN",
+   "vis": "CARD: 'CLEANER THAN THE WATER'"
+  },
+  {
+   "n": 117,
+   "kind": "card",
+   "cap": "TAGGING, 4,500 YEARS EARLY",
+   "vis": "CARD: 'THE SAME INSTINCT'"
+  },
+  {
+   "n": 120,
+   "kind": "card",
+   "cap": "SOMEBODY THOUGHT IT WORTH CARVING",
+   "vis": "CARD"
+  },
+  {
+   "n": 121,
+   "kind": "card",
+   "cap": "FED · HOUSED · HEALED · HONOURED",
+   "vis": "CARD (four words)"
+  },
+  {
+   "n": 122,
+   "kind": "card",
+   "cap": "A SPINE. A SYSTEM. RECORDS.",
+   "vis": "CARD: SYSTEM"
+  },
+  {
+   "n": 137,
+   "kind": "map",
+   "cap": "TURA → GIZA BY RIVER",
+   "vis": "ANIMATED ROUTE MAP"
+  },
+  {
+   "n": 144,
+   "kind": "card",
+   "cap": "NOT A PROBLEM — THE SCHEDULE",
+   "vis": "CARD: 'THE CALENDAR'"
+  },
+  {
+   "n": 148,
+   "kind": "card",
+   "cap": "OLDEST INTACT SHIP ON EARTH",
+   "vis": "CARD: '43 M · OLDEST INTACT SHIP'"
+  },
+  {
+   "n": 155,
+   "kind": "map",
+   "cap": "CEDAR FROM LEBANON",
+   "vis": "LEBANON ROUTE MAP"
+  },
+  {
+   "n": 158,
+   "kind": "card",
+   "cap": "NOT MUSCLE — A NAVY",
+   "vis": "CARD: 'A NAVY'"
+  },
+  {
+   "n": 160,
+   "kind": "card",
+   "cap": "NO IRON",
+   "vis": "CARD: 'NO IRON'"
+  },
+  {
+   "n": 161,
+   "kind": "map",
+   "cap": "COPPER FROM SINAI",
+   "vis": "SINAI ROUTE MAP"
+  },
+  {
+   "n": 163,
+   "kind": "diagram",
+   "cap": "TWO AND A HALF TONNES — NO WHEEL",
+   "vis": "SLEDGE DIAGRAM (sledge + rope crew)"
+  },
+  {
+   "n": 164,
+   "kind": "diagram",
+   "cap": "DRAG IT — SLEDGE ON WET SAND",
+   "vis": "SLEDGE DIAGRAM"
+  },
+  {
+   "n": 165,
+   "kind": "diagram",
+   "cap": "THE AMSTERDAM EXPERIMENT",
+   "vis": "FRICTION DIAGRAM (wet halves friction)"
+  },
+  {
+   "n": 166,
+   "kind": "diagram",
+   "cap": "DRY SAND — A BOW WAVE",
+   "vis": "FRICTION DIAGRAM (dry)"
+  },
+  {
+   "n": 167,
+   "kind": "diagram",
+   "cap": "DAMP SAND — A SLIPWAY",
+   "vis": "FRICTION DIAGRAM (damp)"
+  },
+  {
+   "n": 170,
+   "kind": "card",
+   "cap": "FRICTION — SOLVED 4,000 YEARS EARLY",
+   "vis": "CARD: 'FRICTION, 2650 BC'"
+  },
+  {
+   "n": 171,
+   "kind": "card",
+   "cap": "THE LIFT — NOBODY HAS FOUND THE RAMP",
+   "vis": "CARD: 'WHERE IS THE RAMP?'"
+  },
+  {
+   "n": 172,
+   "kind": "diagram",
+   "cap": "STRAIGHT · SPIRAL · INTERNAL",
+   "vis": "RAMP 3-UP DIAGRAM"
+  },
+  {
+   "n": 173,
+   "kind": "diagram",
+   "cap": "STRAIGHT RAMP — A MOUNTAIN ITSELF",
+   "vis": "STRAIGHT-RAMP DIAGRAM"
+  },
+  {
+   "n": 174,
+   "kind": "diagram",
+   "cap": "SPIRAL RAMP — A TIGHT TURN",
+   "vis": "SPIRAL-RAMP DIAGRAM"
+  },
+  {
+   "n": 175,
+   "kind": "diagram",
+   "cap": "INTERNAL RAMP — UNSEEN DESIGN",
+   "vis": "INTERNAL-RAMP DIAGRAM"
+  },
+  {
+   "n": 176,
+   "kind": "diagram",
+   "cap": "1 TONNE PULL → 1.5 TONNES UP",
+   "vis": "FORCE DIAGRAM (15% slope)"
+  },
+  {
+   "n": 177,
+   "kind": "card",
+   "cap": "PHYSICS ISN'T THE PROBLEM — LOGISTICS IS",
+   "vis": "CARD: 'LOGISTICS'"
+  },
+  {
+   "n": 178,
+   "kind": "diagram",
+   "cap": "2017 — MUON TOMOGRAPHY",
+   "vis": "MUON-SCAN DIAGRAM"
+  },
+  {
+   "n": 179,
+   "kind": "diagram",
+   "cap": "A VOID ABOVE THE GRAND GALLERY",
+   "vis": "VOID DIAGRAM"
+  },
+  {
+   "n": 180,
+   "kind": "diagram",
+   "cap": "4,500 YEARS · MILLIONS OF VISITORS",
+   "vis": "VOID DIAGRAM, highlighted"
+  },
+  {
+   "n": 183,
+   "kind": "diagram",
+   "cap": "ALIGNED TO TRUE NORTH",
+   "vis": "ALIGNMENT / TRUE-NORTH DIAGRAM"
+  },
+  {
+   "n": 184,
+   "kind": "card",
+   "cap": "3 ARCMINUTES — 1/20th OF A DEGREE",
+   "vis": "NUMBER CARD: 3 ARCMIN"
+  },
+  {
+   "n": 190,
+   "kind": "card",
+   "cap": "70 TONNES · 60 METRES",
+   "vis": "NUMBER CARD: 70 T / 60 M"
+  },
+  {
+   "n": 191,
+   "kind": "card",
+   "cap": "BY HAND",
+   "vis": "CARD: 'BY HAND'"
+  },
+  {
+   "n": 209,
+   "kind": "card",
+   "cap": "THE PYRAMID IS THAT MACHINERY",
+   "vis": "CARD: 'MACHINERY, IN STONE'"
+  },
+  {
+   "n": 215,
+   "kind": "card",
+   "cap": "NOT THE TOMB — THE LAST STAGE",
+   "vis": "CARD: 'THE LAST STAGE'"
+  },
+  {
+   "n": 216,
+   "kind": "card",
+   "cap": "MAAT — ORDER ... ISFET — CHAOS",
+   "vis": "MAAT/ISFET CARD"
+  },
+  {
+   "n": 220,
+   "kind": "card",
+   "cap": "DEATH AS A JOURNEY",
+   "vis": "CARD: 'STAGES · GATES · TESTS'"
+  },
+  {
+   "n": 223,
+   "kind": "card",
+   "cap": "A PROCEDURE",
+   "vis": "CARD: 'A PROCEDURE'"
+  },
+  {
+   "n": 227,
+   "kind": "card",
+   "cap": "TWO CENTURIES AFTER GIZA",
+   "vis": "CARD: 'c.2350 BC'"
+  },
+  {
+   "n": 228,
+   "kind": "card",
+   "cap": "A MACHINE TO MAKE A GOD",
+   "vis": "CARD: 'A MACHINE TO MAKE A GOD'"
+  },
+  {
+   "n": 232,
+   "kind": "card",
+   "cap": "NOT FORGETTING — SURPLUS GONE",
+   "vis": "CARD: 'SURPLUS'"
+  },
+  {
+   "n": 233,
+   "kind": "diagram",
+   "cap": "RIVER → GRAIN → LABOUR → STONE",
+   "vis": "FLOW DIAGRAM"
+  },
+  {
+   "n": 237,
+   "kind": "card",
+   "cap": "HARVESTS SHRANK",
+   "vis": "CARD: 'HARVESTS SHRANK'"
+  },
+  {
+   "n": 238,
+   "kind": "card",
+   "cap": "THE CENTRAL GOVERNMENT WEAKENED",
+   "vis": "CARD"
+  },
+  {
+   "n": 239,
+   "kind": "card",
+   "cap": "THE PROVINCES PULLED AWAY",
+   "vis": "CARD"
+  },
+  {
+   "n": 240,
+   "kind": "card",
+   "cap": "PEPI II → FIRST INTERMEDIATE PERIOD",
+   "vis": "TIMELINE CARD"
+  },
+  {
+   "n": 246,
+   "kind": "card",
+   "cap": "WHEN THE CENTRE IS ALREADY GONE",
+   "vis": "CARD"
+  },
+  {
+   "n": 248,
+   "kind": "card",
+   "cap": "EGYPT DOES NOT FALL IN A DAY",
+   "vis": "CARD: 'IT THINS'"
+  },
+  {
+   "n": 254,
+   "kind": "card",
+   "cap": "THE LAST THING IT COULD AFFORD",
+   "vis": "CARD: quote"
+  },
+  {
+   "n": 255,
+   "kind": "card",
+   "cap": "THE MYTHS — WHY YOU CLICKED",
+   "vis": "CARD: 'THE MYTHS'"
+  },
+  {
+   "n": 261,
+   "kind": "card",
+   "cap": "VILLAGE · BONES · GRAFFITI · PAYROLL",
+   "vis": "CARD (four words)"
+  },
+  {
+   "n": 265,
+   "kind": "card",
+   "cap": "NOT A COVER-UP — A TIME BEFORE",
+   "vis": "CARD"
+  },
+  {
+   "n": 266,
+   "kind": "card",
+   "cap": "THE LEAST MYSTERIOUS EXPLANATION",
+   "vis": "CARD: 'IT USUALLY IS'"
+  },
+  {
+   "n": 268,
+   "kind": "card",
+   "cap": "EXTRAORDINARY CLAIMS vs A SITE REPORT",
+   "vis": "CARD"
+  },
+  {
+   "n": 269,
+   "kind": "card",
+   "cap": "\"NOBODY KNOWS HOW\" ISN'T A MYSTERY",
+   "vis": "CARD: 'A HARD PROBLEM'"
+  },
+  {
+   "n": 270,
+   "kind": "card",
+   "cap": "A HARD PROBLEM — THERE'S A DIFFERENCE",
+   "vis": "CARD"
+  },
+  {
+   "n": 273,
+   "kind": "diagram",
+   "cap": "THE EVIDENCE WE HAVE",
+   "vis": "harbour diagram"
+  },
+  {
+   "n": 275,
+   "kind": "card",
+   "cap": "2.3M BLOCKS · 146 M · 4,500 YEARS",
+   "vis": "NUMBER CARD (echo of teaser)"
+  },
+  {
+   "n": 278,
+   "kind": "card",
+   "cap": "THE TRICK WAS THE SYSTEM",
+   "vis": "CARD: 'THE TRICK WAS THE SYSTEM'"
+  },
+  {
+   "n": 282,
+   "kind": "card",
+   "cap": "NEXT — THE WORKERS' TOWN",
+   "vis": "NEXT-VIDEO CARD (end-screen space kept clear)"
+  },
+  {
+   "n": 283,
+   "kind": "card",
+   "cap": "SUBSCRIBE",
+   "vis": "CTA CARD (end-screen safe zone)"
+  }
+ ]
+}
