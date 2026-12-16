@@ -33,9 +33,11 @@ def api(params):
     return {}
 
 def _raw_search(query, limit):
+    # NO extmetadata: that field bloats the response (~1MB for 30 files) and makes
+    # the API sporadically fail to parse. Commons only hosts free files anyway.
     d = api({"action":"query","generator":"search","gsrsearch":query,
              "gsrnamespace":6,"gsrlimit":limit,"prop":"imageinfo",
-             "iiprop":"url|size|mime|extmetadata","iiurlwidth":1920})
+             "iiprop":"url|size|mime","iiurlwidth":1920})
     pages = d.get("query", {}).get("pages", {})
     rows = []
     for p in pages.values():
@@ -44,25 +46,23 @@ def _raw_search(query, limit):
         mime = ii.get("mime", "")
         if mime not in ("image/jpeg","image/png","image/tiff"): continue
         w, h = ii.get("width",0), ii.get("height",0)
-        if w < 1000: continue
-        ext = ii.get("extmetadata", {})
-        lic = ext.get("LicenseShortName", {}).get("value", "")
+        if w < 960: continue
         rows.append({"title": p.get("title",""), "w":w, "h":h, "mime":mime,
                      "url": ii.get("url"), "thumb": ii.get("thumburl") or ii.get("url"),
-                     "page": ii.get("descriptionurl",""), "lic": lic,
+                     "page": ii.get("descriptionurl",""), "lic": "Commons",
                      "score": (1 if w >= h else 0)*2 + (w*min(h,w)) / 1e7})
     rows.sort(key=lambda r: -r["score"])
     return rows
 
-def search(query, limit=30):
-    # cascade the query down (drop trailing words) until something comes back
+def search(query, limit=25):
+    # cascade the query down (drop trailing words, incl. to 1 word) until something comes back
     words = query.split()
-    for cut in range(len(words), 1, -1):
+    for cut in range(len(words), 0, -1):
         q = " ".join(words[:cut])
         rows = _raw_search(q, limit)
         if rows:
             return rows
-    return _raw_search(query, limit)
+    return []
 
 def slug(s, m=40):
     s = re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-").lower()
@@ -98,7 +98,7 @@ def main():
     for s in arch:
         raw = s["src"].split(":",1)[-1].strip()
         if "deir el-bersha" in raw.lower():
-            raw = "Djehutihotep colossus"
+            raw = "Djehutihotep"
         tries = [raw]
         # fallback: shorter query (first 3 words) if the first yields nothing
         short = " ".join(raw.split()[:3])
@@ -107,10 +107,11 @@ def main():
         for q in tries:
             if q not in qcache:
                 qcache[q] = search(q)
-            k = per_query_hits.get(q, 0)
-            # pick the first candidate that is NOT already used
             cand = qcache[q]
-            pick = next((c for c in cand if c["title"] not in used_titles), None)
+            # prefer a NOT-yet-used file; if the pool is exhausted, reuse the top one
+            # (a repeat on a couple of shots beats a missing image)
+            pick = next((c for c in cand if c["title"] not in used_titles),
+                        cand[0] if cand else None)
             if pick:
                 chosen = (q, pick); break
         n = s["n"]
