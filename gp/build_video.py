@@ -68,7 +68,7 @@ def main():
     # caption timeline (global): start_i = sum(dur< i) - i*XFADE
     starts = []; acc = 0.0
     for i,b in enumerate(beats):
-        starts.append(acc); acc += b["dur"] - (XFADE if i < len(beats)-1 else 0.0)
+        starts.append(acc); acc += b["dur"]
     def tc(t):
         h=int(t//3600); m=int(t%3600//60); sec=t%60
         return f"{h}:{m:02d}:{sec:05.2f}"
@@ -93,23 +93,26 @@ def main():
         al=int(150*((y-680)/400.0)**1.3); dd.line([(0,y),(1920,y)],fill=(0,0,0,al))
     sc.save(scrim)
 
-    # build groups straight from stills
+    # build groups straight from stills. Each beat's clip is XFADE LONGER than its
+    # on-screen time (so the cross-dissolve is absorbed and the timeline stays true
+    # to the VO); the very last beat gets no extra so the film ends exactly on time.
     groups=[]; gdurs=[]
-    for gi in range(0,len(beats),GROUP):
+    total_beats=len(beats)
+    for gi in range(0,total_beats,GROUP):
         part=beats[gi:gi+GROUP]
+        lens=[ (b["dur"] if (gi+k+1==total_beats) else b["dur"]+XFADE) for k,b in enumerate(part) ]
         cmd=[FFMPEG,"-nostdin","-hide_banner","-loglevel","error","-y"]
-        for b in part: cmd += ["-loop","1","-t",f"{b['dur']:.3f}","-i",b["src"]]
-        fc=[]; 
-        for i,b in enumerate(part):
-            x,y=motion(b["s"]["mv"], b["s"]["kind"], b["s"]["n"], b["dur"])
-            fc.append(f"[{i}:v]scale={SW}:{SH}:force_original_aspect_ratio=increase,"
-                      f"crop={SW}:{SH},crop=1920:1080:x='{x}':y='{y}',setsar=1,fps={FPS},format=yuv420p[v{i}]")
-        ds=[b["dur"] for b in part]
-        cum=ds[0]; prev="[v0]"
-        for i in range(1,len(ds)):
+        for k,b in enumerate(part): cmd += ["-loop","1","-t",f"{lens[k]:.3f}","-i",b["src"]]
+        fc=[]
+        for k,b in enumerate(part):
+            x,y=motion(b["s"]["mv"], b["s"]["kind"], b["s"]["n"], lens[k])
+            fc.append(f"[{k}:v]scale={SW}:{SH}:force_original_aspect_ratio=increase,"
+                      f"crop={SW}:{SH},crop=1920:1080:x='{x}':y='{y}',setsar=1,fps={FPS},format=yuv420p[v{k}]")
+        cum=lens[0]; prev="[v0]"
+        for k in range(1,len(lens)):
             off=cum-XFADE
-            fc.append(f"{prev}[v{i}]xfade=transition=fade:duration={XFADE}:offset={off:.3f}[x{i}]")
-            cum+=ds[i]-XFADE; prev=f"[x{i}]"
+            fc.append(f"{prev}[v{k}]xfade=transition=fade:duration={XFADE}:offset={off:.3f}[x{k}]")
+            cum+=lens[k]-XFADE; prev=f"[x{k}]"
         gf=os.path.join(OUT,f"group_{gi//GROUP:02d}.mp4")
         cmd += ["-filter_complex",";\n".join(fc),"-map",prev,"-frames:v",str(int(round(cum*FPS))),
                 "-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p","-an",gf]
