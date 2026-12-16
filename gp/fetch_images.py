@@ -20,16 +20,33 @@ UA  = "greatpyramid-assetfetch/1.1 (https://github.com/Skullface5; azmmeli146@gm
 OUT = "gp/img"
 REAL = {"photo", "engraving", "art", "artifact"}
 
+# Queries that come back empty on Commons -> known-working equivalents.
+OVERRIDES = {
+ "Giza cattle bones": "cattle bones excav",
+ "Giza plateau panorama": "Giza pyramids panorama",
+ "Saqqara complex": "Saqqara",
+ "Heit el-Ghurab": "Giza workers village",
+ "Wadi al-Jarf": "Wadi el-Jarf",
+ "Wadi al-Jarf excavation": "Wadi el-Jarf",
+ "nilometer engraving": "nilometer",
+ "ScanPyramids corridor": "ScanPyramids",
+ "pyramid night stars": "Giza pyramids night",
+ "Osiris relief": "Osiris",
+ "Khafre causeway view": "Khafre causeway",
+ "drought Egypt landscape": "drought",
+ "rock-cut tomb facade": "rock-cut tomb",
+}
+
 def api(params):
     params = dict(params); params["format"] = "json"
     url = API + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    for attempt in range(3):
+    for attempt in range(5):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.load(r)
         except Exception:
-            time.sleep(2 * (attempt + 1))
+            time.sleep(1.5 * (attempt + 1))
     return {}
 
 def _raw_search(query, limit):
@@ -99,6 +116,7 @@ def main():
         raw = s["src"].split(":",1)[-1].strip()
         if "deir el-bersha" in raw.lower():
             raw = "Djehutihotep"
+        raw = OVERRIDES.get(raw, raw)
         tries = [raw]
         # fallback: shorter query (first 3 words) if the first yields nothing
         short = " ".join(raw.split()[:3])
