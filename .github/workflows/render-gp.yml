@@ -59,6 +59,13 @@ jobs:
             [ -f "$f" ] && ffprobe -v error -show_entries format=duration,size -show_entries stream=width,height,r_frame_rate -of default=nw=1 "$f"
           done
 
+      - name: Verify durations
+        run: |
+          echo -n "VO "; ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 gp/vo.mp3
+          for f in gp/out/master.mp4 gp/out/master-web.mp4 gp/out/master-review.mp4; do
+            echo -n "$f "; ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 "$f"
+          done
+
       - name: Upload review (240p)
         uses: actions/upload-artifact@v4
         with:
