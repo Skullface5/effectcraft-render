@@ -1,0 +1,44 @@
+name: fetch-gp-images
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install --quiet pillow
+
+      - name: Fetch archival images from Wikimedia Commons
+        run: python3 gp/fetch_images.py
+
+      - name: Commit images + map back to the repo
+        run: |
+          git config user.name  "gp-asset-bot"
+          git config user.email "gp-asset-bot@users.noreply.github.com"
+          git add gp/img gp/img-map.json gp/report.txt || true
+          if git diff --cached --quiet; then echo "nothing new"; else
+            git commit -m "gp: fetch $(ls gp/img | wc -l) archival images ($(date -u +%FT%TZ))"
+            git push
+          fi
+
+      - name: Upload report + map (small)
+        uses: actions/upload-artifact@v4
+        with:
+          name: gp-img-report
+          path: |
+            gp/report.txt
+            gp/img-map.json

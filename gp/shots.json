@@ -1,0 +1,5096 @@
+[
+ {
+  "s": [
+   1,
+   1
+  ],
+  "t0": 0.0,
+  "t1": 3.4,
+  "dur": 3.4,
+  "f0": 0,
+  "f1": 102,
+  "cap": "2.3 MILLION BLOCKS",
+  "vis": "Great Pyramid at dawn, wide, empty desert",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid of Giza dawn",
+  "reset": true,
+  "n": 1,
+  "mv": "push"
+ },
+ {
+  "s": [
+   2,
+   2
+  ],
+  "t0": 5.04,
+  "t1": 6.38,
+  "dur": 1.3,
+  "f0": 151,
+  "f1": 191,
+  "cap": "146 METRES TALL",
+  "vis": "pyramid low angle against sky",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid low angle",
+  "reset": false,
+  "n": 2,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   3,
+   3
+  ],
+  "t0": 6.94,
+  "t1": 8.92,
+  "dur": 2.0,
+  "f0": 208,
+  "f1": 268,
+  "cap": "4,500 YEARS OLD",
+  "vis": "weathered stone close-up, raking light",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid stone detail",
+  "reset": false,
+  "n": 3,
+  "mv": "push"
+ },
+ {
+  "s": [
+   4,
+   4
+  ],
+  "t0": 8.92,
+  "t1": 14.32,
+  "dur": 5.4,
+  "f0": 268,
+  "f1": 430,
+  "cap": "NO WHEELS · NO IRON · NO ZERO",
+  "vis": "casing blocks close, texture",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid casing stones",
+  "reset": false,
+  "n": 4,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   5,
+   7
+  ],
+  "t0": 14.8,
+  "t1": 22.34,
+  "dur": 7.5,
+  "f0": 444,
+  "f1": 670,
+  "cap": "NOT HOW — WHO",
+  "vis": "workers hauling a colossal statue (Deir el-Bersha)",
+  "kind": "photo",
+  "src": "Commons: Deir el-Bersha colossus transport",
+  "reset": false,
+  "n": 5,
+  "mv": "push"
+ },
+ {
+  "s": [
+   8,
+   9
+  ],
+  "t0": 23.24,
+  "t1": 29.96,
+  "dur": 6.7,
+  "f0": 697,
+  "f1": 899,
+  "cap": "THE STORY YOU WERE TOLD",
+  "vis": "19th-c 'Hebrew slaves' pyramid painting",
+  "kind": "art",
+  "src": "Commons: Israelites building pyramids painting",
+  "reset": true,
+  "n": 6,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   10,
+   10
+  ],
+  "t0": 30.34,
+  "t1": 31.4,
+  "dur": 1.1,
+  "f0": 910,
+  "f1": 942,
+  "cap": "THE SLAVES",
+  "vis": "whip / overseer engraving",
+  "kind": "engraving",
+  "src": "Commons: Egyptian slave whip engraving",
+  "reset": false,
+  "n": 7,
+  "mv": "push"
+ },
+ {
+  "s": [
+   11,
+   11
+  ],
+  "t0": 31.4,
+  "t1": 32.32,
+  "dur": 0.9,
+  "f0": 942,
+  "f1": 970,
+  "cap": "THE WHIPS",
+  "vis": "chains / taskmaster engraving",
+  "kind": "engraving",
+  "src": "Commons: Egyptian taskmaster engraving",
+  "reset": false,
+  "n": 8,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   12,
+   12
+  ],
+  "t0": 32.32,
+  "t1": 33.54,
+  "dur": 1.2,
+  "f0": 970,
+  "f1": 1006,
+  "cap": "THE ALIENS",
+  "vis": "pyramid + UFO kitsch illustration",
+  "kind": "art",
+  "src": "Commons: pyramid UFO illustration",
+  "reset": false,
+  "n": 9,
+  "mv": "push"
+ },
+ {
+  "s": [
+   13,
+   13
+  ],
+  "t0": 33.54,
+  "t1": 35.74,
+  "dur": 2.2,
+  "f0": 1006,
+  "f1": 1072,
+  "cap": "\"MYSTERY\"",
+  "vis": "lonely pyramid silhouette, dusk",
+  "kind": "photo",
+  "src": "Commons: Giza pyramid silhouette",
+  "reset": false,
+  "n": 10,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   14,
+   14
+  ],
+  "t0": 36.68,
+  "t1": 40.01,
+  "dur": 3.3,
+  "f0": 1100,
+  "f1": 1200,
+  "cap": "THE FULL STORY",
+  "vis": "TITLE CARD — THE GREAT PYRAMID: THE FULL STORY",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 11,
+  "mv": "count"
+ },
+ {
+  "s": [
+   14,
+   14
+  ],
+  "t0": 40.01,
+  "t1": 43.34,
+  "dur": 3.3,
+  "f0": 1200,
+  "f1": 1300,
+  "cap": "THE FULL STORY",
+  "vis": "stone blocks stacked",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid blocks",
+  "reset": false,
+  "n": 12,
+  "mv": "push"
+ },
+ {
+  "s": [
+   14,
+   14
+  ],
+  "t0": 43.34,
+  "t1": 46.66,
+  "dur": 3.3,
+  "f0": 1300,
+  "f1": 1400,
+  "cap": "THE FULL STORY",
+  "vis": "workers / crews relief",
+  "kind": "photo",
+  "src": "Commons: Egyptian workers relief",
+  "reset": false,
+  "n": 13,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   14,
+   14
+  ],
+  "t0": 46.66,
+  "t1": 49.99,
+  "dur": 3.3,
+  "f0": 1400,
+  "f1": 1500,
+  "cap": "THE FULL STORY",
+  "vis": "cattle bones / beef",
+  "kind": "photo",
+  "src": "Commons: Giza cattle bones",
+  "reset": false,
+  "n": 14,
+  "mv": "push"
+ },
+ {
+  "s": [
+   14,
+   14
+  ],
+  "t0": 49.99,
+  "t1": 53.32,
+  "dur": 3.3,
+  "f0": 1500,
+  "f1": 1600,
+  "cap": "THE FULL STORY",
+  "vis": "the Nile, the river road",
+  "kind": "photo",
+  "src": "Commons: Nile river",
+  "reset": false,
+  "n": 15,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   15,
+   15
+  ],
+  "t0": 53.54,
+  "t1": 57.28,
+  "dur": 3.7,
+  "f0": 1606,
+  "f1": 1718,
+  "cap": "THE QUESTION NOBODY ASKS",
+  "vis": "Giza plateau panorama, dawn haze",
+  "kind": "photo",
+  "src": "Commons: Giza plateau panorama",
+  "reset": false,
+  "n": 16,
+  "mv": "push"
+ },
+ {
+  "s": [
+   16,
+   16
+  ],
+  "t0": 57.62,
+  "t1": 62.12,
+  "dur": 4.5,
+  "f0": 1729,
+  "f1": 1864,
+  "cap": "START WITH SCALE",
+  "vis": "Great Pyramid from the sand, filling frame",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid from desert",
+  "reset": true,
+  "n": 17,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   17,
+   17
+  ],
+  "t0": 62.34,
+  "t1": 67.5,
+  "dur": 5.2,
+  "f0": 1870,
+  "f1": 2025,
+  "cap": "2.3 MILLION BLOCKS",
+  "vis": "block courses stacked, close",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid block courses",
+  "reset": false,
+  "n": 18,
+  "mv": "push"
+ },
+ {
+  "s": [
+   18,
+   18
+  ],
+  "t0": 67.6,
+  "t1": 72.18,
+  "dur": 4.6,
+  "f0": 2028,
+  "f1": 2165,
+  "cap": "2.5 TONNES EACH",
+  "vis": "single block + human for scale",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid block size",
+  "reset": false,
+  "n": 19,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   19,
+   19
+  ],
+  "t0": 74.12,
+  "t1": 75.02,
+  "dur": 0.9,
+  "f0": 2224,
+  "f1": 2251,
+  "cap": "2,300,000",
+  "vis": "NUMBER CARD: 2,300,000",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 20,
+  "mv": "count"
+ },
+ {
+  "s": [
+   20,
+   20
+  ],
+  "t0": 75.16,
+  "t1": 80.7,
+  "dur": 5.5,
+  "f0": 2255,
+  "f1": 2421,
+  "cap": "6 MILLION TONNES",
+  "vis": "NUMBER CARD: 6,000,000 T",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 21,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   21,
+   22
+  ],
+  "t0": 81.8,
+  "t1": 90.12,
+  "dur": 8.3,
+  "f0": 2454,
+  "f1": 2704,
+  "cap": "146 M · TALLEST FOR 4,000 YRS",
+  "vis": "pyramid full height, low angle",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid full height",
+  "reset": false,
+  "n": 22,
+  "mv": "push"
+ },
+ {
+  "s": [
+   23,
+   23
+  ],
+  "t0": 90.42,
+  "t1": 97.68,
+  "dur": 7.3,
+  "f0": 2713,
+  "f1": 2930,
+  "cap": "UNTIL THE MIDDLE AGES",
+  "vis": "TIMELINE CARD: 2560 BC → 1300 AD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 23,
+  "mv": "count"
+ },
+ {
+  "s": [
+   24,
+   25
+  ],
+  "t0": 98.08,
+  "t1": 104.92,
+  "dur": 6.8,
+  "f0": 2942,
+  "f1": 3148,
+  "cap": "THREE MATERIALS · THREE PLACES",
+  "vis": "MATERIAL MAP: plateau / Tura / Aswan",
+  "kind": "map",
+  "src": "agent",
+  "reset": false,
+  "n": 24,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   26,
+   26
+  ],
+  "t0": 105.64,
+  "t1": 110.09,
+  "dur": 4.5,
+  "f0": 3169,
+  "f1": 3303,
+  "cap": "CORE — LOCAL LIMESTONE",
+  "vis": "Giza quarry hollow beside the pyramid",
+  "kind": "photo",
+  "src": "Commons: Giza quarry hollow",
+  "reset": false,
+  "n": 25,
+  "mv": "push"
+ },
+ {
+  "s": [
+   26,
+   26
+  ],
+  "t0": 110.09,
+  "t1": 114.54,
+  "dur": 4.5,
+  "f0": 3303,
+  "f1": 3436,
+  "cap": "CORE — LOCAL LIMESTONE",
+  "vis": "limestone quarry, tool cut marks",
+  "kind": "photo",
+  "src": "Commons: Giza quarry cut marks",
+  "reset": false,
+  "n": 26,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   27,
+   27
+  ],
+  "t0": 114.54,
+  "t1": 121.36,
+  "dur": 6.8,
+  "f0": 3436,
+  "f1": 3641,
+  "cap": "CASING — TURA LIMESTONE",
+  "vis": "white limestone face / Tura cliffs",
+  "kind": "photo",
+  "src": "Commons: Tura limestone",
+  "reset": false,
+  "n": 27,
+  "mv": "push"
+ },
+ {
+  "s": [
+   28,
+   28
+  ],
+  "t0": 121.44,
+  "t1": 128.12,
+  "dur": 6.7,
+  "f0": 3643,
+  "f1": 3844,
+  "cap": "GRANITE — ASWAN, 1,000 KM",
+  "vis": "Aswan granite / unfinished obelisk",
+  "kind": "photo",
+  "src": "Commons: unfinished obelisk Aswan",
+  "reset": false,
+  "n": 28,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   29,
+   29
+  ],
+  "t0": 128.88,
+  "t1": 133.74,
+  "dur": 4.9,
+  "f0": 3866,
+  "f1": 4012,
+  "cap": "THREE SUPPLY CHAINS · BRONZE AGE",
+  "vis": "SUPPLY-ROUTE MAP (river lines)",
+  "kind": "map",
+  "src": "agent",
+  "reset": false,
+  "n": 29,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   30,
+   31
+  ],
+  "t0": 134.34,
+  "t1": 140.42,
+  "dur": 6.1,
+  "f0": 4030,
+  "f1": 4213,
+  "cap": "THE MATHS WHERE THE MYTH DIES",
+  "vis": "CARD: 'DO THE MATHS'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 30,
+  "mv": "count"
+ },
+ {
+  "s": [
+   32,
+   32
+  ],
+  "t0": 140.42,
+  "t1": 148.04,
+  "dur": 7.6,
+  "f0": 4213,
+  "f1": 4441,
+  "cap": "2.3M BLOCKS IN 20 YEARS",
+  "vis": "NUMBER CARD: 2.3M / 20 YRS",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 31,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   33,
+   33
+  ],
+  "t0": 148.04,
+  "t1": 151.34,
+  "dur": 3.3,
+  "f0": 4441,
+  "f1": 4540,
+  "cap": "ONE BLOCK EVERY 2 MINUTES",
+  "vis": "NUMBER CARD: 1 BLOCK / 2 MIN",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 32,
+  "mv": "count"
+ },
+ {
+  "s": [
+   34,
+   36
+  ],
+  "t0": 151.34,
+  "t1": 155.76,
+  "dur": 4.4,
+  "f0": 4540,
+  "f1": 4673,
+  "cap": "DAY · NIGHT · 20 YEARS",
+  "vis": "CARD build: DAY / NIGHT / 20 YEARS / NEVER STOP",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 33,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   37,
+   38
+  ],
+  "t0": 155.88,
+  "t1": 160.26,
+  "dur": 4.4,
+  "f0": 4676,
+  "f1": 4808,
+  "cap": "NOT A MIRACLE — A SUPPLY CHAIN",
+  "vis": "CARD: 'THAT IS NOT A MIRACLE'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 34,
+  "mv": "count"
+ },
+ {
+  "s": [
+   39,
+   40
+  ],
+  "t0": 160.26,
+  "t1": 166.76,
+  "dur": 6.5,
+  "f0": 4808,
+  "f1": 5003,
+  "cap": "A SUPPLY CHAIN NEEDS A HEADCOUNT",
+  "vis": "workers' village aerial / crowd of figures",
+  "kind": "photo",
+  "src": "Commons: Giza workers village aerial",
+  "reset": false,
+  "n": 35,
+  "mv": "push"
+ },
+ {
+  "s": [
+   39,
+   40
+  ],
+  "t0": 166.76,
+  "t1": 173.26,
+  "dur": 6.5,
+  "f0": 5003,
+  "f1": 5198,
+  "cap": "A SUPPLY CHAIN NEEDS A HEADCOUNT",
+  "vis": "skilled craftsmen relief",
+  "kind": "photo",
+  "src": "Commons: Egyptian craftsmen relief",
+  "reset": false,
+  "n": 36,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   39,
+   40
+  ],
+  "t0": 173.26,
+  "t1": 179.76,
+  "dur": 6.5,
+  "f0": 5198,
+  "f1": 5393,
+  "cap": "A SUPPLY CHAIN NEEDS A HEADCOUNT",
+  "vis": "unskilled labourers hauling",
+  "kind": "engraving",
+  "src": "Commons: Egyptian labourers relief",
+  "reset": false,
+  "n": 37,
+  "mv": "push"
+ },
+ {
+  "s": [
+   41,
+   42
+  ],
+  "t0": 179.76,
+  "t1": 188.18,
+  "dur": 8.4,
+  "f0": 5393,
+  "f1": 5645,
+  "cap": "20,000–30,000 AT PEAK",
+  "vis": "village aerial + NUMBER CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 38,
+  "mv": "count"
+ },
+ {
+  "s": [
+   43,
+   45
+  ],
+  "t0": 188.18,
+  "t1": 193.03,
+  "dur": 4.8,
+  "f0": 5645,
+  "f1": 5791,
+  "cap": "A STATE, NOT A TRIBE",
+  "vis": "relief of scribes counting officials",
+  "kind": "engraving",
+  "src": "Commons: Egyptian scribe relief",
+  "reset": false,
+  "n": 39,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   43,
+   45
+  ],
+  "t0": 193.03,
+  "t1": 197.87,
+  "dur": 4.8,
+  "f0": 5791,
+  "f1": 5936,
+  "cap": "A STATE, NOT A TRIBE",
+  "vis": "scribe counting grain (detail)",
+  "kind": "engraving",
+  "src": "Commons: Egyptian grain accounting",
+  "reset": false,
+  "n": 40,
+  "mv": "push"
+ },
+ {
+  "s": [
+   43,
+   45
+  ],
+  "t0": 197.87,
+  "t1": 202.72,
+  "dur": 4.8,
+  "f0": 5936,
+  "f1": 6082,
+  "cap": "A STATE, NOT A TRIBE",
+  "vis": "official with staff relief",
+  "kind": "engraving",
+  "src": "Commons: Egyptian official relief",
+  "reset": false,
+  "n": 41,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   46,
+   46
+  ],
+  "t0": 202.86,
+  "t1": 211.2,
+  "dur": 8.3,
+  "f0": 6086,
+  "f1": 6336,
+  "cap": "A TWENTY-FIVE-YEAR PLAN",
+  "vis": "CARD: 'PLAN 25 YEARS AHEAD'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 42,
+  "mv": "count"
+ },
+ {
+  "s": [
+   47,
+   48
+  ],
+  "t0": 211.46,
+  "t1": 215.62,
+  "dur": 4.2,
+  "f0": 6344,
+  "f1": 6469,
+  "cap": "OUTPUT vs INVENTION",
+  "vis": "CARD: 'THE PYRAMID IS THE OUTPUT'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 43,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   49,
+   50
+  ],
+  "t0": 215.9,
+  "t1": 221.56,
+  "dur": 5.7,
+  "f0": 6477,
+  "f1": 6647,
+  "cap": "IT DOES NOT SURVIVE ON FEAR",
+  "vis": "dark overseer engraving",
+  "kind": "engraving",
+  "src": "Commons: Egyptian overseer relief",
+  "reset": false,
+  "n": 44,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   51,
+   52
+  ],
+  "t0": 221.78,
+  "t1": 225.49,
+  "dur": 3.7,
+  "f0": 6653,
+  "f1": 6765,
+  "cap": "FEAR DOES NOT RUN BAKERIES",
+  "vis": "Giza bakery reconstruction",
+  "kind": "photo",
+  "src": "Commons: Giza bakery reconstruction",
+  "reset": false,
+  "n": 45,
+  "mv": "push"
+ },
+ {
+  "s": [
+   51,
+   52
+  ],
+  "t0": 225.49,
+  "t1": 229.21,
+  "dur": 3.7,
+  "f0": 6765,
+  "f1": 6876,
+  "cap": "FEAR DOES NOT RUN BAKERIES",
+  "vis": "bread baked (tomb model)",
+  "kind": "artifact",
+  "src": "Commons: Egyptian bakery model",
+  "reset": false,
+  "n": 46,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   51,
+   52
+  ],
+  "t0": 229.21,
+  "t1": 232.92,
+  "dur": 3.7,
+  "f0": 6876,
+  "f1": 6988,
+  "cap": "FEAR DOES NOT RUN BAKERIES",
+  "vis": "granary model",
+  "kind": "artifact",
+  "src": "Commons: Egyptian granary model",
+  "reset": false,
+  "n": 47,
+  "mv": "push"
+ },
+ {
+  "s": [
+   53,
+   54
+  ],
+  "t0": 233.28,
+  "t1": 238.27,
+  "dur": 5.0,
+  "f0": 6998,
+  "f1": 7148,
+  "cap": "SOMETHING ORGANISED ALL OF IT",
+  "vis": "scribes, rosters, rations relief",
+  "kind": "engraving",
+  "src": "Commons: Egyptian accounting relief",
+  "reset": false,
+  "n": 48,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   53,
+   54
+  ],
+  "t0": 238.27,
+  "t1": 243.26,
+  "dur": 5.0,
+  "f0": 7148,
+  "f1": 7298,
+  "cap": "SOMETHING ORGANISED ALL OF IT",
+  "vis": "ration list / ostracon",
+  "kind": "artifact",
+  "src": "Commons: Egyptian ostracon ration",
+  "reset": false,
+  "n": 49,
+  "mv": "push"
+ },
+ {
+  "s": [
+   55,
+   55
+  ],
+  "t0": 243.36,
+  "t1": 247.56,
+  "dur": 4.2,
+  "f0": 7301,
+  "f1": 7427,
+  "cap": "PAPERWORK IN THE SAND",
+  "vis": "empty desert sand, flat light",
+  "kind": "photo",
+  "src": "Commons: Egyptian desert sand",
+  "reset": false,
+  "n": 50,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   56,
+   57
+  ],
+  "t0": 247.8,
+  "t1": 254.68,
+  "dur": 6.9,
+  "f0": 7434,
+  "f1": 7640,
+  "cap": "GIZA IS A COMPLEX",
+  "vis": "three pyramids of Giza, wide",
+  "kind": "photo",
+  "src": "Commons: Giza pyramid complex",
+  "reset": true,
+  "n": 51,
+  "mv": "push"
+ },
+ {
+  "s": [
+   58,
+   58
+  ],
+  "t0": 254.74,
+  "t1": 260.02,
+  "dur": 5.3,
+  "f0": 7642,
+  "f1": 7801,
+  "cap": "KHUFU",
+  "vis": "Khufu ivory statuette (Cairo Museum)",
+  "kind": "artifact",
+  "src": "Commons: Khufu ivory statuette",
+  "reset": false,
+  "n": 52,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   59,
+   59
+  ],
+  "t0": 260.12,
+  "t1": 266.28,
+  "dur": 6.2,
+  "f0": 7804,
+  "f1": 7988,
+  "cap": "c.2560 BC · 4TH DYNASTY",
+  "vis": "DATE CARD: c.2560 BC",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 53,
+  "mv": "count"
+ },
+ {
+  "s": [
+   59,
+   59
+  ],
+  "t0": 266.28,
+  "t1": 272.44,
+  "dur": 6.2,
+  "f0": 7988,
+  "f1": 8173,
+  "cap": "c.2560 BC · 4TH DYNASTY",
+  "vis": "pharaoh relief, Old Kingdom",
+  "kind": "engraving",
+  "src": "Commons: Old Kingdom pharaoh relief",
+  "reset": false,
+  "n": 54,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   60,
+   61
+  ],
+  "t0": 272.46,
+  "t1": 279.7,
+  "dur": 7.2,
+  "f0": 8174,
+  "f1": 8391,
+  "cap": "A PYRAMID IS A TECHNOLOGY",
+  "vis": "CARD: 'A PYRAMID IS A TECHNOLOGY'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 55,
+  "mv": "count"
+ },
+ {
+  "s": [
+   62,
+   62
+  ],
+  "t0": 279.74,
+  "t1": 283.34,
+  "dur": 3.6,
+  "f0": 8392,
+  "f1": 8500,
+  "cap": "DJOSER'S STEP PYRAMID",
+  "vis": "Step Pyramid of Djoser, Saqqara",
+  "kind": "photo",
+  "src": "Commons: Pyramid of Djoser",
+  "reset": false,
+  "n": 56,
+  "mv": "push"
+ },
+ {
+  "s": [
+   62,
+   62
+  ],
+  "t0": 283.34,
+  "t1": 286.94,
+  "dur": 3.6,
+  "f0": 8500,
+  "f1": 8608,
+  "cap": "DJOSER'S STEP PYRAMID",
+  "vis": "Djoser colonnade, Saqqara",
+  "kind": "photo",
+  "src": "Commons: Djoser colonnade",
+  "reset": false,
+  "n": 57,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   62,
+   62
+  ],
+  "t0": 286.94,
+  "t1": 290.54,
+  "dur": 3.6,
+  "f0": 8608,
+  "f1": 8716,
+  "cap": "DJOSER'S STEP PYRAMID",
+  "vis": "Saqqara complex, aerial",
+  "kind": "photo",
+  "src": "Commons: Saqqara complex",
+  "reset": false,
+  "n": 58,
+  "mv": "push"
+ },
+ {
+  "s": [
+   63,
+   63
+  ],
+  "t0": 290.54,
+  "t1": 294.25,
+  "dur": 3.7,
+  "f0": 8716,
+  "f1": 8828,
+  "cap": "SNEFERU'S THREE ATTEMPTS",
+  "vis": "Meidum + Bent + Red pyramids",
+  "kind": "photo",
+  "src": "Commons: Bent Pyramid Red Pyramid",
+  "reset": false,
+  "n": 59,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   63,
+   63
+  ],
+  "t0": 294.25,
+  "t1": 297.96,
+  "dur": 3.7,
+  "f0": 8828,
+  "f1": 8939,
+  "cap": "SNEFERU'S THREE ATTEMPTS",
+  "vis": "Meidum pyramid",
+  "kind": "photo",
+  "src": "Commons: Meidum pyramid",
+  "reset": false,
+  "n": 60,
+  "mv": "push"
+ },
+ {
+  "s": [
+   63,
+   63
+  ],
+  "t0": 297.96,
+  "t1": 301.67,
+  "dur": 3.7,
+  "f0": 8939,
+  "f1": 9050,
+  "cap": "SNEFERU'S THREE ATTEMPTS",
+  "vis": "the Bent Pyramid",
+  "kind": "photo",
+  "src": "Commons: Bent Pyramid",
+  "reset": false,
+  "n": 61,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   63,
+   63
+  ],
+  "t0": 301.67,
+  "t1": 305.38,
+  "dur": 3.7,
+  "f0": 9050,
+  "f1": 9161,
+  "cap": "SNEFERU'S THREE ATTEMPTS",
+  "vis": "the Red Pyramid",
+  "kind": "photo",
+  "src": "Commons: Red Pyramid",
+  "reset": false,
+  "n": 62,
+  "mv": "push"
+ },
+ {
+  "s": [
+   64,
+   65
+  ],
+  "t0": 305.38,
+  "t1": 312.74,
+  "dur": 7.4,
+  "f0": 9161,
+  "f1": 9382,
+  "cap": "KHUFU — THE PERFECTED VERSION",
+  "vis": "Great Pyramid, tight from base",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid base",
+  "reset": false,
+  "n": 63,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   66,
+   67
+  ],
+  "t0": 312.74,
+  "t1": 320.36,
+  "dur": 7.6,
+  "f0": 9382,
+  "f1": 9611,
+  "cap": "TWENTY-FIVE YEARS",
+  "vis": "NUMBER CARD: 25 YEARS",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 64,
+  "mv": "count"
+ },
+ {
+  "s": [
+   68,
+   69
+  ],
+  "t0": 320.36,
+  "t1": 343.22,
+  "dur": 22.9,
+  "f0": 9611,
+  "f1": 10297,
+  "cap": "TEMPLE · CAUSEWAY · TOWN",
+  "vis": "SITE-PLAN DIAGRAM (all structures)",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 65,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   70,
+   70
+  ],
+  "t0": 343.22,
+  "t1": 346.58,
+  "dur": 3.4,
+  "f0": 10297,
+  "f1": 10397,
+  "cap": "KHAFRE'S PYRAMID",
+  "vis": "Pyramid of Khafre",
+  "kind": "photo",
+  "src": "Commons: Pyramid of Khafre",
+  "reset": false,
+  "n": 66,
+  "mv": "push"
+ },
+ {
+  "s": [
+   71,
+   71
+  ],
+  "t0": 346.72,
+  "t1": 350.32,
+  "dur": 3.6,
+  "f0": 10402,
+  "f1": 10510,
+  "cap": "THE GREAT SPHINX",
+  "vis": "Great Sphinx",
+  "kind": "photo",
+  "src": "Commons: Great Sphinx of Giza",
+  "reset": false,
+  "n": 67,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   71,
+   71
+  ],
+  "t0": 350.32,
+  "t1": 353.92,
+  "dur": 3.6,
+  "f0": 10510,
+  "f1": 10618,
+  "cap": "THE GREAT SPHINX",
+  "vis": "Sphinx head, close",
+  "kind": "photo",
+  "src": "Commons: Great Sphinx head",
+  "reset": false,
+  "n": 68,
+  "mv": "push"
+ },
+ {
+  "s": [
+   71,
+   71
+  ],
+  "t0": 353.92,
+  "t1": 357.52,
+  "dur": 3.6,
+  "f0": 10618,
+  "f1": 10726,
+  "cap": "THE GREAT SPHINX",
+  "vis": "Sphinx with Khafre pyramid",
+  "kind": "photo",
+  "src": "Commons: Sphinx Khafre",
+  "reset": false,
+  "n": 69,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   72,
+   73
+  ],
+  "t0": 357.62,
+  "t1": 363.82,
+  "dur": 6.2,
+  "f0": 10729,
+  "f1": 10915,
+  "cap": "MENKAURE · THEN QUIET",
+  "vis": "Menkaure + empty plateau",
+  "kind": "photo",
+  "src": "Commons: Pyramid of Menkaure",
+  "reset": false,
+  "n": 70,
+  "mv": "push"
+ },
+ {
+  "s": [
+   74,
+   75
+  ],
+  "t0": 363.98,
+  "t1": 368.08,
+  "dur": 4.1,
+  "f0": 10919,
+  "f1": 11042,
+  "cap": "QUARRIED FROM THE GROUND IT STANDS ON",
+  "vis": "quarry hollow beside the pyramid",
+  "kind": "photo",
+  "src": "Commons: Giza quarry",
+  "reset": false,
+  "n": 71,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   74,
+   75
+  ],
+  "t0": 368.08,
+  "t1": 372.18,
+  "dur": 4.1,
+  "f0": 11042,
+  "f1": 11165,
+  "cap": "QUARRIED FROM THE GROUND IT STANDS ON",
+  "vis": "quarry with pyramid behind",
+  "kind": "photo",
+  "src": "Commons: Giza quarry pyramid",
+  "reset": false,
+  "n": 72,
+  "mv": "push"
+ },
+ {
+  "s": [
+   74,
+   75
+  ],
+  "t0": 372.18,
+  "t1": 376.28,
+  "dur": 4.1,
+  "f0": 11165,
+  "f1": 11288,
+  "cap": "QUARRIED FROM THE GROUND IT STANDS ON",
+  "vis": "bedrock shelf",
+  "kind": "photo",
+  "src": "Commons: Giza bedrock",
+  "reset": false,
+  "n": 73,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   76,
+   77
+  ],
+  "t0": 376.28,
+  "t1": 381.17,
+  "dur": 4.9,
+  "f0": 11288,
+  "f1": 11435,
+  "cap": "AND THE SITE WAS ON WATER",
+  "vis": "Nile channel / riverbank",
+  "kind": "photo",
+  "src": "Commons: Nile river Egypt",
+  "reset": false,
+  "n": 74,
+  "mv": "push"
+ },
+ {
+  "s": [
+   76,
+   77
+  ],
+  "t0": 381.17,
+  "t1": 386.06,
+  "dur": 4.9,
+  "f0": 11435,
+  "f1": 11582,
+  "cap": "AND THE SITE WAS ON WATER",
+  "vis": "the Nile at Giza, modern",
+  "kind": "photo",
+  "src": "Commons: Nile Giza",
+  "reset": false,
+  "n": 75,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   78,
+   78
+  ],
+  "t0": 386.24,
+  "t1": 395.86,
+  "dur": 9.6,
+  "f0": 11587,
+  "f1": 11876,
+  "cap": "THE HARBOUR — FOUND 1990s & 2011",
+  "vis": "HARBOUR-BASIN DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 76,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   79,
+   80
+  ],
+  "t0": 395.86,
+  "t1": 408.48,
+  "dur": 12.6,
+  "f0": 11876,
+  "f1": 12254,
+  "cap": "A PYRAMID ON A WATERFRONT",
+  "vis": "HARBOUR DIAGRAM: quays, boats, ramps",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 77,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   81,
+   82
+  ],
+  "t0": 408.54,
+  "t1": 422.4,
+  "dur": 13.9,
+  "f0": 12256,
+  "f1": 12672,
+  "cap": "LEVELLED TO A FEW CENTIMETRES",
+  "vis": "LEVELLING DIAGRAM (water / sighting)",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 78,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   83,
+   84
+  ],
+  "t0": 422.4,
+  "t1": 423.94,
+  "dur": 1.5,
+  "f0": 12672,
+  "f1": 12718,
+  "cap": "230 M — A FEW CM",
+  "vis": "NUMBER CARD: 230 M / FEW CM",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 79,
+  "mv": "count"
+ },
+ {
+  "s": [
+   85,
+   85
+  ],
+  "t0": 425.34,
+  "t1": 426.7,
+  "dur": 1.4,
+  "f0": 12760,
+  "f1": 12801,
+  "cap": "CUT WITH COPPER",
+  "vis": "copper tool",
+  "kind": "artifact",
+  "src": "Commons: Egyptian copper tools",
+  "reset": false,
+  "n": 80,
+  "mv": "push"
+ },
+ {
+  "s": [
+   86,
+   87
+  ],
+  "t0": 426.92,
+  "t1": 433.88,
+  "dur": 7.0,
+  "f0": 12808,
+  "f1": 13016,
+  "cap": "SURVEYING · SUPERVISION · STANDARD",
+  "vis": "relief of cord surveyors",
+  "kind": "engraving",
+  "src": "Commons: Egyptian surveyors relief",
+  "reset": false,
+  "n": 81,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   88,
+   89
+  ],
+  "t0": 433.98,
+  "t1": 440.24,
+  "dur": 6.3,
+  "f0": 13019,
+  "f1": 13207,
+  "cap": "THE POPULAR IMAGE — SLAVES",
+  "vis": "19th-c 'slaves whipped' engraving",
+  "kind": "engraving",
+  "src": "Commons: Israelite slaves Egypt engraving",
+  "reset": true,
+  "n": 82,
+  "mv": "push"
+ },
+ {
+  "s": [
+   90,
+   90
+  ],
+  "t0": 440.24,
+  "t1": 444.3,
+  "dur": 4.1,
+  "f0": 13207,
+  "f1": 13329,
+  "cap": "WHIPPED · STARVED · BURIED IN SAND",
+  "vis": "whip / chain engraving",
+  "kind": "engraving",
+  "src": "Commons: Egyptian slave engraving",
+  "reset": false,
+  "n": 83,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   91,
+   92
+  ],
+  "t0": 444.4,
+  "t1": 449.28,
+  "dur": 4.9,
+  "f0": 13332,
+  "f1": 13478,
+  "cap": "THE OPPOSITE OF THE TRUTH",
+  "vis": "CARD: 'THE OPPOSITE OF THE TRUTH'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 84,
+  "mv": "count"
+ },
+ {
+  "s": [
+   93,
+   93
+  ],
+  "t0": 449.28,
+  "t1": 453.36,
+  "dur": 4.1,
+  "f0": 13478,
+  "f1": 13601,
+  "cap": "THE WORKERS' SETTLEMENT",
+  "vis": "Heit el-Ghurab village, aerial",
+  "kind": "photo",
+  "src": "Commons: Heit el-Ghurab",
+  "reset": false,
+  "n": 85,
+  "mv": "push"
+ },
+ {
+  "s": [
+   93,
+   93
+  ],
+  "t0": 453.36,
+  "t1": 457.44,
+  "dur": 4.1,
+  "f0": 13601,
+  "f1": 13723,
+  "cap": "THE WORKERS' SETTLEMENT",
+  "vis": "barracks foundation, ground",
+  "kind": "photo",
+  "src": "Commons: Giza barracks foundation",
+  "reset": false,
+  "n": 86,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   93,
+   93
+  ],
+  "t0": 457.44,
+  "t1": 461.52,
+  "dur": 4.1,
+  "f0": 13723,
+  "f1": 13846,
+  "cap": "THE WORKERS' SETTLEMENT",
+  "vis": "bakeries row, ground",
+  "kind": "photo",
+  "src": "Commons: Giza bakeries row",
+  "reset": false,
+  "n": 87,
+  "mv": "push"
+ },
+ {
+  "s": [
+   93,
+   93
+  ],
+  "t0": 461.52,
+  "t1": 465.6,
+  "dur": 4.1,
+  "f0": 13846,
+  "f1": 13968,
+  "cap": "THE WORKERS' SETTLEMENT",
+  "vis": "midden excavation",
+  "kind": "photo",
+  "src": "Commons: Giza midden excavation",
+  "reset": false,
+  "n": 88,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   94,
+   94
+  ],
+  "t0": 465.72,
+  "t1": 467.84,
+  "dur": 2.1,
+  "f0": 13972,
+  "f1": 14035,
+  "cap": "NOT HOVELS",
+  "vis": "barracks photo",
+  "kind": "photo",
+  "src": "Commons: Giza workers barracks",
+  "reset": false,
+  "n": 89,
+  "mv": "push"
+ },
+ {
+  "s": [
+   95,
+   95
+  ],
+  "t0": 467.84,
+  "t1": 475.6,
+  "dur": 7.8,
+  "f0": 14035,
+  "f1": 14268,
+  "cap": "PLANNED BARRACKS",
+  "vis": "BARRACKS-PLAN DIAGRAM (galleries/dorms)",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 90,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   96,
+   97
+  ],
+  "t0": 475.6,
+  "t1": 481.8,
+  "dur": 6.2,
+  "f0": 14268,
+  "f1": 14454,
+  "cap": "A WORKFORCE KEPT FOR YEARS",
+  "vis": "long galleries, courtyards, drainage",
+  "kind": "photo",
+  "src": "Commons: Giza workers galleries",
+  "reset": false,
+  "n": 91,
+  "mv": "push"
+ },
+ {
+  "s": [
+   98,
+   99
+  ],
+  "t0": 481.82,
+  "t1": 486.58,
+  "dur": 4.8,
+  "f0": 14455,
+  "f1": 14597,
+  "cap": "THEY WERE EATING BEEF",
+  "vis": "cattle-bone midden",
+  "kind": "photo",
+  "src": "Commons: Giza cattle bones",
+  "reset": false,
+  "n": 92,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   100,
+   101
+  ],
+  "t0": 486.58,
+  "t1": 493.76,
+  "dur": 7.2,
+  "f0": 14597,
+  "f1": 14813,
+  "cap": "NOT THE DIET OF A STARVING SLAVE",
+  "vis": "CARD: 'BEEF'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 93,
+  "mv": "count"
+ },
+ {
+  "s": [
+   102,
+   103
+  ],
+  "t0": 493.84,
+  "t1": 498.98,
+  "dur": 5.1,
+  "f0": 14815,
+  "f1": 14969,
+  "cap": "FEEDING 20,000 — EVERY DAY",
+  "vis": "bakery + middens",
+  "kind": "photo",
+  "src": "Commons: Giza gallery bakery",
+  "reset": false,
+  "n": 94,
+  "mv": "push"
+ },
+ {
+  "s": [
+   104,
+   105
+  ],
+  "t0": 498.98,
+  "t1": 512.48,
+  "dur": 13.5,
+  "f0": 14969,
+  "f1": 15374,
+  "cap": "EVERY DAY FOR TWO DECADES",
+  "vis": "FLOW CARD: BREED·SHIP·BREW·BAKE·DELIVER",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 95,
+  "mv": "count"
+ },
+ {
+  "s": [
+   106,
+   107
+  ],
+  "t0": 512.48,
+  "t1": 515.85,
+  "dur": 3.4,
+  "f0": 15374,
+  "f1": 15475,
+  "cap": "BREAD — 100,000s OF MOULDS",
+  "vis": "bread moulds, stacked",
+  "kind": "artifact",
+  "src": "Commons: Egyptian bread moulds",
+  "reset": false,
+  "n": 96,
+  "mv": "push"
+ },
+ {
+  "s": [
+   106,
+   107
+  ],
+  "t0": 515.85,
+  "t1": 519.21,
+  "dur": 3.4,
+  "f0": 15475,
+  "f1": 15576,
+  "cap": "BREAD — 100,000s OF MOULDS",
+  "vis": "bread mould, close",
+  "kind": "artifact",
+  "src": "Commons: Egyptian bread mould",
+  "reset": false,
+  "n": 97,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   106,
+   107
+  ],
+  "t0": 519.21,
+  "t1": 522.58,
+  "dur": 3.4,
+  "f0": 15576,
+  "f1": 15677,
+  "cap": "BREAD — 100,000s OF MOULDS",
+  "vis": "loaves in a basket",
+  "kind": "artifact",
+  "src": "Commons: Egyptian bread loaves",
+  "reset": false,
+  "n": 98,
+  "mv": "push"
+ },
+ {
+  "s": [
+   108,
+   108
+  ],
+  "t0": 522.58,
+  "t1": 528.26,
+  "dur": 5.7,
+  "f0": 15677,
+  "f1": 15848,
+  "cap": "BREAD, AT FACTORY SCALE",
+  "vis": "CARD: 'FACTORY SCALE'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 99,
+  "mv": "count"
+ },
+ {
+  "s": [
+   109,
+   110
+  ],
+  "t0": 528.26,
+  "t1": 535.06,
+  "dur": 6.8,
+  "f0": 15848,
+  "f1": 16052,
+  "cap": "MEDICINE — HEALED FRACTURES",
+  "vis": "healed-bone specimen",
+  "kind": "photo",
+  "src": "Commons: healed fracture Egyptian skeleton",
+  "reset": false,
+  "n": 100,
+  "mv": "push"
+ },
+ {
+  "s": [
+   111,
+   111
+  ],
+  "t0": 535.36,
+  "t1": 541.54,
+  "dur": 6.2,
+  "f0": 16061,
+  "f1": 16246,
+  "cap": "SET · SPLINTED · KEPT ALIVE",
+  "vis": "CARD: 'HEALED'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 101,
+  "mv": "count"
+ },
+ {
+  "s": [
+   112,
+   113
+  ],
+  "t0": 541.82,
+  "t1": 546.6,
+  "dur": 4.8,
+  "f0": 16255,
+  "f1": 16398,
+  "cap": "SOMEBODY PAID TO FIX HIM",
+  "vis": "CARD: 'WORTH FIXING'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 102,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   114,
+   115
+  ],
+  "t0": 546.94,
+  "t1": 555.34,
+  "dur": 8.4,
+  "f0": 16408,
+  "f1": 16660,
+  "cap": "BURIED BESIDE THEIR KING",
+  "vis": "worker tombs on the plateau",
+  "kind": "photo",
+  "src": "Commons: Giza worker tombs",
+  "reset": false,
+  "n": 103,
+  "mv": "push"
+ },
+ {
+  "s": [
+   116,
+   118
+  ],
+  "t0": 555.58,
+  "t1": 567.52,
+  "dur": 11.9,
+  "f0": 16667,
+  "f1": 17026,
+  "cap": "A PRIVILEGE — NOT A SLAVE'S",
+  "vis": "CARD: 'A CLAIM ON HIS AFTERLIFE'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 104,
+  "mv": "count"
+ },
+ {
+  "s": [
+   119,
+   120
+  ],
+  "t0": 567.52,
+  "t1": 572.53,
+  "dur": 5.0,
+  "f0": 17026,
+  "f1": 17176,
+  "cap": "FRIENDS OF KHUFU · DRUNKARDS OF MENKAURE",
+  "vis": "relief-chamber gang graffiti",
+  "kind": "photo",
+  "src": "Commons: Khufu relieving chamber graffiti",
+  "reset": false,
+  "n": 105,
+  "mv": "push"
+ },
+ {
+  "s": [
+   119,
+   120
+  ],
+  "t0": 572.53,
+  "t1": 577.55,
+  "dur": 5.0,
+  "f0": 17176,
+  "f1": 17326,
+  "cap": "FRIENDS OF KHUFU · DRUNKARDS OF MENKAURE",
+  "vis": "graffiti — 'Friends of Khufu'",
+  "kind": "photo",
+  "src": "Commons: Friends of Khufu graffiti",
+  "reset": false,
+  "n": 106,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   119,
+   120
+  ],
+  "t0": 577.55,
+  "t1": 582.56,
+  "dur": 5.0,
+  "f0": 17326,
+  "f1": 17477,
+  "cap": "FRIENDS OF KHUFU · DRUNKARDS OF MENKAURE",
+  "vis": "relief chamber ceiling",
+  "kind": "photo",
+  "src": "Commons: relieving chambers ceiling",
+  "reset": false,
+  "n": 107,
+  "mv": "push"
+ },
+ {
+  "s": [
+   121,
+   124
+  ],
+  "t0": 582.56,
+  "t1": 590.82,
+  "dur": 8.3,
+  "f0": 17477,
+  "f1": 17725,
+  "cap": "TEAMS WITH PRIDE",
+  "vis": "graffiti close — gang name on stone",
+  "kind": "photo",
+  "src": "Commons: Giza quarry graffiti",
+  "reset": false,
+  "n": 108,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   125,
+   126
+  ],
+  "t0": 590.82,
+  "t1": 598.56,
+  "dur": 7.7,
+  "f0": 17725,
+  "f1": 17957,
+  "cap": "WOMEN · CHILDREN · CRAFTS",
+  "vis": "craft-quarter workshop (copper/pottery)",
+  "kind": "photo",
+  "src": "Commons: Giza craft workshop",
+  "reset": false,
+  "n": 109,
+  "mv": "push"
+ },
+ {
+  "s": [
+   127,
+   128
+  ],
+  "t0": 598.56,
+  "t1": 605.62,
+  "dur": 7.1,
+  "f0": 17957,
+  "f1": 18169,
+  "cap": "A COMPANY TOWN — NOT A CAMP",
+  "vis": "village with families and trades",
+  "kind": "photo",
+  "src": "Commons: Giza workers village",
+  "reset": false,
+  "n": 110,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   129,
+   130
+  ],
+  "t0": 605.68,
+  "t1": 609.75,
+  "dur": 4.1,
+  "f0": 18170,
+  "f1": 18292,
+  "cap": "BREAD & BEER — STAMPED & RATIONED",
+  "vis": "bread loaves + beer jars",
+  "kind": "artifact",
+  "src": "Commons: Egyptian beer jars bread",
+  "reset": false,
+  "n": 111,
+  "mv": "push"
+ },
+ {
+  "s": [
+   129,
+   130
+  ],
+  "t0": 609.75,
+  "t1": 613.81,
+  "dur": 4.1,
+  "f0": 18292,
+  "f1": 18414,
+  "cap": "BREAD & BEER — STAMPED & RATIONED",
+  "vis": "beer jar, close",
+  "kind": "artifact",
+  "src": "Commons: Egyptian beer jar",
+  "reset": false,
+  "n": 112,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   129,
+   130
+  ],
+  "t0": 613.81,
+  "t1": 617.88,
+  "dur": 4.1,
+  "f0": 18414,
+  "f1": 18536,
+  "cap": "BREAD & BEER — STAMPED & RATIONED",
+  "vis": "sealed jar stopper",
+  "kind": "artifact",
+  "src": "Commons: Egyptian jar seal",
+  "reset": false,
+  "n": 113,
+  "mv": "push"
+ },
+ {
+  "s": [
+   131,
+   132
+  ],
+  "t0": 618.1,
+  "t1": 623.78,
+  "dur": 5.7,
+  "f0": 18543,
+  "f1": 18713,
+  "cap": "BEER WAS CALORIES — AND CLEAN",
+  "vis": "CARD: 'CLEANER THAN THE WATER'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 114,
+  "mv": "count"
+ },
+ {
+  "s": [
+   133,
+   134
+  ],
+  "t0": 623.96,
+  "t1": 630.44,
+  "dur": 6.5,
+  "f0": 18719,
+  "f1": 18913,
+  "cap": "A STATE WITH ACCOUNTS",
+  "vis": "accounting papyrus / scribe",
+  "kind": "artifact",
+  "src": "Commons: Egyptian account papyrus",
+  "reset": false,
+  "n": 115,
+  "mv": "push"
+ },
+ {
+  "s": [
+   135,
+   136
+  ],
+  "t0": 630.7,
+  "t1": 639.16,
+  "dur": 8.5,
+  "f0": 18921,
+  "f1": 19175,
+  "cap": "COMPETITION ON SITE",
+  "vis": "crew marks carved in relief chambers",
+  "kind": "photo",
+  "src": "Commons: Giza relief chamber marks",
+  "reset": false,
+  "n": 116,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   137,
+   137
+  ],
+  "t0": 639.16,
+  "t1": 641.94,
+  "dur": 2.8,
+  "f0": 19175,
+  "f1": 19258,
+  "cap": "TAGGING, 4,500 YEARS EARLY",
+  "vis": "CARD: 'THE SAME INSTINCT'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 117,
+  "mv": "count"
+ },
+ {
+  "s": [
+   138,
+   140
+  ],
+  "t0": 641.98,
+  "t1": 646.8,
+  "dur": 4.8,
+  "f0": 19259,
+  "f1": 19404,
+  "cap": "A WORKING MAN'S STELA",
+  "vis": "limestone stela with name+title",
+  "kind": "artifact",
+  "src": "Commons: Giza worker stela",
+  "reset": false,
+  "n": 118,
+  "mv": "push"
+ },
+ {
+  "s": [
+   138,
+   140
+  ],
+  "t0": 646.8,
+  "t1": 651.62,
+  "dur": 4.8,
+  "f0": 19404,
+  "f1": 19549,
+  "cap": "A WORKING MAN'S STELA",
+  "vis": "stela text, detail",
+  "kind": "artifact",
+  "src": "Commons: Giza stela detail",
+  "reset": false,
+  "n": 119,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   141,
+   141
+  ],
+  "t0": 652.2,
+  "t1": 654.52,
+  "dur": 2.3,
+  "f0": 19566,
+  "f1": 19636,
+  "cap": "SOMEBODY THOUGHT IT WORTH CARVING",
+  "vis": "CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 120,
+  "mv": "count"
+ },
+ {
+  "s": [
+   142,
+   142
+  ],
+  "t0": 654.74,
+  "t1": 663.38,
+  "dur": 8.6,
+  "f0": 19642,
+  "f1": 19901,
+  "cap": "FED · HOUSED · HEALED · HONOURED",
+  "vis": "CARD (four words)",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 121,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   143,
+   145
+  ],
+  "t0": 664.1,
+  "t1": 668.06,
+  "dur": 4.0,
+  "f0": 19923,
+  "f1": 20042,
+  "cap": "A SPINE. A SYSTEM. RECORDS.",
+  "vis": "CARD: SYSTEM",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 122,
+  "mv": "count"
+ },
+ {
+  "s": [
+   146,
+   146
+  ],
+  "t0": 668.06,
+  "t1": 672.4,
+  "dur": 4.3,
+  "f0": 20042,
+  "f1": 20172,
+  "cap": "2013 — WADI AL-JARF",
+  "vis": "cave / trench by the Red Sea coast",
+  "kind": "photo",
+  "src": "Commons: Wadi al-Jarf",
+  "reset": true,
+  "n": 123,
+  "mv": "push"
+ },
+ {
+  "s": [
+   146,
+   146
+  ],
+  "t0": 672.4,
+  "t1": 676.74,
+  "dur": 4.3,
+  "f0": 20172,
+  "f1": 20302,
+  "cap": "2013 — WADI AL-JARF",
+  "vis": "excavation trench, Wadi al-Jarf",
+  "kind": "photo",
+  "src": "Commons: Wadi al-Jarf excavation",
+  "reset": false,
+  "n": 124,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   147,
+   148
+  ],
+  "t0": 677.3,
+  "t1": 680.64,
+  "dur": 3.3,
+  "f0": 20319,
+  "f1": 20419,
+  "cap": "MERER — AN OVERSEER",
+  "vis": "Merer papyrus fragments",
+  "kind": "photo",
+  "src": "Commons: Wadi al-Jarf papyri",
+  "reset": false,
+  "n": 125,
+  "mv": "push"
+ },
+ {
+  "s": [
+   149,
+   150
+  ],
+  "t0": 680.64,
+  "t1": 683.92,
+  "dur": 3.3,
+  "f0": 20419,
+  "f1": 20518,
+  "cap": "A MIDDLE MANAGER KEPT A LOG",
+  "vis": "papyrus, columns",
+  "kind": "photo",
+  "src": "Commons: Merer diary papyrus",
+  "reset": false,
+  "n": 126,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   151,
+   151
+  ],
+  "t0": 684.1,
+  "t1": 689.14,
+  "dur": 5.0,
+  "f0": 20523,
+  "f1": 20674,
+  "cap": "FERRYING TURA LIMESTONE",
+  "vis": "boat + limestone relief",
+  "kind": "photo",
+  "src": "Commons: Egyptian limestone transport",
+  "reset": false,
+  "n": 127,
+  "mv": "push"
+ },
+ {
+  "s": [
+   151,
+   151
+  ],
+  "t0": 689.14,
+  "t1": 694.18,
+  "dur": 5.0,
+  "f0": 20674,
+  "f1": 20825,
+  "cap": "FERRYING TURA LIMESTONE",
+  "vis": "cut block on a sledge relief",
+  "kind": "photo",
+  "src": "Commons: Egyptian block transport",
+  "reset": false,
+  "n": 128,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   152,
+   153
+  ],
+  "t0": 694.18,
+  "t1": 697.0,
+  "dur": 2.8,
+  "f0": 20825,
+  "f1": 20910,
+  "cap": "IT LISTS THE DAYS · THE LOADS",
+  "vis": "papyrus close-up",
+  "kind": "photo",
+  "src": "Commons: Merer papyrus detail",
+  "reset": false,
+  "n": 129,
+  "mv": "push"
+ },
+ {
+  "s": [
+   154,
+   155
+  ],
+  "t0": 697.0,
+  "t1": 699.64,
+  "dur": 2.6,
+  "f0": 20910,
+  "f1": 20989,
+  "cap": "THE DELIVERIES · THE CREWS",
+  "vis": "papyrus columns of names",
+  "kind": "photo",
+  "src": "Commons: Merer papyrus names",
+  "reset": false,
+  "n": 130,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   156,
+   156
+  ],
+  "t0": 699.64,
+  "t1": 705.54,
+  "dur": 5.9,
+  "f0": 20989,
+  "f1": 21166,
+  "cap": "QUARRIES · LOADING · WRONG WIND",
+  "vis": "boat relief under sail",
+  "kind": "photo",
+  "src": "Commons: Egyptian boat relief",
+  "reset": false,
+  "n": 131,
+  "mv": "push"
+ },
+ {
+  "s": [
+   157,
+   157
+  ],
+  "t0": 705.54,
+  "t1": 713.94,
+  "dur": 8.4,
+  "f0": 21166,
+  "f1": 21418,
+  "cap": "A DAY THEY WERE NOT PAID",
+  "vis": "papyrus entry (close)",
+  "kind": "photo",
+  "src": "Commons: Merer papyrus entry",
+  "reset": false,
+  "n": 132,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   158,
+   159
+  ],
+  "t0": 713.94,
+  "t1": 719.15,
+  "dur": 5.2,
+  "f0": 21418,
+  "f1": 21575,
+  "cap": "THE OLDEST WRITING IN EGYPT",
+  "vis": "papyrus, full sheet",
+  "kind": "photo",
+  "src": "Commons: Wadi al-Jarf papyrus",
+  "reset": false,
+  "n": 133,
+  "mv": "push"
+ },
+ {
+  "s": [
+   158,
+   159
+  ],
+  "t0": 719.15,
+  "t1": 724.36,
+  "dur": 5.2,
+  "f0": 21575,
+  "f1": 21731,
+  "cap": "THE OLDEST WRITING IN EGYPT",
+  "vis": "papyrus columns, close",
+  "kind": "photo",
+  "src": "Commons: Merer papyrus columns",
+  "reset": false,
+  "n": 134,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   160,
+   161
+  ],
+  "t0": 724.36,
+  "t1": 729.02,
+  "dur": 4.7,
+  "f0": 21731,
+  "f1": 21871,
+  "cap": "THE NILE WAS NOT A BARRIER",
+  "vis": "Nile, wide",
+  "kind": "photo",
+  "src": "Commons: Nile river",
+  "reset": false,
+  "n": 135,
+  "mv": "push"
+ },
+ {
+  "s": [
+   162,
+   163
+  ],
+  "t0": 729.02,
+  "t1": 734.12,
+  "dur": 5.1,
+  "f0": 21871,
+  "f1": 22024,
+  "cap": "IT WAS THE MOTORWAY",
+  "vis": "Nile valley satellite",
+  "kind": "photo",
+  "src": "Commons: Nile satellite Egypt",
+  "reset": false,
+  "n": 136,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   164,
+   164
+  ],
+  "t0": 734.12,
+  "t1": 742.82,
+  "dur": 8.7,
+  "f0": 22024,
+  "f1": 22285,
+  "cap": "TURA → GIZA BY RIVER",
+  "vis": "ANIMATED ROUTE MAP",
+  "kind": "map",
+  "src": "agent",
+  "reset": false,
+  "n": 137,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   165,
+   166
+  ],
+  "t0": 742.82,
+  "t1": 746.79,
+  "dur": 4.0,
+  "f0": 22285,
+  "f1": 22404,
+  "cap": "ASWAN GRANITE — 1,000 KM UPSTREAM",
+  "vis": "Aswan granite quarry",
+  "kind": "photo",
+  "src": "Commons: Aswan granite quarry",
+  "reset": false,
+  "n": 138,
+  "mv": "push"
+ },
+ {
+  "s": [
+   165,
+   166
+  ],
+  "t0": 746.79,
+  "t1": 750.75,
+  "dur": 4.0,
+  "f0": 22404,
+  "f1": 22523,
+  "cap": "ASWAN GRANITE — 1,000 KM UPSTREAM",
+  "vis": "the unfinished obelisk",
+  "kind": "photo",
+  "src": "Commons: unfinished obelisk",
+  "reset": false,
+  "n": 139,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   165,
+   166
+  ],
+  "t0": 750.75,
+  "t1": 754.72,
+  "dur": 4.0,
+  "f0": 22523,
+  "f1": 22642,
+  "cap": "ASWAN GRANITE — 1,000 KM UPSTREAM",
+  "vis": "quarry workers' marks",
+  "kind": "photo",
+  "src": "Commons: Aswan quarry marks",
+  "reset": false,
+  "n": 140,
+  "mv": "push"
+ },
+ {
+  "s": [
+   167,
+   169
+  ],
+  "t0": 754.72,
+  "t1": 759.27,
+  "dur": 4.5,
+  "f0": 22642,
+  "f1": 22778,
+  "cap": "THE FLOOD WAS THE CALENDAR",
+  "vis": "Nile inundation / flooded fields",
+  "kind": "engraving",
+  "src": "Commons: Nile inundation engraving",
+  "reset": false,
+  "n": 141,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   167,
+   169
+  ],
+  "t0": 759.27,
+  "t1": 763.81,
+  "dur": 4.5,
+  "f0": 22778,
+  "f1": 22914,
+  "cap": "THE FLOOD WAS THE CALENDAR",
+  "vis": "nilometer engraving",
+  "kind": "engraving",
+  "src": "Commons: nilometer engraving",
+  "reset": false,
+  "n": 142,
+  "mv": "push"
+ },
+ {
+  "s": [
+   167,
+   169
+  ],
+  "t0": 763.81,
+  "t1": 768.36,
+  "dur": 4.5,
+  "f0": 22914,
+  "f1": 23051,
+  "cap": "THE FLOOD WAS THE CALENDAR",
+  "vis": "flooded fields",
+  "kind": "photo",
+  "src": "Commons: Nile flood fields",
+  "reset": false,
+  "n": 143,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   170,
+   171
+  ],
+  "t0": 768.36,
+  "t1": 773.5,
+  "dur": 5.1,
+  "f0": 23051,
+  "f1": 23205,
+  "cap": "NOT A PROBLEM — THE SCHEDULE",
+  "vis": "CARD: 'THE CALENDAR'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 144,
+  "mv": "count"
+ },
+ {
+  "s": [
+   172,
+   173
+  ],
+  "t0": 773.5,
+  "t1": 778.31,
+  "dur": 4.8,
+  "f0": 23205,
+  "f1": 23349,
+  "cap": "THE KHUFU SHIP",
+  "vis": "Khufu solar ship (Giza museum)",
+  "kind": "artifact",
+  "src": "Commons: Khufu ship",
+  "reset": false,
+  "n": 145,
+  "mv": "push"
+ },
+ {
+  "s": [
+   172,
+   173
+  ],
+  "t0": 778.31,
+  "t1": 783.11,
+  "dur": 4.8,
+  "f0": 23349,
+  "f1": 23493,
+  "cap": "THE KHUFU SHIP",
+  "vis": "the ship pit",
+  "kind": "photo",
+  "src": "Commons: Khufu ship pit",
+  "reset": false,
+  "n": 146,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   172,
+   173
+  ],
+  "t0": 783.11,
+  "t1": 787.92,
+  "dur": 4.8,
+  "f0": 23493,
+  "f1": 23638,
+  "cap": "THE KHUFU SHIP",
+  "vis": "ship reassembled, wide",
+  "kind": "photo",
+  "src": "Commons: Khufu ship museum",
+  "reset": false,
+  "n": 147,
+  "mv": "push"
+ },
+ {
+  "s": [
+   174,
+   174
+  ],
+  "t0": 788.46,
+  "t1": 797.42,
+  "dur": 9.0,
+  "f0": 23654,
+  "f1": 23923,
+  "cap": "OLDEST INTACT SHIP ON EARTH",
+  "vis": "CARD: '43 M · OLDEST INTACT SHIP'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 148,
+  "mv": "count"
+ },
+ {
+  "s": [
+   175,
+   176
+  ],
+  "t0": 797.46,
+  "t1": 801.49,
+  "dur": 4.0,
+  "f0": 23924,
+  "f1": 24045,
+  "cap": "WADI AL-JARF HARBOUR — ANCHORS",
+  "vis": "stone anchors / storage galleries",
+  "kind": "photo",
+  "src": "Commons: Wadi al-Jarf anchors",
+  "reset": false,
+  "n": 149,
+  "mv": "push"
+ },
+ {
+  "s": [
+   175,
+   176
+  ],
+  "t0": 801.49,
+  "t1": 805.51,
+  "dur": 4.0,
+  "f0": 24045,
+  "f1": 24165,
+  "cap": "WADI AL-JARF HARBOUR — ANCHORS",
+  "vis": "stone anchors, close",
+  "kind": "photo",
+  "src": "Commons: Wadi al-Jarf anchors",
+  "reset": false,
+  "n": 150,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   175,
+   176
+  ],
+  "t0": 805.51,
+  "t1": 809.54,
+  "dur": 4.0,
+  "f0": 24165,
+  "f1": 24286,
+  "cap": "WADI AL-JARF HARBOUR — ANCHORS",
+  "vis": "storage galleries",
+  "kind": "photo",
+  "src": "Commons: Wadi al-Jarf galleries",
+  "reset": false,
+  "n": 151,
+  "mv": "push"
+ },
+ {
+  "s": [
+   177,
+   178
+  ],
+  "t0": 809.54,
+  "t1": 813.91,
+  "dur": 4.4,
+  "f0": 24286,
+  "f1": 24417,
+  "cap": "1,000 NUMBERED PIECES",
+  "vis": "SHIP-PLAN DIAGRAM",
+  "kind": "artifact",
+  "src": "Commons: Khufu ship plan",
+  "reset": false,
+  "n": 152,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   177,
+   178
+  ],
+  "t0": 813.91,
+  "t1": 818.27,
+  "dur": 4.4,
+  "f0": 24417,
+  "f1": 24548,
+  "cap": "1,000 NUMBERED PIECES",
+  "vis": "ship plan, detail",
+  "kind": "artifact",
+  "src": "Commons: Khufu ship plan",
+  "reset": false,
+  "n": 153,
+  "mv": "push"
+ },
+ {
+  "s": [
+   177,
+   178
+  ],
+  "t0": 818.27,
+  "t1": 822.64,
+  "dur": 4.4,
+  "f0": 24548,
+  "f1": 24679,
+  "cap": "1,000 NUMBERED PIECES",
+  "vis": "cedar planks, lashed",
+  "kind": "photo",
+  "src": "Commons: Khufu ship lashing",
+  "reset": false,
+  "n": 154,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   179,
+   179
+  ],
+  "t0": 822.64,
+  "t1": 825.58,
+  "dur": 2.9,
+  "f0": 24679,
+  "f1": 24767,
+  "cap": "CEDAR FROM LEBANON",
+  "vis": "LEBANON ROUTE MAP",
+  "kind": "map",
+  "src": "agent",
+  "reset": false,
+  "n": 155,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   180,
+   181
+  ],
+  "t0": 825.58,
+  "t1": 832.06,
+  "dur": 6.5,
+  "f0": 24767,
+  "f1": 24962,
+  "cap": "MERER'S BOAT — ITS CREW, ITS LOADS",
+  "vis": "boat relief",
+  "kind": "engraving",
+  "src": "Commons: Egyptian transport boats relief",
+  "reset": false,
+  "n": 156,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   182,
+   182
+  ],
+  "t0": 832.06,
+  "t1": 840.14,
+  "dur": 8.1,
+  "f0": 24962,
+  "f1": 25204,
+  "cap": "A RIVER FLEET ON A TIMETABLE",
+  "vis": "relief of transport boats",
+  "kind": "engraving",
+  "src": "Commons: Egyptian boats relief",
+  "reset": false,
+  "n": 157,
+  "mv": "push"
+ },
+ {
+  "s": [
+   183,
+   184
+  ],
+  "t0": 840.14,
+  "t1": 845.4,
+  "dur": 5.3,
+  "f0": 25204,
+  "f1": 25362,
+  "cap": "NOT MUSCLE — A NAVY",
+  "vis": "CARD: 'A NAVY'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 158,
+  "mv": "count"
+ },
+ {
+  "s": [
+   185,
+   186
+  ],
+  "t0": 845.4,
+  "t1": 850.28,
+  "dur": 4.9,
+  "f0": 25362,
+  "f1": 25508,
+  "cap": "COPPER SAWS · CHISELS · MALLETS · NO IRON",
+  "vis": "ancient Egyptian copper tools",
+  "kind": "artifact",
+  "src": "Commons: Egyptian copper tools",
+  "reset": false,
+  "n": 159,
+  "mv": "push"
+ },
+ {
+  "s": [
+   187,
+   187
+  ],
+  "t0": 850.28,
+  "t1": 856.3,
+  "dur": 6.0,
+  "f0": 25508,
+  "f1": 25689,
+  "cap": "NO IRON",
+  "vis": "CARD: 'NO IRON'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 160,
+  "mv": "count"
+ },
+ {
+  "s": [
+   188,
+   188
+  ],
+  "t0": 856.3,
+  "t1": 862.78,
+  "dur": 6.5,
+  "f0": 25689,
+  "f1": 25883,
+  "cap": "COPPER FROM SINAI",
+  "vis": "SINAI ROUTE MAP",
+  "kind": "map",
+  "src": "agent",
+  "reset": false,
+  "n": 161,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   189,
+   190
+  ],
+  "t0": 862.78,
+  "t1": 866.42,
+  "dur": 3.6,
+  "f0": 25883,
+  "f1": 25993,
+  "cap": "WE HAVE THE RECEIPT",
+  "vis": "papyrus (final beat)",
+  "kind": "photo",
+  "src": "Commons: Merer papyrus",
+  "reset": false,
+  "n": 162,
+  "mv": "push"
+ },
+ {
+  "s": [
+   191,
+   191
+  ],
+  "t0": 866.48,
+  "t1": 869.8,
+  "dur": 3.3,
+  "f0": 25994,
+  "f1": 26094,
+  "cap": "TWO AND A HALF TONNES — NO WHEEL",
+  "vis": "SLEDGE DIAGRAM (sledge + rope crew)",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": true,
+  "n": 163,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   192,
+   193
+  ],
+  "t0": 870.08,
+  "t1": 873.58,
+  "dur": 3.5,
+  "f0": 26102,
+  "f1": 26207,
+  "cap": "DRAG IT — SLEDGE ON WET SAND",
+  "vis": "SLEDGE DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 164,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   194,
+   194
+  ],
+  "t0": 873.86,
+  "t1": 881.88,
+  "dur": 8.0,
+  "f0": 26216,
+  "f1": 26456,
+  "cap": "THE AMSTERDAM EXPERIMENT",
+  "vis": "FRICTION DIAGRAM (wet halves friction)",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 165,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   195,
+   195
+  ],
+  "t0": 881.92,
+  "t1": 885.56,
+  "dur": 3.6,
+  "f0": 26458,
+  "f1": 26567,
+  "cap": "DRY SAND — A BOW WAVE",
+  "vis": "FRICTION DIAGRAM (dry)",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 166,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   196,
+   196
+  ],
+  "t0": 885.64,
+  "t1": 889.62,
+  "dur": 4.0,
+  "f0": 26569,
+  "f1": 26689,
+  "cap": "DAMP SAND — A SLIPWAY",
+  "vis": "FRICTION DIAGRAM (damp)",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 167,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   197,
+   197
+  ],
+  "t0": 889.66,
+  "t1": 895.08,
+  "dur": 5.4,
+  "f0": 26690,
+  "f1": 26852,
+  "cap": "DEIR EL-BERSHA WALL PAINTING",
+  "vis": "the painting (sledge, water pourer)",
+  "kind": "photo",
+  "src": "Commons: Deir el-Bersha sledge water",
+  "reset": false,
+  "n": 168,
+  "mv": "push"
+ },
+ {
+  "s": [
+   198,
+   198
+  ],
+  "t0": 895.08,
+  "t1": 902.54,
+  "dur": 7.5,
+  "f0": 26852,
+  "f1": 27076,
+  "cap": "WATER POURED ON THE SAND",
+  "vis": "painting detail",
+  "kind": "photo",
+  "src": "Commons: Deir el-Bersha water pourer",
+  "reset": false,
+  "n": 169,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   199,
+   199
+  ],
+  "t0": 902.56,
+  "t1": 907.82,
+  "dur": 5.3,
+  "f0": 27077,
+  "f1": 27235,
+  "cap": "FRICTION — SOLVED 4,000 YEARS EARLY",
+  "vis": "CARD: 'FRICTION, 2650 BC'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 170,
+  "mv": "count"
+ },
+ {
+  "s": [
+   200,
+   201
+  ],
+  "t0": 908.06,
+  "t1": 913.54,
+  "dur": 5.5,
+  "f0": 27242,
+  "f1": 27406,
+  "cap": "THE LIFT — NOBODY HAS FOUND THE RAMP",
+  "vis": "CARD: 'WHERE IS THE RAMP?'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 171,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   202,
+   202
+  ],
+  "t0": 913.62,
+  "t1": 920.16,
+  "dur": 6.5,
+  "f0": 27409,
+  "f1": 27605,
+  "cap": "STRAIGHT · SPIRAL · INTERNAL",
+  "vis": "RAMP 3-UP DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 172,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   203,
+   203
+  ],
+  "t0": 920.22,
+  "t1": 927.88,
+  "dur": 7.7,
+  "f0": 27607,
+  "f1": 27836,
+  "cap": "STRAIGHT RAMP — A MOUNTAIN ITSELF",
+  "vis": "STRAIGHT-RAMP DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 173,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   204,
+   204
+  ],
+  "t0": 928.54,
+  "t1": 936.28,
+  "dur": 7.7,
+  "f0": 27856,
+  "f1": 28088,
+  "cap": "SPIRAL RAMP — A TIGHT TURN",
+  "vis": "SPIRAL-RAMP DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 174,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   205,
+   205
+  ],
+  "t0": 936.28,
+  "t1": 942.04,
+  "dur": 5.8,
+  "f0": 28088,
+  "f1": 28261,
+  "cap": "INTERNAL RAMP — UNSEEN DESIGN",
+  "vis": "INTERNAL-RAMP DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 175,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   206,
+   207
+  ],
+  "t0": 942.04,
+  "t1": 950.94,
+  "dur": 8.9,
+  "f0": 28261,
+  "f1": 28528,
+  "cap": "1 TONNE PULL → 1.5 TONNES UP",
+  "vis": "FORCE DIAGRAM (15% slope)",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 176,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   208,
+   209
+  ],
+  "t0": 950.94,
+  "t1": 957.5,
+  "dur": 6.6,
+  "f0": 28528,
+  "f1": 28725,
+  "cap": "PHYSICS ISN'T THE PROBLEM — LOGISTICS IS",
+  "vis": "CARD: 'LOGISTICS'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 177,
+  "mv": "count"
+ },
+ {
+  "s": [
+   210,
+   211
+  ],
+  "t0": 957.58,
+  "t1": 968.84,
+  "dur": 11.3,
+  "f0": 28727,
+  "f1": 29065,
+  "cap": "2017 — MUON TOMOGRAPHY",
+  "vis": "MUON-SCAN DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 178,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   212,
+   212
+  ],
+  "t0": 969.14,
+  "t1": 977.24,
+  "dur": 8.1,
+  "f0": 29074,
+  "f1": 29317,
+  "cap": "A VOID ABOVE THE GRAND GALLERY",
+  "vis": "VOID DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 179,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   213,
+   214
+  ],
+  "t0": 977.42,
+  "t1": 981.18,
+  "dur": 3.8,
+  "f0": 29323,
+  "f1": 29435,
+  "cap": "4,500 YEARS · MILLIONS OF VISITORS",
+  "vis": "VOID DIAGRAM, highlighted",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 180,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   215,
+   216
+  ],
+  "t0": 981.18,
+  "t1": 985.77,
+  "dur": 4.6,
+  "f0": 29435,
+  "f1": 29573,
+  "cap": "A ROOM NOBODY HAD SEEN · 2023, ANOTHER CORRIDOR",
+  "vis": "corridor scan/photo",
+  "kind": "photo",
+  "src": "Commons: ScanPyramids corridor",
+  "reset": false,
+  "n": 181,
+  "mv": "push"
+ },
+ {
+  "s": [
+   215,
+   216
+  ],
+  "t0": 985.77,
+  "t1": 990.36,
+  "dur": 4.6,
+  "f0": 29573,
+  "f1": 29711,
+  "cap": "A ROOM NOBODY HAD SEEN · 2023, ANOTHER CORRIDOR",
+  "vis": "corridor scan graphic",
+  "kind": "photo",
+  "src": "Commons: ScanPyramids corridor",
+  "reset": false,
+  "n": 182,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   217,
+   218
+  ],
+  "t0": 990.46,
+  "t1": 1000.38,
+  "dur": 9.9,
+  "f0": 29714,
+  "f1": 30011,
+  "cap": "ALIGNED TO TRUE NORTH",
+  "vis": "ALIGNMENT / TRUE-NORTH DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 183,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   219,
+   221
+  ],
+  "t0": 1000.38,
+  "t1": 1005.26,
+  "dur": 4.9,
+  "f0": 30011,
+  "f1": 30158,
+  "cap": "3 ARCMINUTES — 1/20th OF A DEGREE",
+  "vis": "NUMBER CARD: 3 ARCMIN",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 184,
+  "mv": "count"
+ },
+ {
+  "s": [
+   222,
+   222
+  ],
+  "t0": 1005.26,
+  "t1": 1009.63,
+  "dur": 4.4,
+  "f0": 30158,
+  "f1": 30289,
+  "cap": "MEASURING THE SKY",
+  "vis": "night sky over the pyramid",
+  "kind": "photo",
+  "src": "Commons: Giza pyramid night sky",
+  "reset": false,
+  "n": 185,
+  "mv": "push"
+ },
+ {
+  "s": [
+   222,
+   222
+  ],
+  "t0": 1009.63,
+  "t1": 1014.0,
+  "dur": 4.4,
+  "f0": 30289,
+  "f1": 30420,
+  "cap": "MEASURING THE SKY",
+  "vis": "stars over the pyramid",
+  "kind": "photo",
+  "src": "Commons: pyramid night stars",
+  "reset": false,
+  "n": 186,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   223,
+   224
+  ],
+  "t0": 1014.3,
+  "t1": 1019.31,
+  "dur": 5.0,
+  "f0": 30429,
+  "f1": 30579,
+  "cap": "70-TONNE BEAMS, 60 M UP",
+  "vis": "King's Chamber roof beams",
+  "kind": "photo",
+  "src": "Commons: King's Chamber granite",
+  "reset": false,
+  "n": 187,
+  "mv": "push"
+ },
+ {
+  "s": [
+   223,
+   224
+  ],
+  "t0": 1019.31,
+  "t1": 1024.31,
+  "dur": 5.0,
+  "f0": 30579,
+  "f1": 30729,
+  "cap": "70-TONNE BEAMS, 60 M UP",
+  "vis": "granite beam, close",
+  "kind": "photo",
+  "src": "Commons: King's Chamber beam",
+  "reset": false,
+  "n": 188,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   223,
+   224
+  ],
+  "t0": 1024.31,
+  "t1": 1029.32,
+  "dur": 5.0,
+  "f0": 30729,
+  "f1": 30880,
+  "cap": "70-TONNE BEAMS, 60 M UP",
+  "vis": "chamber, wide",
+  "kind": "photo",
+  "src": "Commons: King's Chamber wide",
+  "reset": false,
+  "n": 189,
+  "mv": "push"
+ },
+ {
+  "s": [
+   225,
+   226
+  ],
+  "t0": 1029.32,
+  "t1": 1032.62,
+  "dur": 3.3,
+  "f0": 30880,
+  "f1": 30979,
+  "cap": "70 TONNES · 60 METRES",
+  "vis": "NUMBER CARD: 70 T / 60 M",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 190,
+  "mv": "count"
+ },
+ {
+  "s": [
+   227,
+   227
+  ],
+  "t0": 1032.62,
+  "t1": 1033.74,
+  "dur": 1.1,
+  "f0": 30979,
+  "f1": 31012,
+  "cap": "BY HAND",
+  "vis": "CARD: 'BY HAND'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 191,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   228,
+   230
+  ],
+  "t0": 1033.86,
+  "t1": 1038.41,
+  "dur": 4.5,
+  "f0": 31016,
+  "f1": 31152,
+  "cap": "FIVE RELIEF CHAMBERS",
+  "vis": "relieving chambers (Chamber of Davison)",
+  "kind": "photo",
+  "src": "Commons: relieving chambers Khufu",
+  "reset": false,
+  "n": 192,
+  "mv": "push"
+ },
+ {
+  "s": [
+   228,
+   230
+  ],
+  "t0": 1038.41,
+  "t1": 1042.95,
+  "dur": 4.5,
+  "f0": 31152,
+  "f1": 31289,
+  "cap": "FIVE RELIEF CHAMBERS",
+  "vis": "relieving chamber interior",
+  "kind": "photo",
+  "src": "Commons: relieving chamber interior",
+  "reset": false,
+  "n": 193,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   228,
+   230
+  ],
+  "t0": 1042.95,
+  "t1": 1047.5,
+  "dur": 4.5,
+  "f0": 31289,
+  "f1": 31425,
+  "cap": "FIVE RELIEF CHAMBERS",
+  "vis": "Davison chamber",
+  "kind": "photo",
+  "src": "Commons: Davison chamber",
+  "reset": false,
+  "n": 194,
+  "mv": "push"
+ },
+ {
+  "s": [
+   231,
+   231
+  ],
+  "t0": 1048.0,
+  "t1": 1052.91,
+  "dur": 4.9,
+  "f0": 31440,
+  "f1": 31587,
+  "cap": "A ROBOT FOUND DOORS IN THE SHAFTS",
+  "vis": "shaft door + copper fitting (Upuaut)",
+  "kind": "photo",
+  "src": "Commons: Upuaut shaft door Khufu",
+  "reset": false,
+  "n": 195,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   231,
+   231
+  ],
+  "t0": 1052.91,
+  "t1": 1057.83,
+  "dur": 4.9,
+  "f0": 31587,
+  "f1": 31735,
+  "cap": "A ROBOT FOUND DOORS IN THE SHAFTS",
+  "vis": "shaft door, close",
+  "kind": "photo",
+  "src": "Commons: Upuaut shaft door",
+  "reset": false,
+  "n": 196,
+  "mv": "push"
+ },
+ {
+  "s": [
+   231,
+   231
+  ],
+  "t0": 1057.83,
+  "t1": 1062.74,
+  "dur": 4.9,
+  "f0": 31735,
+  "f1": 31882,
+  "cap": "A ROBOT FOUND DOORS IN THE SHAFTS",
+  "vis": "copper fitting detail",
+  "kind": "photo",
+  "src": "Commons: Upuaut copper fitting",
+  "reset": false,
+  "n": 197,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   232,
+   233
+  ],
+  "t0": 1062.92,
+  "t1": 1066.86,
+  "dur": 3.9,
+  "f0": 31888,
+  "f1": 32006,
+  "cap": "AND THE CASING",
+  "vis": "casing remnant, polished",
+  "kind": "photo",
+  "src": "Commons: pyramid casing stones",
+  "reset": false,
+  "n": 198,
+  "mv": "push"
+ },
+ {
+  "s": [
+   234,
+   235
+  ],
+  "t0": 1066.86,
+  "t1": 1070.61,
+  "dur": 3.7,
+  "f0": 32006,
+  "f1": 32118,
+  "cap": "JOINTS A FRACTION OF A MILLIMETRE",
+  "vis": "casing joint, extreme close",
+  "kind": "photo",
+  "src": "Commons: pyramid casing joint",
+  "reset": false,
+  "n": 199,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   234,
+   235
+  ],
+  "t0": 1070.61,
+  "t1": 1074.35,
+  "dur": 3.7,
+  "f0": 32118,
+  "f1": 32231,
+  "cap": "JOINTS A FRACTION OF A MILLIMETRE",
+  "vis": "casing blocks, fitted",
+  "kind": "photo",
+  "src": "Commons: pyramid casing fitted",
+  "reset": false,
+  "n": 200,
+  "mv": "push"
+ },
+ {
+  "s": [
+   234,
+   235
+  ],
+  "t0": 1074.35,
+  "t1": 1078.1,
+  "dur": 3.7,
+  "f0": 32231,
+  "f1": 32343,
+  "cap": "JOINTS A FRACTION OF A MILLIMETRE",
+  "vis": "casing surface, smooth",
+  "kind": "photo",
+  "src": "Commons: pyramid casing smooth",
+  "reset": false,
+  "n": 201,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   236,
+   237
+  ],
+  "t0": 1079.06,
+  "t1": 1083.57,
+  "dur": 4.5,
+  "f0": 32372,
+  "f1": 32507,
+  "cap": "STRIPPED FOR THE MOSQUES OF CAIRO",
+  "vis": "casing scar + Cairo mosque",
+  "kind": "photo",
+  "src": "Commons: Cairo mosque stone",
+  "reset": false,
+  "n": 202,
+  "mv": "push"
+ },
+ {
+  "s": [
+   236,
+   237
+  ],
+  "t0": 1083.57,
+  "t1": 1088.08,
+  "dur": 4.5,
+  "f0": 32507,
+  "f1": 32642,
+  "cap": "STRIPPED FOR THE MOSQUES OF CAIRO",
+  "vis": "mosque wall, Cairo",
+  "kind": "photo",
+  "src": "Commons: Cairo mosque stone",
+  "reset": false,
+  "n": 203,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   238,
+   239
+  ],
+  "t0": 1088.32,
+  "t1": 1092.52,
+  "dur": 4.2,
+  "f0": 32650,
+  "f1": 32776,
+  "cap": "YOU'VE SEEN ITS SKELETON",
+  "vis": "Great Pyramid, bare stone",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid stone",
+  "reset": false,
+  "n": 204,
+  "mv": "push"
+ },
+ {
+  "s": [
+   240,
+   240
+  ],
+  "t0": 1093.32,
+  "t1": 1097.68,
+  "dur": 4.4,
+  "f0": 32800,
+  "f1": 32930,
+  "cap": "NOT A TOMB AS YOU THINK",
+  "vis": "dark tomb interior, torch light",
+  "kind": "photo",
+  "src": "Commons: pyramid interior",
+  "reset": true,
+  "n": 205,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   241,
+   241
+  ],
+  "t0": 1097.76,
+  "t1": 1101.14,
+  "dur": 3.4,
+  "f0": 32933,
+  "f1": 33034,
+  "cap": "THE KING WAS HORUS ON EARTH",
+  "vis": "Horus relief",
+  "kind": "artifact",
+  "src": "Commons: Horus relief Egyptian",
+  "reset": false,
+  "n": 206,
+  "mv": "push"
+ },
+ {
+  "s": [
+   242,
+   242
+  ],
+  "t0": 1101.14,
+  "t1": 1106.68,
+  "dur": 5.5,
+  "f0": 33034,
+  "f1": 33200,
+  "cap": "HE DIED → OSIRIS",
+  "vis": "Osiris figure/relief",
+  "kind": "artifact",
+  "src": "Commons: Osiris relief",
+  "reset": false,
+  "n": 207,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   242,
+   242
+  ],
+  "t0": 1106.68,
+  "t1": 1112.22,
+  "dur": 5.5,
+  "f0": 33200,
+  "f1": 33367,
+  "cap": "HE DIED → OSIRIS",
+  "vis": "Osiris statue",
+  "kind": "artifact",
+  "src": "Commons: Osiris statue",
+  "reset": false,
+  "n": 208,
+  "mv": "push"
+ },
+ {
+  "s": [
+   243,
+   243
+  ],
+  "t0": 1112.24,
+  "t1": 1115.42,
+  "dur": 3.2,
+  "f0": 33367,
+  "f1": 33463,
+  "cap": "THE PYRAMID IS THAT MACHINERY",
+  "vis": "CARD: 'MACHINERY, IN STONE'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 209,
+  "mv": "count"
+ },
+ {
+  "s": [
+   244,
+   245
+  ],
+  "t0": 1115.42,
+  "t1": 1120.29,
+  "dur": 4.9,
+  "f0": 33463,
+  "f1": 33609,
+  "cap": "A PROCESS — NOT A ROOM",
+  "vis": "valley temple remains",
+  "kind": "photo",
+  "src": "Commons: valley temple Khafre",
+  "reset": false,
+  "n": 210,
+  "mv": "push"
+ },
+ {
+  "s": [
+   244,
+   245
+  ],
+  "t0": 1120.29,
+  "t1": 1125.15,
+  "dur": 4.9,
+  "f0": 33609,
+  "f1": 33755,
+  "cap": "A PROCESS — NOT A ROOM",
+  "vis": "valley temple blocks",
+  "kind": "photo",
+  "src": "Commons: valley temple Khafre blocks",
+  "reset": false,
+  "n": 211,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   244,
+   245
+  ],
+  "t0": 1125.15,
+  "t1": 1130.02,
+  "dur": 4.9,
+  "f0": 33755,
+  "f1": 33901,
+  "cap": "A PROCESS — NOT A ROOM",
+  "vis": "causeway view",
+  "kind": "photo",
+  "src": "Commons: Khafre causeway view",
+  "reset": false,
+  "n": 212,
+  "mv": "push"
+ },
+ {
+  "s": [
+   246,
+   246
+  ],
+  "t0": 1130.02,
+  "t1": 1137.86,
+  "dur": 7.8,
+  "f0": 33901,
+  "f1": 34136,
+  "cap": "THE CAUSEWAY — BETWEEN TWO WORLDS",
+  "vis": "causeway remains, long axis",
+  "kind": "photo",
+  "src": "Commons: Khafre causeway",
+  "reset": false,
+  "n": 213,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   247,
+   248
+  ],
+  "t0": 1137.86,
+  "t1": 1144.72,
+  "dur": 6.9,
+  "f0": 34136,
+  "f1": 34342,
+  "cap": "SEALED CHAMBER · SHAFTS TO THE STARS",
+  "vis": "King's Chamber + shaft opening",
+  "kind": "photo",
+  "src": "Commons: King's Chamber",
+  "reset": false,
+  "n": 214,
+  "mv": "push"
+ },
+ {
+  "s": [
+   249,
+   250
+  ],
+  "t0": 1145.06,
+  "t1": 1151.6,
+  "dur": 6.5,
+  "f0": 34352,
+  "f1": 34548,
+  "cap": "NOT THE TOMB — THE LAST STAGE",
+  "vis": "CARD: 'THE LAST STAGE'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 215,
+  "mv": "count"
+ },
+ {
+  "s": [
+   251,
+   252
+  ],
+  "t0": 1151.6,
+  "t1": 1160.5,
+  "dur": 8.9,
+  "f0": 34548,
+  "f1": 34815,
+  "cap": "MAAT — ORDER ... ISFET — CHAOS",
+  "vis": "MAAT/ISFET CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 216,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   253,
+   255
+  ],
+  "t0": 1160.5,
+  "t1": 1165.67,
+  "dur": 5.2,
+  "f0": 34815,
+  "f1": 34970,
+  "cap": "HOLDING ORDER AGAINST CHAOS",
+  "vis": "Weighing of the Heart (Book of the Dead)",
+  "kind": "art",
+  "src": "Commons: Weighing of the Heart",
+  "reset": false,
+  "n": 217,
+  "mv": "push"
+ },
+ {
+  "s": [
+   253,
+   255
+  ],
+  "t0": 1165.67,
+  "t1": 1170.84,
+  "dur": 5.2,
+  "f0": 34970,
+  "f1": 35125,
+  "cap": "HOLDING ORDER AGAINST CHAOS",
+  "vis": "judgment scene, detail",
+  "kind": "art",
+  "src": "Commons: Weighing Heart detail",
+  "reset": false,
+  "n": 218,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   256,
+   257
+  ],
+  "t0": 1170.88,
+  "t1": 1178.34,
+  "dur": 7.5,
+  "f0": 35126,
+  "f1": 35350,
+  "cap": "KA — THE LIFE FORCE · BA — THE TRAVELLER",
+  "vis": "ba bird",
+  "kind": "artifact",
+  "src": "Commons: ba bird Egyptian",
+  "reset": false,
+  "n": 219,
+  "mv": "push"
+ },
+ {
+  "s": [
+   258,
+   259
+  ],
+  "t0": 1178.34,
+  "t1": 1186.72,
+  "dur": 8.4,
+  "f0": 35350,
+  "f1": 35602,
+  "cap": "DEATH AS A JOURNEY",
+  "vis": "CARD: 'STAGES · GATES · TESTS'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 220,
+  "mv": "count"
+ },
+ {
+  "s": [
+   260,
+   261
+  ],
+  "t0": 1186.72,
+  "t1": 1191.04,
+  "dur": 4.3,
+  "f0": 35602,
+  "f1": 35731,
+  "cap": "THE CHAMBERS ARE A ROUTE",
+  "vis": "Grand Gallery, looking up",
+  "kind": "photo",
+  "src": "Commons: Grand Gallery Khufu",
+  "reset": false,
+  "n": 221,
+  "mv": "push"
+ },
+ {
+  "s": [
+   260,
+   261
+  ],
+  "t0": 1191.04,
+  "t1": 1195.36,
+  "dur": 4.3,
+  "f0": 35731,
+  "f1": 35861,
+  "cap": "THE CHAMBERS ARE A ROUTE",
+  "vis": "Grand Gallery, wide",
+  "kind": "photo",
+  "src": "Commons: Grand Gallery",
+  "reset": false,
+  "n": 222,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   262,
+   262
+  ],
+  "t0": 1195.36,
+  "t1": 1196.66,
+  "dur": 1.3,
+  "f0": 35861,
+  "f1": 35900,
+  "cap": "A PROCEDURE",
+  "vis": "CARD: 'A PROCEDURE'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 223,
+  "mv": "count"
+ },
+ {
+  "s": [
+   263,
+   263
+  ],
+  "t0": 1196.66,
+  "t1": 1200.23,
+  "dur": 3.6,
+  "f0": 35900,
+  "f1": 36007,
+  "cap": "THE PYRAMID TEXTS — OLDEST SPELLS",
+  "vis": "Pyramid Texts, Unas (Saqqara)",
+  "kind": "photo",
+  "src": "Commons: Pyramid Texts Unas",
+  "reset": false,
+  "n": 224,
+  "mv": "push"
+ },
+ {
+  "s": [
+   263,
+   263
+  ],
+  "t0": 1200.23,
+  "t1": 1203.79,
+  "dur": 3.6,
+  "f0": 36007,
+  "f1": 36114,
+  "cap": "THE PYRAMID TEXTS — OLDEST SPELLS",
+  "vis": "Pyramid Texts wall",
+  "kind": "photo",
+  "src": "Commons: Pyramid Texts wall",
+  "reset": false,
+  "n": 225,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   263,
+   263
+  ],
+  "t0": 1203.79,
+  "t1": 1207.36,
+  "dur": 3.6,
+  "f0": 36114,
+  "f1": 36221,
+  "cap": "THE PYRAMID TEXTS — OLDEST SPELLS",
+  "vis": "Unas burial chamber",
+  "kind": "photo",
+  "src": "Commons: Unas burial chamber",
+  "reset": false,
+  "n": 226,
+  "mv": "push"
+ },
+ {
+  "s": [
+   264,
+   264
+  ],
+  "t0": 1207.46,
+  "t1": 1210.76,
+  "dur": 3.3,
+  "f0": 36224,
+  "f1": 36323,
+  "cap": "TWO CENTURIES AFTER GIZA",
+  "vis": "CARD: 'c.2350 BC'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 227,
+  "mv": "count"
+ },
+ {
+  "s": [
+   265,
+   265
+  ],
+  "t0": 1211.34,
+  "t1": 1218.82,
+  "dur": 7.5,
+  "f0": 36340,
+  "f1": 36565,
+  "cap": "A MACHINE TO MAKE A GOD",
+  "vis": "CARD: 'A MACHINE TO MAKE A GOD'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 228,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   266,
+   267
+  ],
+  "t0": 1218.92,
+  "t1": 1227.42,
+  "dur": 8.5,
+  "f0": 36568,
+  "f1": 36823,
+  "cap": "146 M — FOR ONE MAN'S JOURNEY",
+  "vis": "pyramid, full height, dusk",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid dusk",
+  "reset": false,
+  "n": 229,
+  "mv": "push"
+ },
+ {
+  "s": [
+   268,
+   270
+  ],
+  "t0": 1227.42,
+  "t1": 1235.16,
+  "dur": 7.7,
+  "f0": 36823,
+  "f1": 37055,
+  "cap": "BUT THEY BELIEVED IT WORKED",
+  "vis": "pyramid at last light",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid sunset",
+  "reset": false,
+  "n": 230,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   271,
+   271
+  ],
+  "t0": 1235.24,
+  "t1": 1238.78,
+  "dur": 3.5,
+  "f0": 37057,
+  "f1": 37163,
+  "cap": "AFTER KHUFU — SMALLER",
+  "vis": "a small, ruined later pyramid",
+  "kind": "photo",
+  "src": "Commons: ruined pyramid Egypt",
+  "reset": true,
+  "n": 231,
+  "mv": "push"
+ },
+ {
+  "s": [
+   272,
+   273
+  ],
+  "t0": 1238.8,
+  "t1": 1245.44,
+  "dur": 6.6,
+  "f0": 37164,
+  "f1": 37363,
+  "cap": "NOT FORGETTING — SURPLUS GONE",
+  "vis": "CARD: 'SURPLUS'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 232,
+  "mv": "count"
+ },
+ {
+  "s": [
+   274,
+   274
+  ],
+  "t0": 1246.14,
+  "t1": 1253.22,
+  "dur": 7.1,
+  "f0": 37384,
+  "f1": 37597,
+  "cap": "RIVER → GRAIN → LABOUR → STONE",
+  "vis": "FLOW DIAGRAM",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 233,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   275,
+   276
+  ],
+  "t0": 1253.28,
+  "t1": 1257.45,
+  "dur": 4.2,
+  "f0": 37598,
+  "f1": 37724,
+  "cap": "THE NILE FAILED TO FLOOD",
+  "vis": "dry riverbed / drought",
+  "kind": "photo",
+  "src": "Commons: drought Nile desert",
+  "reset": false,
+  "n": 234,
+  "mv": "push"
+ },
+ {
+  "s": [
+   275,
+   276
+  ],
+  "t0": 1257.45,
+  "t1": 1261.63,
+  "dur": 4.2,
+  "f0": 37724,
+  "f1": 37849,
+  "cap": "THE NILE FAILED TO FLOOD",
+  "vis": "drought landscape",
+  "kind": "photo",
+  "src": "Commons: drought Egypt landscape",
+  "reset": false,
+  "n": 235,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   275,
+   276
+  ],
+  "t0": 1261.63,
+  "t1": 1265.8,
+  "dur": 4.2,
+  "f0": 37849,
+  "f1": 37974,
+  "cap": "THE NILE FAILED TO FLOOD",
+  "vis": "cracked earth",
+  "kind": "photo",
+  "src": "Commons: cracked earth drought",
+  "reset": false,
+  "n": 236,
+  "mv": "push"
+ },
+ {
+  "s": [
+   277,
+   277
+  ],
+  "t0": 1265.94,
+  "t1": 1266.74,
+  "dur": 0.8,
+  "f0": 37978,
+  "f1": 38002,
+  "cap": "HARVESTS SHRANK",
+  "vis": "CARD: 'HARVESTS SHRANK'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 237,
+  "mv": "count"
+ },
+ {
+  "s": [
+   278,
+   278
+  ],
+  "t0": 1266.74,
+  "t1": 1268.82,
+  "dur": 2.1,
+  "f0": 38002,
+  "f1": 38065,
+  "cap": "THE CENTRAL GOVERNMENT WEAKENED",
+  "vis": "CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 238,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   279,
+   279
+  ],
+  "t0": 1268.82,
+  "t1": 1270.62,
+  "dur": 1.8,
+  "f0": 38065,
+  "f1": 38119,
+  "cap": "THE PROVINCES PULLED AWAY",
+  "vis": "CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 239,
+  "mv": "count"
+ },
+ {
+  "s": [
+   280,
+   280
+  ],
+  "t0": 1270.64,
+  "t1": 1283.24,
+  "dur": 12.6,
+  "f0": 38119,
+  "f1": 38497,
+  "cap": "PEPI II → FIRST INTERMEDIATE PERIOD",
+  "vis": "TIMELINE CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 240,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   281,
+   282
+  ],
+  "t0": 1283.24,
+  "t1": 1286.76,
+  "dur": 3.5,
+  "f0": 38497,
+  "f1": 38603,
+  "cap": "THE PYRAMID AGE OVER IN A CENTURY",
+  "vis": "weathered pyramid, rubble",
+  "kind": "photo",
+  "src": "Commons: collapsed pyramid",
+  "reset": false,
+  "n": 241,
+  "mv": "push"
+ },
+ {
+  "s": [
+   281,
+   282
+  ],
+  "t0": 1286.76,
+  "t1": 1290.28,
+  "dur": 3.5,
+  "f0": 38603,
+  "f1": 38708,
+  "cap": "THE PYRAMID AGE OVER IN A CENTURY",
+  "vis": "crumbled casing",
+  "kind": "photo",
+  "src": "Commons: ruined pyramid casing",
+  "reset": false,
+  "n": 242,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   281,
+   282
+  ],
+  "t0": 1290.28,
+  "t1": 1293.8,
+  "dur": 3.5,
+  "f0": 38708,
+  "f1": 38814,
+  "cap": "THE PYRAMID AGE OVER IN A CENTURY",
+  "vis": "rubble mound",
+  "kind": "photo",
+  "src": "Commons: pyramid rubble",
+  "reset": false,
+  "n": 243,
+  "mv": "push"
+ },
+ {
+  "s": [
+   283,
+   284
+  ],
+  "t0": 1293.96,
+  "t1": 1298.57,
+  "dur": 4.6,
+  "f0": 38819,
+  "f1": 38957,
+  "cap": "GOVERNORS' TOMBS RIVAL THE KING'S",
+  "vis": "provincial rock-cut tomb",
+  "kind": "photo",
+  "src": "Commons: Egyptian rock-cut tomb",
+  "reset": false,
+  "n": 244,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   283,
+   284
+  ],
+  "t0": 1298.57,
+  "t1": 1303.18,
+  "dur": 4.6,
+  "f0": 38957,
+  "f1": 39095,
+  "cap": "GOVERNORS' TOMBS RIVAL THE KING'S",
+  "vis": "rock-cut tomb facade",
+  "kind": "photo",
+  "src": "Commons: rock-cut tomb facade",
+  "reset": false,
+  "n": 245,
+  "mv": "push"
+ },
+ {
+  "s": [
+   285,
+   285
+  ],
+  "t0": 1303.18,
+  "t1": 1306.9,
+  "dur": 3.7,
+  "f0": 39095,
+  "f1": 39207,
+  "cap": "WHEN THE CENTRE IS ALREADY GONE",
+  "vis": "CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 246,
+  "mv": "count"
+ },
+ {
+  "s": [
+   286,
+   286
+  ],
+  "t0": 1307.28,
+  "t1": 1315.22,
+  "dur": 7.9,
+  "f0": 39218,
+  "f1": 39457,
+  "cap": "SMALLER · CHEAPER · HURRIED",
+  "vis": "small mudbrick pyramid",
+  "kind": "photo",
+  "src": "Commons: mudbrick pyramid",
+  "reset": false,
+  "n": 247,
+  "mv": "push"
+ },
+ {
+  "s": [
+   287,
+   288
+  ],
+  "t0": 1315.64,
+  "t1": 1318.6,
+  "dur": 3.0,
+  "f0": 39469,
+  "f1": 39558,
+  "cap": "EGYPT DOES NOT FALL IN A DAY",
+  "vis": "CARD: 'IT THINS'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 248,
+  "mv": "count"
+ },
+ {
+  "s": [
+   289,
+   289
+  ],
+  "t0": 1319.38,
+  "t1": 1323.06,
+  "dur": 3.7,
+  "f0": 39581,
+  "f1": 39692,
+  "cap": "ONE DAY THERE IS NOBODY LEFT",
+  "vis": "empty desert, horizon",
+  "kind": "photo",
+  "src": "Commons: Egyptian desert horizon",
+  "reset": false,
+  "n": 249,
+  "mv": "push"
+ },
+ {
+  "s": [
+   289,
+   289
+  ],
+  "t0": 1323.06,
+  "t1": 1326.74,
+  "dur": 3.7,
+  "f0": 39692,
+  "f1": 39802,
+  "cap": "ONE DAY THERE IS NOBODY LEFT",
+  "vis": "empty desert plain",
+  "kind": "photo",
+  "src": "Commons: Egyptian desert plain",
+  "reset": false,
+  "n": 250,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   289,
+   289
+  ],
+  "t0": 1326.74,
+  "t1": 1330.42,
+  "dur": 3.7,
+  "f0": 39802,
+  "f1": 39913,
+  "cap": "ONE DAY THERE IS NOBODY LEFT",
+  "vis": "horizon dunes",
+  "kind": "photo",
+  "src": "Commons: desert horizon",
+  "reset": false,
+  "n": 251,
+  "mv": "push"
+ },
+ {
+  "s": [
+   290,
+   291
+  ],
+  "t0": 1331.24,
+  "t1": 1335.66,
+  "dur": 4.4,
+  "f0": 39937,
+  "f1": 40070,
+  "cap": "BUILT ONCE · NEVER AGAIN",
+  "vis": "Great Pyramid, wide, alone",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid alone",
+  "reset": false,
+  "n": 252,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   290,
+   291
+  ],
+  "t0": 1335.66,
+  "t1": 1340.08,
+  "dur": 4.4,
+  "f0": 40070,
+  "f1": 40202,
+  "cap": "BUILT ONCE · NEVER AGAIN",
+  "vis": "pyramid from a distance",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid distance",
+  "reset": false,
+  "n": 253,
+  "mv": "push"
+ },
+ {
+  "s": [
+   292,
+   292
+  ],
+  "t0": 1340.36,
+  "t1": 1345.06,
+  "dur": 4.7,
+  "f0": 40211,
+  "f1": 40352,
+  "cap": "THE LAST THING IT COULD AFFORD",
+  "vis": "CARD: quote",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 254,
+  "mv": "count"
+ },
+ {
+  "s": [
+   293,
+   293
+  ],
+  "t0": 1345.88,
+  "t1": 1349.78,
+  "dur": 3.9,
+  "f0": 40376,
+  "f1": 40493,
+  "cap": "THE MYTHS — WHY YOU CLICKED",
+  "vis": "CARD: 'THE MYTHS'",
+  "kind": "card",
+  "src": "agent",
+  "reset": true,
+  "n": 255,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   294,
+   295
+  ],
+  "t0": 1350.04,
+  "t1": 1354.47,
+  "dur": 4.4,
+  "f0": 40501,
+  "f1": 40634,
+  "cap": "HERODOTUS — 2,000 YEARS LATER",
+  "vis": "Herodotus bust / engraving",
+  "kind": "art",
+  "src": "Commons: Herodotus bust",
+  "reset": false,
+  "n": 256,
+  "mv": "push"
+ },
+ {
+  "s": [
+   294,
+   295
+  ],
+  "t0": 1354.47,
+  "t1": 1358.9,
+  "dur": 4.4,
+  "f0": 40634,
+  "f1": 40767,
+  "cap": "HERODOTUS — 2,000 YEARS LATER",
+  "vis": "Herodotus, engraving",
+  "kind": "engraving",
+  "src": "Commons: Herodotus engraving",
+  "reset": false,
+  "n": 257,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   296,
+   297
+  ],
+  "t0": 1359.1,
+  "t1": 1363.45,
+  "dur": 4.3,
+  "f0": 40773,
+  "f1": 40903,
+  "cap": "100,000 MEN · 20 YEARS · WHIPS",
+  "vis": "slave engraving",
+  "kind": "engraving",
+  "src": "Commons: Egyptian slaves engraving",
+  "reset": false,
+  "n": 258,
+  "mv": "push"
+ },
+ {
+  "s": [
+   296,
+   297
+  ],
+  "t0": 1363.45,
+  "t1": 1367.8,
+  "dur": 4.4,
+  "f0": 40903,
+  "f1": 41034,
+  "cap": "100,000 MEN · 20 YEARS · WHIPS",
+  "vis": "whip scene engraving",
+  "kind": "engraving",
+  "src": "Commons: Egyptian slaves engraving 2",
+  "reset": false,
+  "n": 259,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   298,
+   299
+  ],
+  "t0": 1368.16,
+  "t1": 1373.72,
+  "dur": 5.6,
+  "f0": 41045,
+  "f1": 41212,
+  "cap": "THE GROUND SAYS OTHERWISE",
+  "vis": "village · bones · graffiti",
+  "kind": "photo",
+  "src": "Commons: Giza workers village",
+  "reset": false,
+  "n": 260,
+  "mv": "push"
+ },
+ {
+  "s": [
+   300,
+   300
+  ],
+  "t0": 1374.7,
+  "t1": 1378.86,
+  "dur": 4.2,
+  "f0": 41241,
+  "f1": 41366,
+  "cap": "VILLAGE · BONES · GRAFFITI · PAYROLL",
+  "vis": "CARD (four words)",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 261,
+  "mv": "count"
+ },
+ {
+  "s": [
+   301,
+   302
+  ],
+  "t0": 1379.08,
+  "t1": 1387.2,
+  "dur": 8.1,
+  "f0": 41372,
+  "f1": 41616,
+  "cap": "THE SARCOPHAGUS IS EMPTY",
+  "vis": "empty granite sarcophagus, King's Chamber",
+  "kind": "photo",
+  "src": "Commons: Khufu sarcophagus",
+  "reset": false,
+  "n": 262,
+  "mv": "push"
+ },
+ {
+  "s": [
+   303,
+   304
+  ],
+  "t0": 1387.22,
+  "t1": 1392.07,
+  "dur": 4.9,
+  "f0": 41617,
+  "f1": 41762,
+  "cap": "NO IMAGES · NO SPELLS · ALMOST SILENT",
+  "vis": "bare granite walls, interior",
+  "kind": "photo",
+  "src": "Commons: Khufu chamber bare wall",
+  "reset": false,
+  "n": 263,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   303,
+   304
+  ],
+  "t0": 1392.07,
+  "t1": 1396.92,
+  "dur": 4.8,
+  "f0": 41762,
+  "f1": 41908,
+  "cap": "NO IMAGES · NO SPELLS · ALMOST SILENT",
+  "vis": "bare chamber wall",
+  "kind": "photo",
+  "src": "Commons: pyramid chamber wall",
+  "reset": false,
+  "n": 264,
+  "mv": "push"
+ },
+ {
+  "s": [
+   305,
+   306
+  ],
+  "t0": 1396.92,
+  "t1": 1406.06,
+  "dur": 9.1,
+  "f0": 41908,
+  "f1": 42182,
+  "cap": "NOT A COVER-UP — A TIME BEFORE",
+  "vis": "CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 265,
+  "mv": "count"
+ },
+ {
+  "s": [
+   307,
+   308
+  ],
+  "t0": 1406.06,
+  "t1": 1410.7,
+  "dur": 4.6,
+  "f0": 42182,
+  "f1": 42321,
+  "cap": "THE LEAST MYSTERIOUS EXPLANATION",
+  "vis": "CARD: 'IT USUALLY IS'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 266,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   309,
+   310
+  ],
+  "t0": 1410.7,
+  "t1": 1418.36,
+  "dur": 7.7,
+  "f0": 42321,
+  "f1": 42551,
+  "cap": "ALIENS? THEY WROTE A WORK LOG",
+  "vis": "papyrus, deadpan",
+  "kind": "photo",
+  "src": "Commons: Merer papyrus",
+  "reset": false,
+  "n": 267,
+  "mv": "push"
+ },
+ {
+  "s": [
+   311,
+   311
+  ],
+  "t0": 1418.7,
+  "t1": 1422.68,
+  "dur": 4.0,
+  "f0": 42561,
+  "f1": 42680,
+  "cap": "EXTRAORDINARY CLAIMS vs A SITE REPORT",
+  "vis": "CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 268,
+  "mv": "count"
+ },
+ {
+  "s": [
+   312,
+   313
+  ],
+  "t0": 1422.68,
+  "t1": 1426.4,
+  "dur": 3.7,
+  "f0": 42680,
+  "f1": 42792,
+  "cap": "\"NOBODY KNOWS HOW\" ISN'T A MYSTERY",
+  "vis": "CARD: 'A HARD PROBLEM'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 269,
+  "mv": "wipe"
+ },
+ {
+  "s": [
+   314,
+   315
+  ],
+  "t0": 1426.4,
+  "t1": 1429.7,
+  "dur": 3.3,
+  "f0": 42792,
+  "f1": 42891,
+  "cap": "A HARD PROBLEM — THERE'S A DIFFERENCE",
+  "vis": "CARD",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 270,
+  "mv": "count"
+ },
+ {
+  "s": [
+   316,
+   316
+  ],
+  "t0": 1429.7,
+  "t1": 1433.47,
+  "dur": 3.8,
+  "f0": 42891,
+  "f1": 43004,
+  "cap": "THE EVIDENCE WE HAVE",
+  "vis": "quarries · sledges · water · harbour",
+  "kind": "photo",
+  "src": "Commons: Giza panorama",
+  "reset": false,
+  "n": 271,
+  "mv": "push"
+ },
+ {
+  "s": [
+   316,
+   316
+  ],
+  "t0": 1433.47,
+  "t1": 1437.23,
+  "dur": 3.8,
+  "f0": 43004,
+  "f1": 43117,
+  "cap": "THE EVIDENCE WE HAVE",
+  "vis": "sledge painting detail",
+  "kind": "photo",
+  "src": "Commons: Deir el-Bersha sledge",
+  "reset": false,
+  "n": 272,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   316,
+   316
+  ],
+  "t0": 1437.23,
+  "t1": 1441.0,
+  "dur": 3.8,
+  "f0": 43117,
+  "f1": 43230,
+  "cap": "THE EVIDENCE WE HAVE",
+  "vis": "harbour diagram",
+  "kind": "diagram",
+  "src": "agent",
+  "reset": false,
+  "n": 273,
+  "mv": "draw"
+ },
+ {
+  "s": [
+   317,
+   317
+  ],
+  "t0": 1441.0,
+  "t1": 1449.44,
+  "dur": 8.4,
+  "f0": 43230,
+  "f1": 43483,
+  "cap": "A STATE · A RIVER · A GENERATION",
+  "vis": "plateau panorama, wide",
+  "kind": "photo",
+  "src": "Commons: Giza plateau panorama",
+  "reset": false,
+  "n": 274,
+  "mv": "push"
+ },
+ {
+  "s": [
+   318,
+   320
+  ],
+  "t0": 1449.44,
+  "t1": 1457.5,
+  "dur": 8.1,
+  "f0": 43483,
+  "f1": 43725,
+  "cap": "2.3M BLOCKS · 146 M · 4,500 YEARS",
+  "vis": "NUMBER CARD (echo of teaser)",
+  "kind": "card",
+  "src": "agent",
+  "reset": true,
+  "n": 275,
+  "mv": "count"
+ },
+ {
+  "s": [
+   321,
+   321
+  ],
+  "t0": 1457.5,
+  "t1": 1462.57,
+  "dur": 5.1,
+  "f0": 43725,
+  "f1": 43877,
+  "cap": "PAID · FED · HEALED · BURIED BESIDE THEIR KING",
+  "vis": "workers relief / crowd of figures",
+  "kind": "engraving",
+  "src": "Commons: Egyptian workers relief",
+  "reset": false,
+  "n": 276,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   321,
+   321
+  ],
+  "t0": 1462.57,
+  "t1": 1467.64,
+  "dur": 5.1,
+  "f0": 43877,
+  "f1": 44029,
+  "cap": "PAID · FED · HEALED · BURIED BESIDE THEIR KING",
+  "vis": "relief of labourers, row",
+  "kind": "engraving",
+  "src": "Commons: Egyptian labourers relief",
+  "reset": false,
+  "n": 277,
+  "mv": "push"
+ },
+ {
+  "s": [
+   322,
+   323
+  ],
+  "t0": 1467.64,
+  "t1": 1472.1,
+  "dur": 4.5,
+  "f0": 44029,
+  "f1": 44163,
+  "cap": "THE TRICK WAS THE SYSTEM",
+  "vis": "CARD: 'THE TRICK WAS THE SYSTEM'",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 278,
+  "mv": "count"
+ },
+ {
+  "s": [
+   324,
+   325
+  ],
+  "t0": 1472.1,
+  "t1": 1476.5,
+  "dur": 4.4,
+  "f0": 44163,
+  "f1": 44295,
+  "cap": "A MONUMENT TO ORGANISATION",
+  "vis": "Great Pyramid hero, dusk, wide",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid hero",
+  "reset": false,
+  "n": 279,
+  "mv": "push"
+ },
+ {
+  "s": [
+   324,
+   325
+  ],
+  "t0": 1476.5,
+  "t1": 1480.9,
+  "dur": 4.4,
+  "f0": 44295,
+  "f1": 44427,
+  "cap": "A MONUMENT TO ORGANISATION",
+  "vis": "pyramid silhouette, dusk",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid silhouette",
+  "reset": false,
+  "n": 280,
+  "mv": "drift"
+ },
+ {
+  "s": [
+   324,
+   325
+  ],
+  "t0": 1480.9,
+  "t1": 1485.3,
+  "dur": 4.4,
+  "f0": 44427,
+  "f1": 44559,
+  "cap": "A MONUMENT TO ORGANISATION",
+  "vis": "pyramid at dusk, wide",
+  "kind": "photo",
+  "src": "Commons: Great Pyramid dusk 2",
+  "reset": false,
+  "n": 281,
+  "mv": "push"
+ },
+ {
+  "s": [
+   326,
+   326
+  ],
+  "t0": 1485.3,
+  "t1": 1493.56,
+  "dur": 8.3,
+  "f0": 44559,
+  "f1": 44807,
+  "cap": "NEXT — THE WORKERS' TOWN",
+  "vis": "NEXT-VIDEO CARD (end-screen space kept clear)",
+  "kind": "card",
+  "src": "agent",
+  "reset": false,
+  "n": 282,
+  "mv": "count"
+ },
+ {
+  "s": [
+   327,
+   327
+  ],
+  "t0": 1493.56,
+  "t1": 1501.28,
+  "dur": 7.7,
+  "f0": 44807,
+  "f1": 45038,
+  "cap": "SUBSCRIBE",
+  "vis": "CTA CARD (end-screen safe zone)",
+  "kind": "card",
+  "src": "agent",
+  "reset": true,
+  "n": 283,
+  "mv": "wipe"
+ }
+]
