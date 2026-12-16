@@ -1,0 +1,61 @@
+name: render-gp
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "slice = fast validation of the first N seconds; full = whole film"
+        default: "slice"
+      slice_seconds:
+        description: "how many seconds to render in slice mode"
+        default: "90"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Deps (ffmpeg + pillow + fonts)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu
+          pip install --quiet pillow
+          mkdir -p ~/.local/share/fonts
+          cp project/fonts/*.ttf ~/.local/share/fonts/ || true
+          fc-cache -f >/dev/null 2>&1
+          fc-list : family | grep -iE 'anton|barlow' | sort -u
+
+      - name: Engineered graphics (cards / diagrams / maps)
+        run: python3 gp/make_graphics.py
+
+      - name: Assemble
+        run: |
+          if [ "${{ inputs.mode }}" = "slice" ]; then
+            python3 gp/build_video.py --seconds "${{ inputs.slice_seconds }}" --noaudio
+          else
+            python3 gp/build_video.py
+          fi
+
+      - name: Probe
+        run: |
+          for f in gp/out/master-web.mp4 gp/out/master-review.mp4 gp/out/master.mp4; do
+            [ -f "$f" ] && ffprobe -v error -show_entries format=duration,size -show_entries stream=width,height,r_frame_rate -of default=nw=1 "$f"
+          done
+
+      - name: Upload review (240p) + web
+        uses: actions/upload-artifact@v4
+        with:
+          name: gp-${{ inputs.mode }}-${{ github.run_id }}
+          path: |
+            gp/out/master-review.mp4
+            gp/out/master-web.mp4
+          if-no-files-found: error
