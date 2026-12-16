@@ -89,7 +89,8 @@ def main():
     for i,s in enumerate(shots):
         if i >= len(starts): break
         if s["kind"] in ("card","diagram","map"): continue
-        st = starts[i]; en = st + durs[i]
+        st = starts[i]; en = st + durs[i] - XFADE   # clear before the dissolve
+        if en <= st + 0.3: en = st + 0.3
         txt = s["cap"].replace("\n"," ")
         ass.append(f"Dialogue: 0,{tc(st)},{tc(en)},cap,,0,0,0,,{{\\fad(200,180)\\t(0,260,\\fscx100\\fscy100)\\fscx97\\fscy97}}{txt}")
     assf = os.path.join(OUT,"caps.ass"); open(assf,"w").write("\n".join(ass))
