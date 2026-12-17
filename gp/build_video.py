@@ -65,24 +65,41 @@ def main():
         nxt = shots[i+1]["t0"] if i+1 < len(shots) else total_end
         beats.append({"s": s, "src": src, "dur": max(1.8, nxt - s["t0"])})
 
-    # caption timeline (global): start_i = sum(dur< i) - i*XFADE
-    starts = []; acc = 0.0
-    for i,b in enumerate(beats):
-        starts.append(acc); acc += b["dur"]
+    # --- captions: VERBATIM per-word karaoke from the real transcript ---
     def tc(t):
         h=int(t//3600); m=int(t%3600//60); sec=t%60
         return f"{h}:{m:02d}:{sec:05.2f}"
     ass = ["[Script Info]","ScriptType: v4.00+","PlayResX: 1920","PlayResY: 1080","WrapStyle: 2","",
       "[V4+ Styles]",
       "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-      "Style: cap,Barlow SemiBold,44,&H00F4EFE4,&H00F4EFE4,&H00000000,&H78000000,-1,0,0,0,100,100,6,0,1,3,2,2,80,80,74,1","",
+      "Style: cap,Barlow SemiBold,50,&H00E4EFF4,&H00807A70,&H00000000,&H78000000,-1,0,0,0,100,100,3,0,1,3,2,2,120,120,76,1","",
       "[Events]","Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
-    for i,b in enumerate(beats):
-        s=b["s"]
-        if s["kind"] in ("card","diagram","map"): continue
-        st=starts[i]; en=max(st+0.3, st+b["dur"]-XFADE)
-        txt=s["cap"].replace("\n"," ")
-        ass.append(f"Dialogue: 0,{tc(st)},{tc(en)},cap,,0,0,0,,{{\\fad(200,180)\\t(0,260,\\fscx100\\fscy100)\\fscx97\\fscy97}}{txt}")
+    wf = os.path.join(ROOT,"gp","words.json")
+    if os.path.exists(wf):
+        words = json.load(open(wf))
+        lines=[]; cur=[]
+        for i,w in enumerate(words):
+            cur.append(w)
+            gap=(words[i+1]["start"]-w["end"]) if i+1<len(words) else 9.0
+            tl=sum(len(x["word"])+1 for x in cur)
+            if w["word"][-1:] in ".!?:" or gap>0.45 or len(cur)>=6 or tl>34:
+                lines.append(cur); cur=[]
+        if cur: lines.append(cur)
+        for li,ln in enumerate(lines):
+            st=ln[0]["start"]; last_end=ln[-1]["end"]
+            nxt_start=lines[li+1][0]["start"] if li+1<len(lines) else last_end+0.6
+            en=max(last_end+0.08, st+0.3)
+            if nxt_start>st+0.3 and en>nxt_start: en=nxt_start
+            parts=[]
+            for k,w in enumerate(ln):
+                nk = ln[k+1]["start"] if k+1<len(ln) else en
+                kcs=max(1,int(round((nk-w["start"])*100)))
+                sep=" " if k<len(ln)-1 else ""
+                parts.append("{\\k%d}%s%s" % (kcs, w["word"], sep))
+            txt="".join(parts)
+            ass.append("Dialogue: 0,%s,%s,cap,,0,0,0,,{\\fad(120,120)}%s" % (tc(st), tc(en), txt))
+    else:
+        print("WARNING: gp/words.json missing -> no captions")
     assf=os.path.join(OUT,"caps.ass"); open(assf,"w").write("\n".join(ass))
 
     # scrim
