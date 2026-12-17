@@ -107,6 +107,22 @@ def main():
     shots = json.load(open("gp/shots.json"))
     os.makedirs(OUT, exist_ok=True)
     arch = [s for s in shots if s["kind"] in REAL]
+    # CURATED: exact verified Commons file titles for specific shots (override the
+    # generic search, which has pulled unrelated stock in the past).
+    if os.path.exists("gp/img-curated.json"):
+        curated = json.load(open("gp/img-curated.json"))
+    else:
+        curated = {}
+    def resolve_title(t):
+        # returns (file, w, h) or None
+        d = api({"action":"query","titles":t,"prop":"imageinfo",
+                 "iiprop":"url|size|mime","iiurlwidth":1920})
+        for p in d.get("query",{}).get("pages",{}).values():
+            ii = (p.get("imageinfo") or [{}])[0]
+            if ii and ii.get("mime","") in ("image/jpeg","image/png","image/tiff"):
+                return (ii.get("url"), ii.get("width",0), ii.get("height",0),
+                        p.get("title",""), ii.get("descriptionurl",""))
+        return None
     # pre-resolve candidate lists per unique query
     qcache = {}
     used_titles = set()      # never reuse the same Commons file
@@ -117,8 +133,30 @@ def main():
         if "deir el-bersha" in raw.lower():
             raw = "Djehutihotep"
         raw = OVERRIDES.get(raw, raw)
+        n = s["n"]
+        # --- curated path ---
+        if str(n) in curated:
+            t = curated[str(n)]
+            got = resolve_title(t)
+            if got:
+                url, w, h, title, page = got
+                fn = f"{n:03d}_{slug(s['cap'])}.jpg"
+                path = os.path.join(OUT, fn)
+                try:
+                    size = download(url, path)
+                    out.append({"n":n,"cap":s["cap"],"query":t,"file":f"{OUT}/{fn}",
+                                "title":title,"page":page,"license":"Commons","curated":True,
+                                "w":size[0],"h":size[1],"ok":True})
+                    report.append(f"OK    #{n:>3} {size[0]}x{size[1]:<5} [curated] {title[:60]}")
+                    continue
+                except Exception as e:
+                    report.append(f"DLERR #{n:>3} {s['cap'][:36]:36}  {e}")
+            else:
+                report.append(f"MISS  #{n:>3} {s['cap'][:36]:36}  << curated {t}")
+                out.append({"n":n,"cap":s["cap"],"query":t,"file":None,"ok":False,"curated":True})
+                continue
+        # --- generic fallback (unchanged) ---
         tries = [raw]
-        # fallback: shorter query (first 3 words) if the first yields nothing
         short = " ".join(raw.split()[:3])
         if short != raw: tries.append(short)
         chosen = None
@@ -126,13 +164,10 @@ def main():
             if q not in qcache:
                 qcache[q] = search(q)
             cand = qcache[q]
-            # prefer a NOT-yet-used file; if the pool is exhausted, reuse the top one
-            # (a repeat on a couple of shots beats a missing image)
             pick = next((c for c in cand if c["title"] not in used_titles),
                         cand[0] if cand else None)
             if pick:
                 chosen = (q, pick); break
-        n = s["n"]
         if not chosen:
             out.append({"n":n,"cap":s["cap"],"query":raw,"file":None,"ok":False})
             report.append(f"MISS  #{n:>3} {s['cap'][:36]:36}  << {raw}")
