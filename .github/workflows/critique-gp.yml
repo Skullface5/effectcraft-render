@@ -42,6 +42,13 @@ jobs:
           import json,os,sys,time,urllib.request,urllib.error
           BASE="https://generativelanguage.googleapis.com"; key=os.environ["GK"]
           path="vid/master-review.mp4"; size=os.path.getsize(path)
+          # Google Files API requires every chunk (incl. the last) to be a multiple
+          # of 8 MiB, so pad the mp4 with trailing zeros (harmless to mp4) to fit.
+          m=8*1024*1024
+          if size % m:
+              with open(path,"ab") as pf: pf.write(b"\x00"*(m-(size%m)))
+              size=os.path.getsize(path)
+          print("upload size",size,flush=True)
           r=urllib.request.urlopen(urllib.request.Request(f"{BASE}/upload/v1beta/files?key={key}",method="POST",
              data=json.dumps({"file":{"display_name":"gp-review.mp4"}}).encode(),
              headers={"X-Goog-Upload-Protocol":"resumable","X-Goog-Upload-Command":"start",
@@ -53,7 +60,12 @@ jobs:
               f.seek(o); c=f.read(min(CH,size-o)); last=o+len(c)>=size
               req=urllib.request.Request(url,method="POST",data=c,headers={"Content-Length":str(len(c)),
                   "X-Goog-Upload-Offset":str(o),"X-Goog-Upload-Command":("upload, finalize" if last else "upload")})
-              rr=urllib.request.urlopen(req,timeout=1200)
+              try:
+                  rr=urllib.request.urlopen(req,timeout=1200)
+              except urllib.error.HTTPError as e:
+                  print("HTTP",e.code,e.read()[:500].decode("utf-8","replace"),flush=True)
+                  print("offset",o,"len",len(c),"last",last,"size",size,flush=True)
+                  raise
               if last: fl=json.loads(rr.read())["file"]
               else: o+=len(c); print("uploaded",o,flush=True)
           name=fl["name"]
